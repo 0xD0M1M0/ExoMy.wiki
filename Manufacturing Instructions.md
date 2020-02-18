@@ -1,6 +1,6 @@
 # 3D Printing
 ExoMy was 3D printed the Ultimaker 2+ and 3, but any modern printer should be able to print it.
-Around 1.5 kg of Filament is needed to print ExoMy. 
+1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to one or two failed prints that increase the required filament.
 
 You can find all the \*.STL files including theire recommended print settings [here](TODO.addlink.com).
 
@@ -19,9 +19,16 @@ All parts were printed with a 0.4 Nozle, 0.15 mm layer height and 20% infill. Th
 The parts were designed to require as little support material as possible. For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet located [here](TODO.addlink.com) that contains the recommended print settings for each part.
 
 ## Threads
-Bolts are used to mount most parts as they ensure a reliable and strong connection. Most holes were printed without threads with the intention of having the screw cut the thread on first insertion, as it is sufficiently strong and cuts down on post processing, print complexity and the number of parts.
+Bolts are used to mount most parts as they ensure a reliable and strong connection.
 
-One exception is the mounting of the top cover. There, threaded inserts were used as the Top is expected to be removed fairly often.
+**Direct Cutting**
+
+Most holes were printed without threads with the intention of having the screw cut the thread on first insertion, as it is sufficiently strong and cuts down on post processing, print complexity and the number of parts.
+
+**Threaded Inserts**
+One exception is the mounting of the top cover. There, threaded inserts were used as the top is expected to be removed fairly often.
+
+The easiest way to install the threaded inserts is to use a soldering iron. Place them on the tip and slowly insert them into the part.
 
 ## (Optional) Multi Color Printing for Solar Panels
 **Multi Color Printing**
