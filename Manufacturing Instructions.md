@@ -38,9 +38,11 @@ ExoMy's mouth and hat can easily be customized using either SolidWorks or the CA
 The same procedures apply for the mouth. Simply replace P26_Hat with P25_Mouth.
 
 **With SolidWorks**
+
 Open P26_Hat.SLDPRT. In the Configurations tab you will see all the hats designed by us. Double click the _Default_ configuration. You should see a default file without any customization. Add a new configuration and make sure it is active. Finally you can go to town and let your creativity run wild to design a new hat for ExoMy.
 
-**With Other CAD Software** 
+**With Other CAD Software**
+
 Import the P26_Hat_Default.STEP file into your CAD software and start designing your hat!
 
 # Electronics
