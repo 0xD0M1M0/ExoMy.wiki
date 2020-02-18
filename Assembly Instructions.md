@@ -1,6 +1,5 @@
-#Hardware Assembly
+# Chassis
 
-##Chassis
 1. Install Threaded Inserts
 2. Install Bogie Bearings
 3. Install Wire Harness and DC/DC Converters
@@ -8,26 +7,26 @@
 5. Install Raspberry Pi
 6. Connect Wire Harness
 
-##Wheel Assembly
+# Wheel Assembly
 1. Install Driving Motors
 2. Install Wheel
 
-##Bogie
+# Bogie
 1. Install Steering Motors
 2. Install Wheel Assembly
 3. Route Cables and Fix with Zip Ties
 
-##Head
+# Head
 1. Install Eyes
 2. Install Mouth
 3. Insert Hat
 
-##Top
+# Top
 1. Install Solar Panels
 2. Install Mast and Head
 
 
-##Integration
+# Integration
 1. Mount Bogies to Chassis
 2. Install Cable Covers
 3. Conenct Cables

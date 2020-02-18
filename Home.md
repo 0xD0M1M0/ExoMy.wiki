@@ -7,11 +7,13 @@ All the CAD files, bill of material and code of ExoMy are open source and it is 
 
 ExoMy features a triple bogie configuration as found on ExoMars. The 6 steerable wheels allow ExoMy to crab, turn on the spot and drive a generic ackerman.
 
-
 # Manufacturing Instructions
-
+Find all manufacturing instructions [here](https://github.com/esa-prl/ExoMy/wiki/Manufacturing-Instructions).
 
 # Assembly Instructions
-
+Find all assembly instructions [here](https://github.com/esa-prl/ExoMy/wiki/Assembly-Instructions).
 
 # Software Usage
+All code can be found in the deticated github.
+
+https://github.com/esa-prl/ExoMy_Software
