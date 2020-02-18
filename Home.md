@@ -14,6 +14,4 @@ Find all manufacturing instructions [here](https://github.com/esa-prl/ExoMy/wiki
 Find all assembly instructions [here](https://github.com/esa-prl/ExoMy/wiki/Assembly-Instructions).
 
 # Software Usage
-All code can be found in the deticated github.
-
-https://github.com/esa-prl/ExoMy_Software
+Find all software instructions [here](https://github.com/esa-prl/ExoMy_Software).

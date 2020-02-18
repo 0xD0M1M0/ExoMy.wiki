@@ -1,8 +1,47 @@
 # 3D Printing
-## Table with recommended print settings (Layer Height, Support, Shell Pattern)
-## Multi Color Printing for Solar Panels 
-## Tipps and tricks
-## Creating custom Hat or Mouth
+ExoMy was 3D printed the Ultimaker 2+ and 3, but any modern printer should be able to print it.
+Around 1.5 kg of Filament is needed to print ExoMy. 
+
+You can find all the \*.STL files including theire recommended print settings [here](TODO.addlink.com).
+
+## Tools
+The following tools are strongly recommended as they make postprocessing much easier.
+
+* Deburrer - To clean up the remains of the brim.
+* Small Pliers - To remove the bulk of the support material.
+* Wood Carving Set - To remove remains of support material.
+
+
+<!-- TODO: Insert picture of recommended tools -->
+## Print settings (Layer Height, Support, Shell Pattern)
+All parts were printed with a 0.4 Nozle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but expect some experimentation regarding tolerances.
+
+The parts were designed to require as little support material as possible. For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet located [here](TODO.addlink.com) that contains the recommended print settings for each part.
+
+## Threads
+Bolts are used to mount most parts as they ensure a reliable and strong connection. Most holes were printed without threads with the intention of having the screw cut the thread on first insertion, as it is sufficiently strong and cuts down on post processing, print complexity and the number of parts.
+
+One exception is the mounting of the top cover. There, threaded inserts were used as the Top is expected to be removed fairly often.
+
+## (Optional) Multi Color Printing for Solar Panels
+**Multi Color Printing**
+
+The solar panels were printed using the dual extruders of an Ultimaker 3. Use the P12_Solar_Panel_\*\_fill.STL and P12_Solar_Panel_\*\_shell.STL files and combinde them in your slicer if you want to print the solar panels in multicolor as  well. [Here](P12_Solar_Panel_) is an article on how to do it in CURA.
+
+**Single Color Printing**
+
+If you want to print the solar panels in a single color you can simplz print the P12_Solar_Panel_\*.STL files.
+
+<!-- ## Tipps and Tricks -->
+## (Optional) Creating Custom Hat or Mouth
+ExoMy's mouth and hat can easily be customized using either SolidWorks or the CAD software of your choice.
+The same procedures apply for the mouth. Simply replace P26_Hat with P25_Mouth.
+
+**With SolidWorks**
+Open P26_Hat.SLDPRT. In the Configurations tab you will see all the hats designed by us. Double click the _Default_ configuration. You should see a default file without any customization. Add a new configuration and make sure it is active. Finally you can go to town and let your creativity run wild to design a new hat for ExoMy.
+
+**With Other CAD Software** 
+Import the P26_Hat_Default.STEP file into your CAD software and start designing your hat!
 
 # Electronics
 ## Soldering of Wire Harness
