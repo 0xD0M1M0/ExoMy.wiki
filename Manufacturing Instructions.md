@@ -2,10 +2,10 @@
 ExoMy was 3D printed the Ultimaker 2+ and 3, but any modern printer should be able to print it.
 1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to one or two failed prints that increase the required filament.
 
-You can find all the \*.STL files including theire recommended print settings [here](TODO.addlink.com).
+You can find all the \*.STL files including their recommended print settings [here](TODO.addlink.com).
 
 ## Tools
-The following tools are strongly recommended as they make postprocessing much easier.
+The following tools are strongly recommended as they make post processing much easier.
 
 * Deburrer - To clean up the remains of the brim.
 * Small Pliers - To remove the bulk of the support material.
@@ -14,7 +14,7 @@ The following tools are strongly recommended as they make postprocessing much ea
 
 <!-- TODO: Insert picture of recommended tools -->
 ## Print settings (Layer Height, Support, Shell Pattern)
-All parts were printed with a 0.4 Nozle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but expect some experimentation regarding tolerances.
+All parts were printed with a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but expect some experimentation regarding tolerances.
 
 The parts were designed to require as little support material as possible. For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet located [here](TODO.addlink.com) that contains the recommended print settings for each part.
 
@@ -33,13 +33,13 @@ The easiest way to install the threaded inserts is to use a soldering iron. Plac
 ## (Optional) Multi Color Printing for Solar Panels
 **Multi Color Printing**
 
-The solar panels were printed using the dual extruders of an Ultimaker 3. Use the P12_Solar_Panel_\*\_fill.STL and P12_Solar_Panel_\*\_shell.STL files and combinde them in your slicer if you want to print the solar panels in multicolor as  well. [Here](P12_Solar_Panel_) is an article on how to do it in CURA.
+The solar panels were printed using the dual extruders of an Ultimaker 3. Use the P12_Solar_Panel_\*\_fill.STL and P12_Solar_Panel_\*\_shell.STL files and combine them in your slicer if you want to print the solar panels in multicolor as  well. [Here](P12_Solar_Panel_) is an article on how to do it in CURA.
 
 **Single Color Printing**
 
-If you want to print the solar panels in a single color you can simplz print the P12_Solar_Panel_\*.STL files.
+If you want to print the solar panels in a single color you can simply print the P12_Solar_Panel_\*.STL files.
 
-<!-- ## Tipps and Tricks -->
+<!-- ## Tips and Tricks -->
 ## (Optional) Creating Custom Hat or Mouth
 ExoMy's mouth and hat can easily be customized using either SolidWorks or the CAD software of your choice.
 The same procedures apply for the mouth. Simply replace P26_Hat with P25_Mouth.

@@ -8,8 +8,8 @@ All the CAD files, bill of material and code of ExoMy are open source and it is 
 
 # Features
 #### Ease of use
-ExoMy can be controlled using a webinterface for smartphones, tablet or laptops as well as a standard gamepad.
-The robus design allows kids to playfully experience the fascination of a planetary explorer. 
+ExoMy can be controlled using a web interface for smartphones, tablet or laptops as well as a standard gamepad.
+The robust design allows kids to playfully experience the fascination of a planetary explorer. 
 <!-- TODO: Add a picture of the tablet GUI -->
 
 #### Locomotion

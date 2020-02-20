@@ -30,7 +30,7 @@
 5. Install Raspberry Pi
 6. Connect Wire Harness
 2. Install Cable Covers
-3. Conenct Cables
+3. Connect Cables
 4. Install Top
 	- Install Camera after top is mounted
 5. Insert Battery
