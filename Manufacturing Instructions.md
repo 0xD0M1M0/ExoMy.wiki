@@ -3,32 +3,34 @@ ExoMy was 3D printed the Ultimaker 2+ and 3, but any modern printer should be ab
 1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to one or two failed prints that increase the required filament.
 
 You can find all the \*.STL files including their recommended print settings [here](TODO.addlink.com).
+<!-- TODO: Insert link to stl files. -->
 
 ## Tools
-The following tools are strongly recommended as they make post processing much easier.
+The following tools are optional but recommended as they make post processing much easier.
 
-* Deburrer - To clean up the remains of the brim.
+* Deburrer- To clean up the remains of the brim.
 * Small Pliers - To remove the bulk of the support material.
 * Wood Carving Set - To remove remains of support material.
 
+[[/images/manufacturing_instructions/printing/DSC05664.jpg]]
 
-<!-- TODO: Insert picture of recommended tools -->
 ## Print settings (Layer Height, Support, Shell Pattern)
 All parts were printed with a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but expect some experimentation regarding tolerances.
 
 The parts were designed to require as little support material as possible. For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet located [here](TODO.addlink.com) that contains the recommended print settings for each part.
+<!-- TODO: Insert link to excel files. -->
 
 ## Threads
 Bolts are used to mount most parts as they ensure a reliable and strong connection.
 
 **Direct Cutting**
-
 Most holes were printed without threads with the intention of having the screw cut the thread on first insertion, as it is sufficiently strong and cuts down on post processing, print complexity and the number of parts.
 
 **Threaded Inserts**
 One exception is the mounting of the top cover. There, threaded inserts were used as the top is expected to be removed fairly often.
 
 The easiest way to install the threaded inserts is to use a soldering iron. Place them on the tip and slowly insert them into the part.
+[[/images/manufacturing_instructions/printing/DSC05425.jpg]]
 
 ## (Optional) Multi Color Printing for Solar Panels
 **Multi Color Printing**
@@ -46,7 +48,7 @@ The same procedures apply for the mouth. Simply replace P26_Hat with P25_Mouth.
 
 **With SolidWorks**
 
-Open P26_Hat.SLDPRT. In the Configurations tab you will see all the hats designed by us. Double click the _Default_ configuration. You should see a default file without any customization. Add a new configuration and make sure it is active. Finally you can go to town and let your creativity run wild to design a new hat for ExoMy.
+Open P26_Hat.SLDPRT. In the Configurations tab you will see all the hats designed by us. Double click the _Default_ configuration. You should  see a default file without any customization. Add a new configuration and make sure it is active. Finally you can go to town and let your creativity run wild to design a new hat for ExoMy.
 
 **With Other CAD Software**
 
