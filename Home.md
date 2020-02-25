@@ -3,7 +3,7 @@
 ExoMy is a 3D printed robot inspired by ExoMars developed at the European Space Agency.
 All the CAD files, bill of material and code of ExoMy are open source and it is design with off the shelve components.
 
-[[images/ExoMy.jpg]]
+[[images/renderings/2020_02_25.jpg]]
 
 
 # Features
