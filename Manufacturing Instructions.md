@@ -42,6 +42,7 @@ A more advanced threading is used for parts which carry a high load and are inte
 In ExoMy, this is the top cover which carries the solar panels and mast/head unit. There, threaded inserts were inserted into the chassis as the top is expected to be removed fairly often.
 
 The easiest way to install the threaded inserts is to use a soldering iron. Place them on the tip and slowly insert them into the part as shown bellow and [here](https://www.youtube.com/watch?v=KUEFhiFB6Zs)
+
 [[/images/manufacturing_instructions/printing/DSC05425.jpg]]
 
 ## (Optional) Multi Color Printing for Solar Panels

@@ -191,11 +191,12 @@ Do not install the wheels yet. First, the driving motors have to be calibrated, 
 [[/images/assembly_instructions/02_bogie/DSC05534.jpg]]
 
 ## Install Wheel Assembly
-Almost done. 
-
 [[/images/assembly_instructions/02_bogie/DSC05535.jpg]]
 
-Make sure the servos are positioned in the middle position as described above. Now place the wheel bracket under the servo flange.
+Make sure the servos are positioned in the middle position as described above. Pay attention that you use the correct wheel bracket. Two versions exist that have the cable channels routed either on the left or right side. The rear and side bogie have the versions swapped so make sure to check for each which version to use where. Otherwise you will have too much slack in your cable.
+<!-- TODO: Add graphic of where the left and right wheel bracket shall be used. -->
+
+Now place the wheel bracket under the servo flange.
 
 [[/images/assembly_instructions/02_bogie/DSC05536.jpg]]
 
@@ -215,9 +216,38 @@ Use the M3x8 socket head screws to fixate the wheelbracket to the steering motor
 [[/images/assembly_instructions/02_bogie/DSC05541.jpg]]
 
 ## Route Cables and Fix with Zip Ties
+To finish the bogie assembly, the cables have to be routed nicely along the bogie.
+Four zip ties and two PWM extension cables are needed for this step.
 
-- Extension cables only fit one way, so don't force it.
-- Tighten cable ties only loosly
+[[/images/assembly_instructions/02_bogie/DSC05545.jpg]]
+
+Begin by routing the driving motor cable up to the cable channel.
+[[/images/assembly_instructions/02_bogie/DSC05542.jpg]]
+
+
+Next, connect the PWM extension cable to the driving motor cable. The connector can only be plugged easily in one way, so make sure you don't force it in the wrong way around.
+
+Move the steering motor to both end stops and ensure that enough play is available for the steering motor to turn it's full range of motion.
+[[/images/assembly_instructions/02_bogie/DSC05554.jpg]]
+[[/images/assembly_instructions/02_bogie/DSC05555.jpg]]
+
+
+Then lay both the steering and driving cables into the cable channel. The extension connector was positioned between the two zip tie cut outs in our case. This might be different for you, if you have different motors with different cable lengths.
+[[/images/assembly_instructions/02_bogie/DSC05547.jpg]]
+
+Install the two zip ties but do not fully tighten them yet!
+[[/images/assembly_instructions/02_bogie/DSC05548.jpg]]
+
+Place the bogie cable cover on top of the bogie to check the fit of the cables. The cover should sit flush on the bogie without clamping down on any cables.
+
+Once the cable cover is fitting neatly, double check the range of motion of the steering motors and adjust the cables accordingly.
+
+Then tighten and cut the zip ties.
+[[/images/assembly_instructions/02_bogie/DSC05556.jpg]]
+[[/images/assembly_instructions/02_bogie/DSC05557.jpg]]
+
+The cable cover will only be installed at final integration so put aside and carry on with the assembly of the other two bogies.
+[[/images/assembly_instructions/02_bogie/DSC05558.jpg]]
 
 # Head
 ## Install Eyes
