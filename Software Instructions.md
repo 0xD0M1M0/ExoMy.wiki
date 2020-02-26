@@ -63,6 +63,23 @@ You will need to use an image writing tool to install the image you have downloa
 - Review your selections and click 'Flash!' to begin writing data to the SD card.
 
 ## Configure Raspberry Pi
-- Put SD
+- Insert SD
+- Connect HDMI cable
+- Connect keyboard and mouse
+- Connect power supply
+
+Raspberry Pi will boot and you will see the desktop of Raspbian:
+TODO: include image of desktop
+
+preferences->Configure-> SSH/I2C/Camera
+
+## Setup Wifi hosting
+To control the Raspberry Pi over the web interface it can be connected to your Wifi and be reached over his ip-address. But if you are for example out of the reach of your home Wifi, the Raspberry Pi has the possibility to host its own Wifi you can connect to.
+
+An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md) 
+
+Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)"
+
+
 # Software Description
 TODO: picture of nodes and their communication and whether the node is self build or built-in ROS
