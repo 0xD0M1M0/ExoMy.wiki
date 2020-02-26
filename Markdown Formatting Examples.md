@@ -1,5 +1,6 @@
 # Testing
-Copy paste your link into the wiki and check the preview there instead of commiting and pushing every time.
+Sometime experimenting with code, html, etc is needed.
+Copy paste your snipped into the wiki and check the preview there instead of commiting and pushing every time.
 
 # Unrendered Comment
 <!-- TODO: Add a picture of the tablet GUI -->
@@ -17,3 +18,11 @@ Use a / in front of the link to make it absolute in regards to the .md file.
 
 # Enumerate titlespicture
 This tool might break the section references mentioned above! (Use https://github.com/A4Vision/enumerate-markdown to enumerate titles at the end.)
+
+# Include PDF
+NOT TESTED
+<object data="http://yoursite.com/the.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="http://yoursite.com/the.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="http://yoursite.com/the.pdf">Download PDF</a>.</p>
+    </embed>
+</object>

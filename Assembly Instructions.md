@@ -3,6 +3,8 @@ At this stage you should have all your received all components, all parts printe
 
 The mechanical design consists of multiple subassemblies that are assembled first, with the final integration following.
 
+It helps to have the 3D model of the rover open on a laptop in order to see intuitivly how it is assembled.
+
 # Tools
 **Necessary Tools**
 
@@ -91,6 +93,11 @@ The proceedure is the same as for the battery hold down. Ensure this time that t
 The chassis assembly is done and the assembly continues with the assembly of the three bogies.
 
 # Bogie Assembly
+ExoMy comprises of three bogies. Two are mounted on the side and one in the rear. This locomotion design is also used on the ExoMars rover and is called triple bogie.
+
+All three bogies are designed in the same way. In fact, they are one and the same file in SolidWorks with varying dimensions for the side and rear bogie.
+Thus, only the assembly of the rear bogie will be showed. The side bogies can be assembled analoguous.
+
 ## Install Steering Motors
 	- Make sure to have the flanges oriented correctly.
 	- Don't press flange too hard on shaft for convenience.
