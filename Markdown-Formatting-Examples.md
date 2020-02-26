@@ -7,7 +7,7 @@ Copy paste your snipped into the wiki and check the preview there instead of com
 
 # Refer to Section
 NOT WORKING
-[sub-section](../Assembly-Instructions#Chassis)
+[sub-section](../wiki/Assembly-Instructions#Chassis)
 
 # Include a relative 
 Use a / in front of the link to make it absolute in regards to the .md file.
