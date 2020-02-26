@@ -15,13 +15,13 @@ It helps to have the 3D model of the rover open on a laptop in order to see intu
 * Scissors
 * Safety glasses
 
-[[/images/assembly_instructions/0_tools/DSC05662.jpg]]
+[[/images/assembly_instructions/00_tools/DSC05662.jpg]]
 
 **Optional Tools**
 
 The following tools are optional but can make the process easier and faster:
 
-[[/images/assembly_instructions/0_tools/DSC05663.jpg]]
+[[/images/assembly_instructions/00_tools/DSC05663.jpg]]
 
 # Chassis
 Required Parts:
@@ -364,7 +364,7 @@ Connect the PWM extension cables to the rear steering motor and the side drive m
 
 Install the M4x25 button head screw around which the bogie pivots into the bogie. Only screw it until it slightly comes out on the other side.
 
-[[/images/assembly_instructions/05_integration/DSC05696.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05602.jpg]]
 
 [[/images/assembly_instructions/05_integration/DSC05603.jpg]]
 
