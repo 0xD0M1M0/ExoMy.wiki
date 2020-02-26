@@ -29,6 +29,7 @@ Make sure the threaded inserts are installed in the chassis as described [here](
 
 ## Install Bogie Bearings
 Start by installing the bogie bogie bearings with the M4x12 bolts into the chassis. Make sure they are oriented with the hole positioned on the bottom.
+
 [[/images/assembly_instructions/01_chassis/DSC05428.jpg]]
 
 A drill can make the installation process faster. Be careful however not to over tighten the bolt as the thread can easily break.
@@ -53,7 +54,8 @@ Next up is the installation of the DC/DC converters using the DC/DC hold down br
 [[/images/assembly_instructions/01_chassis/DSC05451.jpg]]
 Ensure that the adjustment screw of the DC/DC converter is still accessable and located in the dedicated cutout.
 [[/images/assembly_instructions/01_chassis/DSC05454.jpg]]
-Route the battery cable allong the right wall of the chassis and tighten the cables down with zip ties.
+Route the battery cable allong the right wall of the chassis and tighten the cables down with zip ties. The USB cable is routed through the top of the battery cutout in the dedicated slot.
+<!-- TODO: Add a picture of the USB cable cutout -->
 [[/images/assembly_instructions/01_chassis/DSC05458.jpg]]
 Give the zip tie a kink before inserting it from the bottom in the three designated cutouts. 
 [[/images/assembly_instructions/01_chassis/DSC05459.jpg]]
@@ -61,11 +63,32 @@ Finally tighten and cut the zip ties.
 [[/images/assembly_instructions/01_chassis/DSC05460.jpg]]
 [[/images/assembly_instructions/01_chassis/DSC05461.jpg]]
 View of chassis after installation of the wire harness.
-[[/images/assembly_instructions/01_chassis/DSC05461.jpg]]
+[[/images/assembly_instructions/01_chassis/DSC05465.jpg]]
 
 
 ## Install Battery Hold Down
+With the wire harness secured, it is time to install the battery. Depending on which battery is needed you might have to slightly alter the design of the battery hold down bracket.
+[[/images/assembly_instructions/01_chassis/DSC05467.jpg]]
+Align the bracket with the chassis and start fastening the bracket with the M3x8 bolts. Here, the thread is cut directly into the plastic. Thus be careful not to overtighten and rip out the thread.
+
+[[/images/assembly_instructions/01_chassis/DSC05468.jpg]]
+
+It is generally good practice to first install all screws loosly and only then tighten them one by one. 
+
+[[/images/assembly_instructions/01_chassis/DSC05469.jpg]]
+
+Now insert the battery from the front with the cables coming out on the bottom.
+[[/images/assembly_instructions/01_chassis/DSC05472.jpg]]
+
+
 ## Install Raspberry Pi Hold Down
+Next install the brackets that will later hold our Raspberry Pi. The Raspberry Pi itself should not yet be installed however.
+[[/images/assembly_instructions/01_chassis/DSC05472.jpg]]
+The proceedure is the same as for the battery hold down. Ensure this time that the bracket is oriented correctly as depicted bellow.
+[[/images/assembly_instructions/01_chassis/DSC05474.jpg]]
+[[/images/assembly_instructions/01_chassis/DSC05488.jpg]]
+
+The chassis assembly is done and the assembly continues with the assembly of the three bogies.
 
 # Bogie Assembly
 ## Install Steering Motors

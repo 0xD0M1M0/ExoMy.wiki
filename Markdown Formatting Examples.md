@@ -5,10 +5,12 @@ Copy paste your link into the wiki and check the preview there instead of commit
 <!-- TODO: Add a picture of the tablet GUI -->
 
 # Refer to Section
+NOT WORKING
 [sub-section](../Assembly-Instructions#Chassis)
 
 # Include a relative 
-[[/images/assembly_instructions/01_chassis]]
+Use a / in front of the link to make it absolute in regards to the .md file.
+[[/images/beauty_shots/edu_assembly/DSC05713.jpg]]
 
 # Include a picture and set its width
 <img src="https://github.com/esa-prl/ExoMy/wiki/images/beauty_shots/edu_assembly/DSC05713.jpg" width="400">
