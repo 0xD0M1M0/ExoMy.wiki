@@ -19,7 +19,7 @@ The build consists of four main phases:
 
 Bellow you will find the wiki pages guiding you through the process.
 
-# Sourcing of parts
+# Sourcing of Parts
 
 # Manufacturing Instructions
 Find all manufacturing instructions [here](https://github.com/esa-prl/ExoMy/wiki/Manufacturing-Instructions).
