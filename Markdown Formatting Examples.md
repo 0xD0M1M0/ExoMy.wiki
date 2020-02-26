@@ -7,16 +7,21 @@ Copy paste your snipped into the wiki and check the preview there instead of com
 
 # Refer to Section
 Be aware that this methode does NOT work in the preview. It does however work on the deployed wiki. 
+
 [sub-section](../wiki/Assembly-Instructions#Chassis)
 
-# Include a relative image
-Use a / in front of the link to make it absolute in regards to the .md file.
+# Embed an image the right way
+Use a / in front of the link to make it absolute in regards to the .md file. Use a line brake above the included image as the image appears next to the text.
 [[/images/beauty_shots/edu_assembly/DSC05713.jpg]]
 
-# Include a picture and set its width
+In this case the formating is fine. In this case the formating is fine. In this case the formating is fine. In this case the formating is fine oh so fine, so fine.
+
+[[/images/beauty_shots/edu_assembly/DSC05713.jpg]]
+
+# Include a picture and change its width
 <img src="https://github.com/esa-prl/ExoMy/wiki/images/beauty_shots/edu_assembly/DSC05713.jpg" width="400">
 
-# Enumerate titlespicture
+# Enumerate titles
 This tool might break the section references mentioned above! (Use https://github.com/A4Vision/enumerate-markdown to enumerate titles at the end.)
 
 # Include PDF
