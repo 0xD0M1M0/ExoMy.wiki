@@ -6,10 +6,10 @@ Copy paste your snipped into the wiki and check the preview there instead of com
 <!-- TODO: Add a picture of the tablet GUI -->
 
 # Refer to Section
-NOT WORKING
-[sub-section](../Assembly-Instructions#Chassis)
+Be aware that this methode does NOT work in the preview. It does however work on the deployed wiki. 
+[sub-section](../wiki/Assembly-Instructions#Chassis)
 
-# Include a relative 
+# Include a relative image
 Use a / in front of the link to make it absolute in regards to the .md file.
 [[/images/beauty_shots/edu_assembly/DSC05713.jpg]]
 
