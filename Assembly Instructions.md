@@ -364,24 +364,24 @@ Connect the PWM extension cables to the rear steering motor and the side drive m
 
 Install the M4x25 button head screw around which the bogie pivots into the bogie. Only screw it until it slightly comes out on the other side.
 
-[[/images/assembly_instructions/05_integration/DSC005596.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005696.jpg]]
 
-[[/images/assembly_instructions/05_integration/DSC005503.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005603.jpg]]
 
 Feed the cables through the bogie bearing channel. Feeding the extension connectors through the bearing might take a bit of patience.
 
-[[/images/assembly_instructions/05_integration/DSC005504.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005604.jpg]]
 
 Screw the pivot bolt into the bogie bearing. In order to set the play of the bogie bearing, tighten the bolt until you feel a lot of resistance in pivoting the bogie. Then loosen it until the bogie can be rotated easily again.
 
-[[/images/assembly_instructions/05_integration/DSC005506.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005606.jpg]]
 
 Make sure there are no visible air gaps between the bogie and the chassis or the bogie and the screw head. 
 
-[[/images/assembly_instructions/05_integration/DSC005507.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005607.jpg]]
 
 The rear bogie assembled should look something like this.
-[[/images/assembly_instructions/05_integration/DSC005509.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005609.jpg]]
 
 With the cables routed into the body, it is time to hide them under the cable covers.
 
@@ -390,19 +390,19 @@ Begin with the rear cover and place it on top of the bogie. Nake sure no cables 
 Then screw the M4x16 button head into the bogie to tighten it down. Be careful not to overtighten these as the cable cover is purposfully not fully supported underneath. This makes the the cable cover bend down towards the center, which leads to a snugger fit.
 <!-- todo Double check which screw to use for this! Length and head-->
 
-[[/images/assembly_instructions/05_integration/DSC005512.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005612.jpg]]
 
 After install the screws on the outside of the bogie, insert the center screw, again making sure not to clamp down on any cables.
 
-[[/images/assembly_instructions/05_integration/DSC005513.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005613.jpg]]
 
 Proceed to the side bogie cable covers. Be careful when you mount them behind the center steering motors. Wiggle it around the cable but never force it.
 
 The installation proceedure is otherwise identical to the rear bogie cable covers.
 
-[[/images/assembly_instructions/05_integration/DSC005514.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005614.jpg]]
 
-[[/images/assembly_instructions/05_integration/DSC005515.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005615.jpg]]
 
 Now insert the cables from all bogies into the cable guidance inside of the chassis.
 
@@ -410,7 +410,7 @@ Now insert the cables from all bogies into the cable guidance inside of the chas
 
 Use velcro or zip ties to bundle the four cables coming from each bogie together to finish of the bogie installation!
 
-[[/images/assembly_instructions/05_integration/DSC005516.jpg]]
+[[/images/assembly_instructions/05_integration/DSC005616.jpg]]
 
 
 ## Install Raspberry Pi
