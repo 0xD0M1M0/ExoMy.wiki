@@ -46,13 +46,13 @@ Look of chassis after installation of bogie bearings.
 ## Install Wire Harness and DC/DC Converters
 Now install the wire harness containing the switch, connectors and dc/dc convertors.
 
-Start by inserting the power and motor switch into the chassis. Be aware of the notches that prevent the switch from rotating when installed.
+Start by inserting the power and motor switch into the chassis. Be aware of the notches that prevent the switch from rotating when installed and install the switches according to their cutouts on the chassis.
 [[/images/assembly_instructions/01_chassis/DSC05443.jpg]]
 Use your spanner or pliers to tighten the motor switch nut.
 [[/images/assembly_instructions/01_chassis/DSC05444.jpg]]
 View after installation of switches.
 [[/images/assembly_instructions/01_chassis/DSC05449.jpg]]
-Next up is the installation of the DC/DC converters using the DC/DC hold down bracket and four M3x16 bolts shown bellow.
+Next up is the installation of the DC/DC converters using the DC/DC hold down bracket and four M3x16 bolts shown bellow. Try not to press on the various components on the board as they can bend and break easily.
 [[/images/assembly_instructions/01_chassis/DSC05451.jpg]]
 Ensure that the adjustment screw of the DC/DC converter is still accessable and located in the dedicated cutout.
 [[/images/assembly_instructions/01_chassis/DSC05454.jpg]]
@@ -86,7 +86,9 @@ Now insert the battery from the front with the cables coming out on the bottom.
 ## Install Raspberry Pi Hold Down
 Next install the brackets that will later hold our Raspberry Pi. The Raspberry Pi itself should not yet be installed however.
 [[/images/assembly_instructions/01_chassis/DSC05472.jpg]]
-The proceedure is the same as for the battery hold down. Ensure this time that the bracket is oriented correctly as depicted bellow.
+The proceedure is the same as for the battery hold down.
+
+Ensure this time that the bracket is oriented correctly as depicted bellow. The upper screw holes should be closer to the port cutout on chassis.
 [[/images/assembly_instructions/01_chassis/DSC05474.jpg]]
 [[/images/assembly_instructions/01_chassis/DSC05488.jpg]]
 
@@ -96,36 +98,113 @@ The chassis assembly is done and the assembly continues with the assembly of the
 ExoMy comprises of three bogies. Two are mounted on the side and one in the rear. This locomotion design is also used on the ExoMars rover and is called triple bogie.
 
 All three bogies are designed in the same way. In fact, they are one and the same file in SolidWorks with varying dimensions for the side and rear bogie.
-Thus, only the assembly of the rear bogie will be showed. The side bogies can be assembled analoguous.
+Thus, only the assembly of the rear bogie will be showed. The side bogies will be assembled analoguous.
+
+
+[[/images/assembly_instructions/02_bogie/DSC05508.jpg]]
 
 ## Install Steering Motors
-	- Make sure to have the flanges oriented correctly.
-	- Don't press flange too hard on shaft for convenience.
+Before installing the steering motors, check that you modified as explained in the electronics section [here](../wiki/Manufacturing-Instructions#cable-routing-of-steering-servos). Make sure you install the standard and not the continuous rotation servos into the bogie!
+
+A means of fixating the bogie (vice or a second pair of hands) can help a lot in this assembly phase.
+
+To begin, remove the flange from the servo and store it together with the screw for later.
+The servo is placed into the bogie with the axis furthest away from the bogie.
+<!-- Picture of how to remove flange from servo.  -->
+
+[[/images/assembly_instructions/02_bogie/DSC05511.jpg]]
+Install the three M4x12 button screws on each side as depicted bellow. The final screw hole will be used to mount the cable cover at a later stage.
+[[/images/assembly_instructions/02_bogie/DSC05524.jpg]]
+<!-- Make annotation in picture to indicate clearer which screw is to be left free  -->
+
+Now, reinstall the flange to the servo motor. It is important to install it at the correct angle, so the wheels can later be steering +-90°.
+
+Place the flange on the shaft and rotate it until the endstop.
+[[/images/assembly_instructions/02_bogie/DSC05518.jpg]]
+Now the middle position shall be determined.
+In our case, the steering motors have a range of motion of 180°. So the flange is rotated away from the endstop by 90° to reach the middle position. If your servo has a different range of motion, you will need to move the servo by range_of_motion/2.
+[[/images/assembly_instructions/02_bogie/DSC05519.jpg]]
+
+With the servo in the middle position, remove the flange and place it in a 45° rotate orientation as shown bellow.
+[[/images/assembly_instructions/02_bogie/DSC05520.jpg]]
+[[/images/assembly_instructions/02_bogie/DSC05521.jpg]]
+
+Mount the flange screw to finish the motor installation.
+[[/images/assembly_instructions/02_bogie/DSC05522.jpg]]
+
+
 ## Install Driving Motors on Wheel Brackets
-	- Leave Wheels out!
+Next, the driving motors shall be installed in the wheel brackets. You can do this directly for all six wheel brackets.
+
+[[/images/assembly_instructions/02_bogie/DSC05527.jpg]]
+
+Again, make sure you have the continuous rotation servo.
+
+Begin with routing the cable through the wheel bracket.
+[[/images/assembly_instructions/02_bogie/DSC05530.jpg]]
+The cable should be sitting neatly in the cable channel behind the motor. Make sure it does not stick out of the wheel bracket at the bottom.
+[[/images/assembly_instructions/02_bogie/DSC05531.jpg]]
+With the cable snuggly routed, it is time to fasten the motor to the bracket. Use again the M4x12 button head screws.
+[[/images/assembly_instructions/02_bogie/DSC05532.jpg]]
+Do not install the wheels yet. First, the driving motors have to be calibrated, which will be done in the final integration.
+[[/images/assembly_instructions/02_bogie/DSC05534.jpg]]
+
+
 ## Install Wheel Assembly
+Almost done. 
+[[/images/assembly_instructions/02_bogie/DSC05535.jpg]]
+
+Make sure the servos are positioned in the middle position as described above. Now place the wheel bracket under the servo flange.
+[[/images/assembly_instructions/02_bogie/DSC05536.jpg]]
+Move the cable all the way to the back, so it is flush against the wheel bracket.
+[[/images/assembly_instructions/02_bogie/DSC05537.jpg]]
+
+Slide the wheel bracket mounting plate in. This bracket will also clamp and fixate the cable of the driving motor.
+[[/images/assembly_instructions/02_bogie/DSC05536.jpg]]
+[[/images/assembly_instructions/02_bogie/DSC05537.jpg]]
+
+Rotate the servo so you have access to the two mounting holes.
+Use the M3x8 socket head screws to fixate the wheelbracket to the steering motor.
+[[/images/assembly_instructions/02_bogie/DSC05540.jpg]]
+[[/images/assembly_instructions/02_bogie/DSC05541.jpg]]
+
 ## Route Cables and Fix with Zip Ties
+
+- Extension cables only fit one way, so don't force it.
+- Tighten cable ties only loosly
 
 # Head
 ## Install Eyes
 ## Install Mouth
 ## Insert Hat
-	- Leave Camera out!
+- Leave Camera out!
 
 # Top
 ## Install Solar Panels
 ## Install Mast and Head
-
+- Plug camera only in with power off.
 
 # Integration
 ## Mount Bogies to Chassis
+- easier with two people
+
 ## Install Raspberry Pi
+- only three standoffs because of wifi
+
 ## Connect Wire Harness
 ## Install Cable Covers
 ## Connect Cables
+- triple check that PWM are connected correctly
+
+
 ## Install Top
-	- Install Camera after top is mounted
+- Install Camera after top is mounted
+
 ## Insert Battery
+- Make sure battery switch is off.
+
 ## Turn ExoMy on! :)
+- Checklist before turning it on
+
 ## Calibrate Driving Motors
 ## Install Wheels
