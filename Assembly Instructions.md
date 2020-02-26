@@ -15,13 +15,13 @@ It helps to have the 3D model of the rover open on a laptop in order to see intu
 * Scissors
 * Safety glasses
 
-[[/images/assembly_instructions/00_tools/DSC05662.jpg]]
+[[/images/assembly_instructions/0_tools/DSC05662.jpg]]
 
 **Optional Tools**
 
 The following tools are optional but can make the process easier and faster:
 
-[[/images/assembly_instructions/00_tools/DSC05663.jpg]]
+[[/images/assembly_instructions/0_tools/DSC05663.jpg]]
 
 # Chassis
 Required Parts:
@@ -258,86 +258,86 @@ The cable cover will only be installed at final integration so put aside and car
 # Head
 ExoMy's head consists of eyes, a mouth and a Raspberry Pi camera.
 
-[[/images/assembly_instructions/03_head/DSC05558.jpg]]
+[[/images/assembly_instructions/03_head/DSC05560.jpg]]
 
 ## Install Eyes
 Begin by inserting the pupil into the eye white. Gently push it into the eye white. Pay attention that you insert the pupil from the correct side as depicted bellow.
 
-[[/images/assembly_instructions/03_head/DSC005561.jpg]]
+[[/images/assembly_instructions/03_head/DSC05561.jpg]]
 
-[[/images/assembly_instructions/03_head/DSC005562.jpg]]
+[[/images/assembly_instructions/03_head/DSC05562.jpg]]
 
 With both eyes assembled you can install them into the head. Take the M3x6 countersink screws and mount the eyes to the head. The threads are once again cut. Pay attention not to overtighten the screws as the screw hole is not very deep.
 
-[[/images/assembly_instructions/03_head/DSC005567.jpg]]
+[[/images/assembly_instructions/03_head/DSC05567.jpg]]
 
-[[/images/assembly_instructions/03_head/DSC005568.jpg]]
+[[/images/assembly_instructions/03_head/DSC05568.jpg]]
 
-[[/images/assembly_instructions/03_head/DSC005570.jpg]]
+[[/images/assembly_instructions/03_head/DSC05570.jpg]]
 
 ## Install Mouth
 
 The mouth is held in place by a 3D printed spring that pushes down on it. To remove and install the mouth, the spring shall be pushed up.
 
-[[/images/assembly_instructions/03_head/DSC005571.jpg]]
+[[/images/assembly_instructions/03_head/DSC05571.jpg]]
 
 Install the spring using the same M3x6 countersink screws as used for the eyes.
 
-[[/images/assembly_instructions/03_head/DSC005572.jpg]]
+[[/images/assembly_instructions/03_head/DSC05572.jpg]]
 
 To install the mouth push up the latch from the back of the head.
 
-[[/images/assembly_instructions/03_head/DSC005573.jpg]]
+[[/images/assembly_instructions/03_head/DSC05573.jpg]]
 <!-- TODO: Better picture of how to install mouth -->
 
-[[/images/assembly_instructions/03_head/DSC005574.jpg]]
+[[/images/assembly_instructions/03_head/DSC05574.jpg]]
 
 ## Mount Camera
 Next, the camera will be installed.
 
-[[/images/assembly_instructions/03_head/DSC005588.jpg]]
+[[/images/assembly_instructions/03_head/DSC05588.jpg]]
 
 Use the M2x5 screws to mount the camera. Pay attention that it faces the right way. Do not connect the cable. This will be done at a later stage.
 
-[[/images/assembly_instructions/03_head/DSC005589.jpg]]
+[[/images/assembly_instructions/03_head/DSC05589.jpg]]
 
 Then screw in the two M3x8 screws so they stay in place. Leave the camera out for now.
-[[/images/assembly_instructions/03_head/DSC005590.jpg]]
+[[/images/assembly_instructions/03_head/DSC05590.jpg]]
 
 With the screws in place, you can now hook the camera over the top and tighten the screws.
-[[/images/assembly_instructions/03_head/DSC005591.jpg]]
+[[/images/assembly_instructions/03_head/DSC05591.jpg]]
 
-[[/images/assembly_instructions/03_head/DSC005592.jpg]]
+[[/images/assembly_instructions/03_head/DSC05592.jpg]]
 
 # Top Assembly
 
 The top assembly comprises of the solar panels, the top, the head and the mast.
 
-[[/images/assembly_instructions/04_top/DSC005577.jpg]]
+[[/images/assembly_instructions/04_top/DSC05577.jpg]]
 
 ## Install Solar Panels
 Begin by installing the solar panels onto the top. They solar panels are screwed in from the bottom using M3x8 socket head screws.
 
-[[/images/assembly_instructions/04_top/DSC005578.jpg]]
+[[/images/assembly_instructions/04_top/DSC05578.jpg]]
 
-[[/images/assembly_instructions/04_top/DSC005579.jpg]]
+[[/images/assembly_instructions/04_top/DSC05579.jpg]]
 
-[[/images/assembly_instructions/04_top/DSC005580.jpg]]
+[[/images/assembly_instructions/04_top/DSC05580.jpg]]
 
-[[/images/assembly_instructions/04_top/DSC005581.jpg]]
+[[/images/assembly_instructions/04_top/DSC05581.jpg]]
 
 ## Install Mast and Head
 Nextn mount the mast to the head using the same M3x8 socket head screws.
 
-[[/images/assembly_instructions/04_top/DSC005582.jpg]]
+[[/images/assembly_instructions/04_top/DSC05582.jpg]]
 
 Then mount the mast and head to the top.
 
-[[/images/assembly_instructions/04_top/DSC005584.jpg]]
+[[/images/assembly_instructions/04_top/DSC05584.jpg]]
 
 The final top assembly should be sneakly smiling at you as shown bellow.
 
-[[/images/assembly_instructions/04_top/DSC005594.jpg]]
+[[/images/assembly_instructions/04_top/DSC05594.jpg]]
 
 
 
@@ -347,7 +347,7 @@ This is the final stage of the build and soon you will be able to drive ExoMy!
 
 In the final integration, the bogies will be mated with the chassis, the electronic connected, the motors calibrated and finally the wheels installed.
 
-[[/images/assembly_instructions/05_integration/DSC005596.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05596.jpg]]
 
 A cardboard box (or the dedicated ExoMy maintenance stand (coming soon)) help with the installation of the bogies. The box should be a bit thinner then the body and high enough so the wheel brackets + wheels do not touch the table.
 
@@ -356,32 +356,32 @@ The installation of the bogie is quite a bit easier if the chassis if done by tw
 
 The first step is to give ExoMy a pair of legs by installing the three bogies.
 
-[[/images/assembly_instructions/05_integration/DSC005599.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05599.jpg]]
 
 Connect the PWM extension cables to the rear steering motor and the side drive motors. The cables of the side steering motors should be long enough to reach the PWM control board.
 
-[[/images/assembly_instructions/05_integration/DSC005601.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05601.jpg]]
 
 Install the M4x25 button head screw around which the bogie pivots into the bogie. Only screw it until it slightly comes out on the other side.
 
-[[/images/assembly_instructions/05_integration/DSC005696.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05696.jpg]]
 
-[[/images/assembly_instructions/05_integration/DSC005603.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05603.jpg]]
 
 Feed the cables through the bogie bearing channel. Feeding the extension connectors through the bearing might take a bit of patience.
 
-[[/images/assembly_instructions/05_integration/DSC005604.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05604.jpg]]
 
 Screw the pivot bolt into the bogie bearing. In order to set the play of the bogie bearing, tighten the bolt until you feel a lot of resistance in pivoting the bogie. Then loosen it until the bogie can be rotated easily again.
 
-[[/images/assembly_instructions/05_integration/DSC005606.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05606.jpg]]
 
 Make sure there are no visible air gaps between the bogie and the chassis or the bogie and the screw head. 
 
-[[/images/assembly_instructions/05_integration/DSC005607.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05607.jpg]]
 
 The rear bogie assembled should look something like this.
-[[/images/assembly_instructions/05_integration/DSC005609.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05609.jpg]]
 
 With the cables routed into the body, it is time to hide them under the cable covers.
 
@@ -390,19 +390,19 @@ Begin with the rear cover and place it on top of the bogie. Nake sure no cables 
 Then screw the M4x16 button head into the bogie to tighten it down. Be careful not to overtighten these as the cable cover is purposfully not fully supported underneath. This makes the the cable cover bend down towards the center, which leads to a snugger fit.
 <!-- todo Double check which screw to use for this! Length and head-->
 
-[[/images/assembly_instructions/05_integration/DSC005612.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05612.jpg]]
 
 After install the screws on the outside of the bogie, insert the center screw, again making sure not to clamp down on any cables.
 
-[[/images/assembly_instructions/05_integration/DSC005613.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05613.jpg]]
 
 Proceed to the side bogie cable covers. Be careful when you mount them behind the center steering motors. Wiggle it around the cable but never force it.
 
 The installation proceedure is otherwise identical to the rear bogie cable covers.
 
-[[/images/assembly_instructions/05_integration/DSC005614.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05614.jpg]]
 
-[[/images/assembly_instructions/05_integration/DSC005615.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05615.jpg]]
 
 Now insert the cables from all bogies into the cable guidance inside of the chassis.
 
@@ -410,7 +410,7 @@ Now insert the cables from all bogies into the cable guidance inside of the chas
 
 Use velcro or zip ties to bundle the four cables coming from each bogie together to finish of the bogie installation!
 
-[[/images/assembly_instructions/05_integration/DSC005616.jpg]]
+[[/images/assembly_instructions/05_integration/DSC05616.jpg]]
 
 
 ## Install Raspberry Pi
