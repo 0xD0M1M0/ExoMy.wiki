@@ -1,27 +1,25 @@
-# ExoMy
+# ExoMy - Wiki
 
-ExoMy is a 3D printed robot inspired by ExoMars developed at the European Space Agency.
-All the CAD files, bill of material and code of ExoMy are open source and it is design with off the shelve components.
+This wiki contains step by step instructions how the 3D-printed rover ExoMy can be built, controlled and customized.
 
-[[images/ExoMy.jpg]]
+[[/images/renderings/2020_02_25.JPG]]
 
-
-# Features
-#### Ease of use
-ExoMy can be controlled using a web interface for smartphones, tablet or laptops as well as a standard gamepad.
-The robust design allows kids to playfully experience the fascination of a planetary explorer. 
+# Prerequisits
 <!-- TODO: Add a picture of the tablet GUI -->
+These instructions assume basic technical skills. Soldering  and a screw driver is able to build ExoMy. Children should be supervised during the building process.  
+It is normal for things to fail as 3D printing can still contain a lot of uncertainties and variance.
 
-#### Locomotion
-ExoMy features a triple bogie configuration as found on ExoMars. The 6 steerable wheels allow ExoMy to crab, turn on the spot and drive a generic ackerman.
+# Build Plan
+The build consists of four main phases:
 
-<!-- TODO: Add GIF of Locomotion Modes -->
+1. Sourcing of necessary materials, parts and tools.
+2. Manufacturing of 3D printed parts and electronics.
+3. Assembly and integration of ExoMy.
+4. Software installation, calibration and testing.
 
-#### Sensing
-A Raspberry Pi camera integrated in the head allows teleoperation and the implementation of computer vision algorithms.
+Bellow you will find the wiki pages guiding you through the process.
 
-#### Customizability
-The hat and mouth can be easily exchanged and customized. This allows you to make your very own ExoMy a complete one off. Advanced customizations are also no problem as all hardware and software files are open source.
+# Sourcing of parts
 
 # Manufacturing Instructions
 Find all manufacturing instructions [here](https://github.com/esa-prl/ExoMy/wiki/Manufacturing-Instructions).
@@ -29,5 +27,5 @@ Find all manufacturing instructions [here](https://github.com/esa-prl/ExoMy/wiki
 # Assembly Instructions
 Find all assembly instructions [here](https://github.com/esa-prl/ExoMy/wiki/Assembly-Instructions).
 
-# Software Usage
-Find all software instructions [here](https://github.com/esa-prl/ExoMy_Software).
+# Software Instructions
+Find all software instructions [here](https://github.com/esa-prl/ExoMy/wiki/Software-Instructions).
