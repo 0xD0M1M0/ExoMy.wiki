@@ -6,6 +6,8 @@ Hats
 ffmpeg -i hats.mp4 -vf "fps=1,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 1 hats.gif
 Drive
 ffmpeg -i drive.mp4 -vf "fps=2,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 1 drive.gif
+Drive Motor Bias
+ffmpeg -i MAH05641.MP4 -vf "fps=10,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 1 drive_motor_calibration.gif
 
 Images to Video for TimeLapse
 ffmpeg -framerate 24 -start_number 0020089 -i G%07d.JPG -vframes 3693 ../timelapse.mp4

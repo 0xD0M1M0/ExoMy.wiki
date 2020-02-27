@@ -340,7 +340,6 @@ The final top assembly should be sneakly smiling at you as shown bellow.
 [[/images/assembly_instructions/04_top/DSC05594.jpg]]
 
 
-
 # Final Integration
 
 This is the final stage of the build and soon you will be able to drive ExoMy!
@@ -350,6 +349,9 @@ In the final integration, the bogies will be mated with the chassis, the electro
 [[/images/assembly_instructions/05_integration/DSC05596.jpg]]
 
 A cardboard box (or the dedicated ExoMy maintenance stand (coming soon)) help with the installation of the bogies. The box should be a bit thinner then the body and high enough so the wheel brackets + wheels do not touch the table.
+
+Watch the timelapse of our assembly by clicking on the image bellow to get an impression of the build.
+[![Final Integration Timelapse](http://img.youtube.com/vi/nEFeNhdgPPQ/0.jpg)](http://www.youtube.com/watch?v=nEFeNhdgPPQ "Final Integration Timelapse")
 
 ## Mount Bogies to Chassis
 The installation of the bogie is quite a bit easier if the chassis if done by two people together. It's also more fun! :)
@@ -505,12 +507,13 @@ Now, the motor configuration is known and the driving motors can be calibrated.
 
 The Parallax continuous rotation motor features a small potentiometer that allows the tuning of the stop position.
 
-
 Flip ExoMy on it's head to easier access the adjustment screws located at the bottom of the driving servo.
 
 [[/images/assembly_instructions/05_integration/DSC05642.jpg]]
 
 The following script will send the PWM stop signal to the driving servos. Then adjust the potentiometer with a screwdriver until the motor does not move anymore. This is easier to see with a flange installed on the motor. Do this for all six driving motors.
+
+[[/images/assembly_instructions/05_integration/drive_motor_calibration.gif]]
 
 <!-- TODO Add instructions how to run script-->
 ## Calibrate Steering Motors
