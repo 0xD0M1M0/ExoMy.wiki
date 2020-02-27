@@ -71,7 +71,55 @@ You will need to use an image writing tool to install the image you have downloa
 Raspberry Pi will boot and you will see the desktop of Raspbian:
 TODO: include image of desktop
 
+Follow the configuration steps:
+- Set country/language
+- Set Wifi
+- Update software
+
+Per default some functions of the Raspberry Pi are deactivated. To use them we first have to activate them:
+
 preferences->Configure-> SSH/I2C/Camera
+change hostname
+You are asked to do a reboot.
+
+## Install Software
+### OS update
+Open terminal with `ctrl + alt + t` or by clicking on the terminal symbol on the desktop.
+ToDO: Add picture of terminal symbol
+
+Run:  
+`sudo apt-get update`  
+`sudo apt-get full-upgrade`  
+This will update all programs to the newest version. This may take a while.
+
+
+### Install Docker
+```zsh
+curl -fsSL https://get.docker.com -o get-docker.sh
+sudo sh get-docker.sh
+sudo usermod -aG docker pi
+sudo reboot now
+```
+[More information](https://docs.docker.com/install/linux/docker-ce/debian/#install-using-the-convenience-script)
+
+Test the docker installation with:
+```console
+docker run hello-world
+```
+### Get source code
+First we need to get all the source code from GitHub:
+```bash
+git clone https://github.com/esa-prl/ExoMy_Software.git ExoMy
+```  
+This downloads all the required source code to a folder called ExoMy.
+
+### Setup docker container
+`cd ExoMy`  
+This will move into the directory containing all the code.
+
+`docker build -t exomy .`  
+This will create a docker image called `exomy` from the provided `Dockerfile`. This process may take a while.
+
 
 ## Setup Wifi hosting
 To control the Raspberry Pi over the web interface it can be connected to your Wifi and be reached over his ip-address. But if you are for example out of the reach of your home Wifi, the Raspberry Pi has the possibility to host its own Wifi you can connect to.
@@ -79,6 +127,9 @@ To control the Raspberry Pi over the web interface it can be connected to your W
 An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md) 
 
 Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)"
+
+## Trouble Shooting
+If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot process. Best option is to flash the SD card again.
 
 
 # Software Description
