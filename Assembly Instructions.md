@@ -108,7 +108,7 @@ Now insert the battery from the front with the cables coming out on the bottom.
 
 
 ## Install Raspberry Pi Hold Down
-Next install the brackets that will later hold our Raspberry Pi. The Raspberry Pi itself should not yet be installed however.
+Next, install the brackets that will later hold our Raspberry Pi. The Raspberry Pi itself should not yet be installed however.
 
 [[/images/assembly_instructions/01_chassis/DSC05472.jpg]]
 
@@ -327,7 +327,7 @@ Begin by installing the solar panels onto the top. They solar panels are screwed
 [[/images/assembly_instructions/04_top/DSC05581.jpg]]
 
 ## Install Mast and Head
-Nextn mount the mast to the head using the same M3x8 socket head screws.
+Next, mount the mast to the head using the same M3x8 socket head screws.
 
 [[/images/assembly_instructions/04_top/DSC05582.jpg]]
 
@@ -413,32 +413,176 @@ Use velcro or zip ties to bundle the four cables coming from each bogie together
 [[/images/assembly_instructions/05_integration/DSC05616.jpg]]
 
 
-## Install Raspberry Pi
-- only three standoffs because of wifi
+## Install Electronics
 
-## Connect Wire Harness
-## Install Cable Covers
-## Connect Cables
-- triple check that PWM are connected correctly
+Use the standoffs to fix the Raspberry Pi into the chassis. Do not place a stand off in the corner next to the wifi antenna (corner next to GPIO pins). The metal from the standoff and screw will drasticily reduce the performance of the wifi antenna.
 
+Route the cables from the left bogie between the chassis and the Pi before installing it.
 
-## Install Top
-- Plug camera only in with power off.
-- Install Camera after top is mounted
+Tighten the standoffs using 4 mm socket, wrench or your pliers. You can align the holder with the Pi by reaching in through the battery hole in the front.
 
-## Insert Hat
+[[/images/assembly_instructions/05_integration/DSC05617.jpg]]
 
-## Insert Battery
-- Make sure battery switch is off.
+Connect the USB cable to the Raspberry Pi. If your connector does not fit from the front, you might have installed the Raspberry Pi holder the wrong way around. In that case remove the Pi and install the holders the other way around.
 
-## Turn ExoMy on! :)
-- Checklist before turning it on
+[[/images/assembly_instructions/05_integration/DSC05627.jpg]]
 
-## Determine Mapping
+Plug in the Raspberry Pi camera extension cable to the header. Make sure the contacts are facing the correct way as shown bellow.
+
+[[/images/assembly_instructions/05_integration/DSC05619.jpg]]
+
+With the cable plugged in, double check that the cable is seated properly. The contacts should align parallel to the connector. Then secure the cable in place by pressing down on the connector bracket.
+
+[[/images/assembly_instructions/05_integration/DSC05620.jpg]]
+
+Then, feed the cable through the PWM expansion hat.
+
+[[/images/assembly_instructions/05_integration/DSC05622.jpg]]
+
+Make sure no battery is installed before this step. While it says +5V on the hat, it is no problem to operate the hat with the 6.4 V the DC/DC converters have been set to. Finally, connect the cables from the DC/DC converter to + and GND.
+
+[[/images/assembly_instructions/05_integration/DSC05624.jpg]]
+
+Align the PWM board to the Raspberry Pi and gently push it down with both hands.
+
+[[/images/assembly_instructions/05_integration/DSC05625.jpg]]
+
+[[/images/assembly_instructions/05_integration/DSC05626.jpg]]
+
+Secure the PWM board using the three M2.5 screws. Verify that you ommited the standoff and screw in the bottom right corner.
+
+[[/images/assembly_instructions/05_integration/DSC05627.jpg]]
+
+Now connect the PWM cables to the hat. It is **very** important you connect the cables the right way around.
+Black=GND, White=signal and Red=+V. Compare this with the labeling on the board and install your cables.
+Where you connect the motors on the other hand does not matter, as the mapping will be set and in a configuration proceedure later on.
+
+With all your cables installed, check again that all cables are connected correctly in respect the GND, +V and signal.
+
+[[/images/assembly_instructions/05_integration/DSC05627.jpg]]
+
+## Configuration Setup
+
+Check that both your power and motor switches are in the OFF positions.
+
+[[/images/assembly_instructions/05_integration/DSC05633.jpg]]
+
+Connect now the LIPO alarm to the battery. Make sure the red cable of the LIPO balancer plug is on the inside of the LIPO alarm as shown here.
+
+[[/images/assembly_instructions/05_integration/DSC05631.jpg]]
+
+Slide the battery in and connect the battery to the on board electronics. Do not switch ExoMy on yet!
+
+[[/images/assembly_instructions/05_integration/DSC05627.jpg]]
+
+Connect keyboard, mouse and a HDMI display to begin the calibration and configuration setup.
+
+[[/images/assembly_instructions/05_integration/DSC05634.jpg]]
+
+[[/images/assembly_instructions/05_integration/DSC05635.jpg]]
+
+Before starting ExoMy, go through the following checklist to eliminate potential error sources that might damage your hardware:
+
+- Is the battery charged?
+- Is the USB cable connected?
+- Is the HDMI cable properly connected?
+- Are the cables powering the PWM hat correctly plugged into +V and GND?
+- Are ALL PWM cables plugged in the right way around?
+
+If you can say yes to all these points it is finally time to turn on ExoMy! Activate first the power, then the motor switch and you should see your Raspberry Pi boot up on the screen.
+
+## Configure Motor Mapping
+
+It is not known which motor is connected to which pin. Thus, a Python script will help you with determining the mapping.
+
+The script goes from pin to pin asking you each time if and which motor moved. This configuration is saved into a config file which is loaded by all motor control programs.
+
+<!-- TODO Add instructions how to run script-->
+
+Now, the motor configuration is known and the driving motors can be calibrated.
 
 ## Calibrate Driving Motors
 
+The Parallax continuous rotation motor features a small potentiometer that allows the tuning of the stop position.
+
+
+Flip ExoMy on it's head to easier access the adjustment screws located at the bottom of the driving servo.
+
+[[/images/assembly_instructions/05_integration/DSC05642.jpg]]
+
+The following script will send the PWM stop signal to the driving servos. Then adjust the potentiometer with a screwdriver until the motor does not move anymore. This is easier to see with a flange installed on the motor. Do this for all six driving motors.
+
+<!-- TODO Add instructions how to run script-->
 ## Calibrate Steering Motors
 
+The driving motor zero positions need to be calibrated to ensure that ExoMy drives where it's supposed to. This is achieved using a software correction however.
+
+<!-- TODO Add instructions how to run script-->
 
 ## Install Wheels
+
+With the motors configured and calibrated, it is now time to install the wheels.
+
+Begin by removing the flanges from the driving motors.
+
+[[/images/assembly_instructions/05_integration/DSC05643.jpg]]
+
+Place the flange into the wheel
+
+[[/images/assembly_instructions/05_integration/DSC05644.jpg]]
+
+Insert the wheel fixing plate on top of the flange and secure it with two M3x8 socket head screws.
+
+[[/images/assembly_instructions/05_integration/DSC05646.jpg]]
+
+
+Do this for all six wheels.
+
+[[/images/assembly_instructions/05_integration/DSC05648.jpg]]
+
+With the rover still upside down, install the wheels to each driving motor. Pay attention not to over tighten the screw as the thread could be ripped out.
+
+[[/images/assembly_instructions/05_integration/DSC05649.jpg]]
+
+[[/images/assembly_instructions/05_integration/DSC05650.jpg]]
+
+## Install Top Assembly
+
+Flip the rover on its wheels and pat yourself on the shoulder. You're almost done. 
+
+First, **switch the rover off**. Connecting the camera while the Raspberry Pi is powered can destroy the camera.
+
+Guide the camera cable through the neck and into the head. Now screw the top assembly onto the chassis using the four M3x8 socket head screws.
+The threaded inserts might squeak a bit, but that is no problem.
+
+[[/images/assembly_instructions/05_integration/DSC05653.jpg]]
+
+Now, connect the camera cable to the camera. The contacts should be facing the same direction as the camera as shown bellow.
+
+[[/images/assembly_instructions/05_integration/DSC05654.jpg]]
+
+Next, slide the camera down onto the screws and tighten them.
+
+[[/images/assembly_instructions/05_integration/DSC05656.jpg]]
+
+Add the port cover to the side by guiding it in from the top.
+
+[[/images/assembly_instructions/05_integration/DSC05658.jpg]]
+
+[[/images/assembly_instructions/05_integration/DSC05659.jpg]]
+
+And install the drill to close off the body. You can keep the HDMI connected by routing it through the cutout on the bottom.
+
+[[/images/assembly_instructions/05_integration/DSC05660.jpg]]
+
+As a final step, insert a hat of your choice into the back of the head to finish the assembly of ExoMy!
+
+[[/images/assembly_instructions/05_integration/DSC05667.jpg]]
+
+[[/images/assembly_instructions/05_integration/DSC05657.jpg]]
+
+Congrats!
+
+[[/images/beauty_shots/edu_assembly/DSC05713.jpg]]
+
+Head over to the [[Operation Instructions|Operation-Instructions]] to learn how to drive ExoMy!

@@ -35,4 +35,4 @@ Find all operating instructions [here](https://github.com/esa-prl/ExoMy/wiki/Ope
 
 # Contribution Guidelines
 Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
-Go [here](https://github.com/esa-prl/ExoMy/wiki/Contribution-Guidlines) to find out how you can contribute to ExoMy.
+Go [here](https://github.com/esa-prl/ExoMy/wiki/Contribution-Guidlines0) to find out how you can contribute to ExoMy.
