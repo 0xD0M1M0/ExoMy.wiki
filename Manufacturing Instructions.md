@@ -104,11 +104,46 @@ Activate the main switch and measure now the voltage between the two output term
 
 Check in the motor datasheet, what the maximum rated voltage of the motors is. Our motors are rate to 6V, so the motor's DC/DC is set to 6V in the same way as the Raspi DC/DC converter.
 
-
 ## Soldering of PWM board
 <!-- TODO by education -->
-## Cable Routing of Steering Servos
-- Use safety glasses for installation
+
+## (Optional) Cable Routing of Steering Servos
+For a cleaner asthetic and 100 style points, it is recommended to route the cable of the steering motors inside of the casing instead of externally.
+
+<!-- TODO Add before and after Picture -->
+*This step isn't required, but neither is bathing. Think about it.*
+
+Begin by fixing the motor in a vise and removing the screws.
+
+[[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05493.jpg]]
+
+Remove the cap to reveal the PCB.
+
+[[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05496.jpg]]
+
+Next, **carefully** cut a slit into the black plastic seal using pliers. It will be move to the other side of the casing after rerouting the cable.
+
+[[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05497.jpg]]
+
+[[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05498.jpg]]
+
+The cable will afterwards run accross the PCB. The Pins from the components would spike it and create a short.
+
+It is thus very important to cut the pins as short as possible. Use your pliers to carefully cut the pin in the center, where the cable will be laying.
+
+Do not cut multiple pins at the time as you could rip out traces from the circuit board by doing so.
+
+**The cut off pins will fly away! Wear safety glasses!**
+
+[[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05500.jpg]]
+
+Route the cable accross the freshly cut path and reattach the previously cut cable seal.
+
+[[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05503.jpg]]
+
+Now, reinstall the cap. Make sure reorient it so the cutout in the cap is on the side of the seal! Otherwise, your cable will not fit.
+
+[[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05504.jpg]]
 
 ## Testing of Electronics
 - Raspberry pi will not display via HDMI if it is not connected to it before boot.
