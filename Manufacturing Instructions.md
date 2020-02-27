@@ -43,6 +43,8 @@ In ExoMy, this is the top cover which carries the solar panels and mast/head uni
 
 The easiest way to install the threaded inserts is to use a soldering iron. Place them on the tip and slowly insert them into the part as shown bellow and [here](https://www.youtube.com/watch?v=KUEFhiFB6Zs)
 
+Practice on a test print before installing them into the body. It would be a shame to ruin such a large print.
+
 [[/images/manufacturing_instructions/printing/DSC05425.jpg]]
 
 ## (Optional) Multi Color Printing for Solar Panels
@@ -68,9 +70,43 @@ Open P26_Hat.SLDPRT. In the Configurations tab you will see all the hats designe
 Import the P26_Hat_Default.STEP file into your CAD software and start designing your hat!
 
 # Electronics
+
+## Tools
+
+**Necessary Tools**
+* Soldering iron and lead
+* Pliers
+* Multimeter 
+
+**Optional Tools**
+* Helping hands
+* Insulation stripping tool
+
+[[/images/manufacturing_instructions/electronics/00_tools/DSC05666.jpg]]
+
+[[/images/manufacturing_instructions/electronics/00_tools/DSC05434_Multimeter_Only.jpg]]
+
 ## Soldering of Wire Harness
+<!-- TODO by education -->
 ## Setting DC/DC Converters Voltages
+
+The output voltage of the DC/DC converters can be adjested using the blue potentiometer. It is important to carefully set the correct voltage in order not to damage the Raspberry Pi or the motors. You will need the wire harness, that you finished in the previous step, the LIPO, a thin flathead screwdriver and a multimeter (preferably with some clamps).
+
+[[/images/manufacturing_instructions/electronics/00_tools/DSC05434.jpg]]
+
+Turn off the power and motor switch and connect the LIPO to the wire harness.
+
+Identify the DC/DC converter connected to the USB cable. This will power the Raspberry Pi and should be set to 5V.
+
+Activate the main switch and measure now the voltage between the two output terminals on Raspi DC/DC converter. It helps to use a friend or some multimeter clamps to hold a steady connection to the terminals while you adjust the potentiometer.
+
+[[/images/manufacturing_instructions/electronics/00_tools/DSC05639.jpg]]
+
+Check in the motor datasheet, what the maximum rated voltage of the motors is. Our motors are rate to 6V, so the motor's DC/DC is set to 6V in the same way as the Raspi DC/DC converter.
+
+
 ## Soldering of PWM board
+<!-- TODO by education -->
 ## Cable Routing of Steering Servos
 - Use safety glasses for installation
 

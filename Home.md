@@ -29,3 +29,10 @@ Find all assembly instructions [here](https://github.com/esa-prl/ExoMy/wiki/Asse
 
 # Software Instructions
 Find all software instructions [here](https://github.com/esa-prl/ExoMy/wiki/Software-Instructions).
+
+# Operating Instructions
+Find all operating instructions [here](https://github.com/esa-prl/ExoMy/wiki/Operation-Instructions).
+
+# Contribution Guidelines
+Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
+Go [here](https://github.com/esa-prl/ExoMy/wiki/Contribution-Guidlines0) to find out how you can contribute to ExoMy.
