@@ -351,6 +351,7 @@ In the final integration, the bogies will be mated with the chassis, the electro
 A cardboard box (or the dedicated ExoMy maintenance stand (coming soon)) help with the installation of the bogies. The box should be a bit thinner then the body and high enough so the wheel brackets + wheels do not touch the table.
 
 Watch the timelapse of our assembly by clicking on the image bellow to get an impression of the build.
+
 [![Final Integration Timelapse](http://img.youtube.com/vi/nEFeNhdgPPQ/0.jpg)](http://www.youtube.com/watch?v=nEFeNhdgPPQ "Final Integration Timelapse")
 
 ## Mount Bogies to Chassis
