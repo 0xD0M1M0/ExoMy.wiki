@@ -34,7 +34,7 @@ Start by installing the bogie bogie bearings with the M4x12 bolts into the chass
 
 [[/images/assembly_instructions/01_chassis/DSC05428.jpg]]
 
-A drill can make the installation process faster. Be careful however not to over-tighten the bolt as the thread can easily break; meaning the nut could rotate freely without holding the parts together.
+A drill can make the installation process faster. Be careful however not to over-tighten the bolt as the thread can easily break; meaning the screw could rotate freely without holding the parts together.
 
 [[/images/assembly_instructions/01_chassis/DSC05429.jpg]]
 
@@ -118,7 +118,7 @@ Ensure this time that the bracket is oriented correctly as depicted bellow. The 
 
 [[/images/assembly_instructions/01_chassis/DSC05474.jpg]]
 
-Don't worry if they don't look straight at this stage, the Raspberry Pi mounting holes will pull align them later.
+Don't worry if they don't look straight at this stage, the Raspberry Pi mounting screw will align the brackets later.
 
 [[/images/assembly_instructions/01_chassis/DSC05488.jpg]]
 
@@ -133,12 +133,12 @@ Thus, only the assembly of the rear bogie will be showed. The side bogies should
 [[/images/assembly_instructions/02_bogie/DSC05508.jpg]]
 
 ## Install Steering Motors
-Before installing the steering motors, check that you modified as explained in the electronics section [here](../wiki/Manufacturing-Instructions#cable-routing-of-steering-servos). Make sure you install the standard, 180 degree rotation, and not the continuous rotation servos into the bogie!
+Before installing the steering motors, check that you modified them as explained in the electronics section [here](../wiki/Manufacturing-Instructions#cable-routing-of-steering-servos). Make sure you install the standard, 180 degree rotation, and not the continuous rotation servos into the bogie!
 
 A means of restraining the bogie (vice or a second pair of hands) can help a lot in this assembly phase.
 
 To begin, remove the cross-shaped flange from the servo and store it together with the screw for later.
-The servo is placed into the bogie with the axis furthest away from the bogie, as shown below;
+The servo is placed into the bogie with the axis furthest away from the bogie, as shown below.
 <!-- Picture of how to remove flange from servo.  -->
 
 [[/images/assembly_instructions/02_bogie/DSC05511.jpg]]
@@ -198,7 +198,7 @@ Do not install the wheels yet. First, the driving motors have to be calibrated, 
 Make sure the servos are positioned in the middle position as described above. Pay attention that you use the correct wheel bracket. Two versions exist that have the cable channels routed either on the left or right side. The rear and side bogie have the versions swapped so make sure to check for each which version to use where. Otherwise you will have too much slack in your cable.
 <!-- TODO: Add graphic of where the left and right wheel bracket shall be used. -->
 
-Now place the wheel bracket under the servo flange. The lip which must go above the flange as shown below;
+Now place the wheel bracket under the servo flange. The lip which must go above the flange as shown below.
 
 [[/images/assembly_instructions/02_bogie/DSC05536.jpg]]
 
@@ -386,7 +386,7 @@ Screw the pivot bolt into the bogie bearing. In order to set the play of the bog
 Make sure there are no visible air gaps between the bogie and the chassis or the bogie and the screw head.
 
 [[/images/assembly_instructions/05_integration/DSC05607.jpg]]
-<!-- DH: may I suggest to to put a red circle around the gap in this picture -->
+<!-- TODO DH: may I suggest to to put a red circle around the gap in this picture -->
 
 The rear bogie assembled should look something like this.
 [[/images/assembly_instructions/05_integration/DSC05609.jpg]]
@@ -453,7 +453,7 @@ Then, feed the other end of the cable through the PWM expansion hat as shown.
 
 **Make sure no battery is installed before this step.**
 
-While it says +5V on the hat, it is no problem to operate the hat with the 6.4 V the DC/DC converters have been set to. Finally, connect the cables from the DC/DC converter to the + and GND screw terminals. Ensure the screws are done up tightly.
+While it says +5V on the hat, it is no problem to operate the hat with the 6 V the DC/DC converters have been set to. Finally, connect the cables from the DC/DC converter to the + and GND screw terminals. Ensure the screws are done up tightly.
 
 [[/images/assembly_instructions/05_integration/DSC05624.jpg]]
 
