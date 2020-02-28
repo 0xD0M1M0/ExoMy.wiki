@@ -1,5 +1,6 @@
 # Overview
-[[images/software/architecture_overview.svg]]
+[[images/software_instructions/architecture_overview.svg]]
+
 All the software of ExoMy runs on a Raspberry Pi with the standard Raspbian operating system and should be independent of the used versions. To realize that a software called Docker is used, that runs an Ubuntu operating system with the ROS framework. The code in the end is mainly written in Python.
 
 ## RaspberryPi and Raspbian
@@ -16,8 +17,21 @@ Docker is a software that virtualizes an operating system in a defined configura
 
 Since Docker is a widely used software tool, plenty of [tutorials](https://www.docker.com/get-started) and [descriptions](https://www.docker.com/resources/what-container) can be found online.
 
+The three most important terms regarding Docker are:
+### Dockerfile
+A Dockerfile is plain text file, that can be seen as a recipe or blueprint for a Docker image. In the Dockerfile you define each step that should be executed to create your image, for example installing software.
+
+The Dockerfile takes a base operating system (Raspbian in our case) and configure it to best fit the use case, for example installing software.
+
+### Docker Image
+A Docker image is a template that contains everything to create a Docker container. Docker images are mostly based on another image (ubuntu in our case), that represents an operating system. With additional customizations to the base image you can tailor them to fit your application best.
+
+### Docker Container
+A container is a runnable instance of an image. When started it runs your application.
+
 ## ROS
-"The Robot Operating System (ROS) is a set of software libraries and tools that help you build robot applications."[[https://www.ros.org/]](https://www.ros.org/)  
+*"The Robot Operating System (ROS) is a set of software libraries and tools that help you build robot applications."*[[https://www.ros.org/]](https://www.ros.org/)  
+
 ROS helps to write easier and better working code for ExoMy and already has a lot of ready-to-use source code for all kinds of robotic applications.
 
 The idea of ROS is to separate different functionalities in so called nodes and let them communicate over pre defined messages. A node can be written in one of the programming languages: C++ or Python, whereas all source code of ExoMy is written in Python.
@@ -45,7 +59,6 @@ Additional for Raspberry Pi 3:
 
 The Raspberry Pi normally does not come with an operating system installed. The process of putting an operating system on a SD card for the Raspberry Pi, is called *flashing* and the file that contains the operating system is called an *image*.
 
-
   
 Before you start, don't forget to check [the SD card requirements](https://www.raspberrypi.org/documentation/installation/sd-cards.md).
 (ExoMy uses a 16GB SD card with the Raspberry Pi 4 Model B)
@@ -68,76 +81,122 @@ You will need to use an image writing tool to install the image you have downloa
 - Connect keyboard and mouse
 - Connect power supply
 
-Raspberry Pi will boot and you will see the desktop of Raspbian:
-TODO: include image of desktop
+Raspberry Pi will boot and you will see the desktop of Raspbian, with a configuration dialog:
+
+[[images/software_instructions/raspi_start.png]]
 
 Follow the configuration steps:
 - Set country/language
 - Set Wifi
 - Update software
 
-Per default some functions of the Raspberry Pi are deactivated. To use them we first have to activate them:
+Per default some functions of the Raspberry Pi are deactivated. To use them we have to activate them:
 
-preferences->Configure-> SSH/I2C/Camera
-change hostname
-You are asked to do a reboot.
+Go to Raspberry Pi Configurations:
+
+[[images/software_instructions/raspiconfig.png]]
+
+Change the Hostname and the Password:
+
+[[images/software_instructions/raspiconfig_system.png]]
+
+Enable Camera, SSH and I2C:
+
+[[images/software_instructions/raspiconfig_system.png]]
+
+When clicking on OK you are asked to do a reboot.
+The Raspberry Pi boot again and you come back to the desktop.
 
 ## Install Software
 ### OS update
-Open terminal with `ctrl + alt + t` or by clicking on the terminal symbol on the desktop.
-ToDO: Add picture of terminal symbol
+Open a terminal with `ctrl + alt + t` or by clicking on the terminal symbol in the taskbar.
 
-Run:  
+[[images/software_instructions/terminal.png]]
+
+The terminal should show something like:
+```bash
+pi@exomy:~ $
+```
+
+Type following commands line by line and confirm every line with Enter. A lot should happen on the screen. The commands update all programs to the newest version. This may take a while. 
 ```bash
 sudo apt-get update
 sudo apt-get full-upgrade
 ```
 
-This will update all programs to the newest version. This may take a while.
-
-
 ### Install Docker
+To install Docker run following commands, again one by one.
 ```bash
 curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh get-docker.sh
 sudo usermod -aG docker pi
 sudo reboot now
 ```
-[More information](https://docs.docker.com/install/linux/docker-ce/debian/#install-using-the-convenience-script)
+[More information](https://docs.docker.com/install/linux/docker-ce/debian/#install-using-the-convenience-script) on what is happening here.
 
 Test the docker installation with:
 ```bash
 docker run hello-world
 ```
-### Get source code
-First we need to get all the source code from GitHub:
+The output should be as followed:
+
+[[images/software_instructions/docker_hello_world.png]]
+
+### Get Source Code
+To get all the source code from GitHub run:
 ```bash
 git clone https://github.com/esa-prl/ExoMy_Docker.git 
 git clone https://github.com/esa-prl/ExoMy_Software.git 
 ```  
-This downloads the required Dockerfile and the ROS package.
+This downloads the required Dockerfile in the folder *ExoMy_Docker* and the code for the ROS package to the folder *ExoMy_Software*.
 
 TODO: Image of file system
-### Setup docker container
-
+### Setup Docker Image
+Now that we downloaded our Dockerfile we can build our Docker image with:
 ```bash
 docker build -t exomy Exomy_Docker
 ```
 
-This will create a docker image called `exomy` from the provided `Dockerfile` in the `Exomy_Docker` folder. This process may take a while.
+This will create a Docker image called `exomy` from the provided `Dockerfile` in the `Exomy_Docker` folder. This process may take a while.
+
+Run following command to check whether the image creation was successful:
+```bash
+docker image ls
+```
+The output should look like this:
+
+[[images/software_instructions/docker_image_ls.png]]
+
+### Run Motor Config Container
+The motors of ExoMy need some configuration. To launch the config procedure run following command:
+```bash
+docker run -it --rm --privileged --name exomy_motor_config exomy
+``` 
+
+### Run Operational Container 
 
 ```bash
 docker run -it -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy
 ```
-## Setup Wifi hosting
+This will create the Docker container `exomy`, from the Docker image `exomy`. And launch all necessary code to run ExoMy
+
+# Additional Features
+Some software features are not necessary to run ExoMy , but are a lot of fun.
+## Setup Wifi Hosting
 To control the Raspberry Pi over the web interface it can be connected to your Wifi and be reached over his ip-address. But if you are for example out of the reach of your home Wifi, the Raspberry Pi has the possibility to host its own Wifi you can connect to.
 
 An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md) 
 
 Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)"
 
-## Trouble Shooting
+# Trouble Shooting
 If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot process. Best option is to flash the SD card again.
+
+## Useful Terminal Commands
+| Command   | Description |
+| -------   | ----------- |
+| `rm [file name]`  | Removes the given file, add `-rf` to remove a folder |
+| `cd [destination]`      | Changes to the given folder, leave destination empty to jump to root folder |
 
 
 # Software Description
