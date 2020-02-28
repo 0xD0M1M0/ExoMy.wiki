@@ -88,13 +88,16 @@ Open terminal with `ctrl + alt + t` or by clicking on the terminal symbol on the
 ToDO: Add picture of terminal symbol
 
 Run:  
-`sudo apt-get update`  
-`sudo apt-get full-upgrade`  
+```bash
+sudo apt-get update
+sudo apt-get full-upgrade
+```
+
 This will update all programs to the newest version. This may take a while.
 
 
 ### Install Docker
-```zsh
+```bash
 curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh get-docker.sh
 sudo usermod -aG docker pi
@@ -103,24 +106,29 @@ sudo reboot now
 [More information](https://docs.docker.com/install/linux/docker-ce/debian/#install-using-the-convenience-script)
 
 Test the docker installation with:
-```console
+```bash
 docker run hello-world
 ```
 ### Get source code
 First we need to get all the source code from GitHub:
 ```bash
-git clone https://github.com/esa-prl/ExoMy_Software.git ExoMy
+git clone https://github.com/esa-prl/ExoMy_Docker.git 
+git clone https://github.com/esa-prl/ExoMy_Software.git 
 ```  
-This downloads all the required source code to a folder called ExoMy.
+This downloads the required Dockerfile and the ROS package.
 
+TODO: Image of file system
 ### Setup docker container
-`cd ExoMy`  
-This will move into the directory containing all the code.
 
-`docker build -t exomy .`  
-This will create a docker image called `exomy` from the provided `Dockerfile`. This process may take a while.
+```bash
+docker build -t exomy Exomy_Docker
+```
 
+This will create a docker image called `exomy` from the provided `Dockerfile` in the `Exomy_Docker` folder. This process may take a while.
 
+```bash
+docker run -it -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy
+```
 ## Setup Wifi hosting
 To control the Raspberry Pi over the web interface it can be connected to your Wifi and be reached over his ip-address. But if you are for example out of the reach of your home Wifi, the Raspberry Pi has the possibility to host its own Wifi you can connect to.
 
