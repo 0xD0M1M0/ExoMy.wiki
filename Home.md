@@ -4,7 +4,7 @@ This wiki contains step by step instructions how the 3D-printed rover ExoMy can 
 
 [[/images/renderings/2020_02_25.JPG]]
 
-# Prerequisits
+# Prerequisites
 <!-- TODO: Add a picture of the tablet GUI -->
 These instructions assume basic technical skills. Soldering  and a screw driver is able to build ExoMy. Children should be supervised during the building process.  
 It is normal for things to fail as 3D printing can still contain a lot of uncertainties and variance.
