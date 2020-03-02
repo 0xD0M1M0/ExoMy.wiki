@@ -167,7 +167,7 @@ The output should look like this:
 
 [[images/software_instructions/docker_image_ls.png]]
 
-Now everything is setup to run the software for ExoMy. The launch of the Docker containers is further described in (Operation Instructions)[https://github.com/esa-prl/ExoMy/wiki/Operation-Instructions]
+Now everything is setup to run the software for ExoMy. The launch of the Docker containers is further described in [Operation Instructions](https://github.com/esa-prl/ExoMy/wiki/Operation-Instructions).
 
 <!-- ### Run Motor Config Container
 The motors of ExoMy need some configuration. To launch the config procedure run following command:
