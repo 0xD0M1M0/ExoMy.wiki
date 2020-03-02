@@ -49,7 +49,7 @@ Required Parts:
 
 Additional for Raspberry Pi 4:
 - USB-C power supply
-- HDMI to Mini HDMI adaptor
+- HDMI to Micro HDMI adaptor
 
 Additional for Raspberry Pi 3:
 - Micro USB  power supply
