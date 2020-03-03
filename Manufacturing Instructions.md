@@ -92,7 +92,7 @@ Import the P26_Hat_Default.STEP file into your CAD software and start designing 
 
 The output voltage of the DC/DC converters can be adjested using the blue potentiometer. It is important to carefully set the correct voltage in order not to damage the Raspberry Pi or the motors. You will need the wire harness, that you finished in the previous step, the LIPO, a thin flathead screwdriver and a multimeter (preferably with some clamps).
 
-[[/images/manufacturing_instructions/electronics/00_tools/DSC05434.jpg]]
+[[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05434.jpg]]
 
 Turn off the power and motor switch and connect the LIPO to the wire harness.
 
@@ -100,7 +100,7 @@ Identify the DC/DC converter connected to the USB cable. This will power the Ras
 
 Activate the main switch and measure now the voltage between the two output terminals on Raspi DC/DC converter. It helps to use a friend or some multimeter clamps to hold a steady connection to the terminals while you adjust the potentiometer.
 
-[[/images/manufacturing_instructions/electronics/00_tools/DSC05639.jpg]]
+[[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05639.jpg]]
 
 Check in the motor datasheet, what the maximum rated voltage of the motors is. Our motors are rate to 6V, so the motor's DC/DC is set to 6V in the same way as the Raspi DC/DC converter.
 
