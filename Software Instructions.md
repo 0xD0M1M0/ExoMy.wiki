@@ -172,13 +172,13 @@ Now everything is setup to run the software for ExoMy. The launch of the Docker 
 <!-- ### Run Motor Config Container
 The motors of ExoMy need some configuration. To launch the config procedure run following command:
 ```bash
-docker run -it --rm --privileged --name exomy_motor_config exomy config
+docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_motor_config exomy config
 ``` 
 
 ### Run Operational Container 
 
 ```bash
-docker run -it -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy
+docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy
 ```
 This will create the Docker container `exomy`, from the Docker image `exomy`. And launch all necessary code to run ExoMy
  -->
