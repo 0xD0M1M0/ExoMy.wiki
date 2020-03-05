@@ -7,6 +7,7 @@ Copy paste your snipped into the wiki and check the preview there instead of com
 
 # Refer to Section
 Be aware that this methode does NOT work in the preview. It does however work on the deployed wiki. 
+GitHub wiki does NOT care about folders. So the text file can be in a folder or not, it always has to referenced JUST by it's name.
 
 [sub-section](Assembly-Instructions#Chassis)
 

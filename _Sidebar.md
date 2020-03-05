@@ -1,14 +1,14 @@
 **Build**
 - [[Manufacturing Instructions|Manufacturing-Instructions]]
-  - [[3D Printing|manufacturing_instructions/3D-Printing]]
-  - [[Electronics Instructions|manufacturing_instructions/3D-Printing]]
+  - [[3D Printing|3D-Printing]]
+  - [[Electronics Instructions|3D-Printing]]
 - [[Assembly Instructions|Assembly-Instructions]]
-  - [[0. Assembly Tools|Assembly-Tools]]
-  - [[1. Chassis Assembly|assembly_instructions/Chassis-Assembly]]
-  - [[2. Bogie Assembly|assembly_instructions/Bogie-Assembly]]
-  - [[3. Head Assembly|assembly_instructions/Head-Assembly]
-  - [[4. Top Assembly|assembly_instructions/Top-Assembly]]
-  - [[5. Final Integration|assembly_instructions/Final-Integration]]
+  - [[Assembly Tools|Assembly-Tools]]
+  - [[Chassis Assembly|Chassis-Assembly]]
+  - [[Bogie Assembly|Bogie-Assembly]]
+  - [[Head Assembly|Head-Assembly]
+  - [[Top Assembly|Top-Assembly]]
+  - [[Final Integration|Final-Integration]]
 - [[Software Instructions|Software-Instructions]]
 
 
