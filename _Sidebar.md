@@ -18,6 +18,7 @@
 **Contribute**
 - [[Contribution Guidelines|Contribution-Guidelines]]
 - [[Markdown Tips|GitHub-MD-Tips]]
+- [[Release Procedure|Release-Procedure]]
 
 **Help**
 - [[FAQ]]

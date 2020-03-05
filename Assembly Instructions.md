@@ -7,18 +7,16 @@ It helps to have the 3D model of the rover open on a laptop in order to see intu
 
 # Build Steps
 
-Check that you have the required tools.
+Check that you have the required tools and then building the subassemblys in the order bellow.
 
-[0. Assembly Tools](Assembly-Tools)
+[**0. Assembly Tools**](Assembly-Tools)
 
-Proceed by first building the subassemblys in the order recommended bellow.
+[**1. Chassis**](Chassis-Assembly)
 
-[1. Chassis](Chassis-Assembly)
+[**2. Bogie**](Bogie-Assembly)
 
-[2. Bogie](Bogie-Assembly)
+[**3. Head**](Head-Assembly)
 
-[3. Head](Head-Assembly)
+[**4. Top**](Top-Assembly)
 
-[4. Top](Top-Assembly)
-
-[5. Final Integration](Final-Integration)
+[**5. Final Integration**](Final-Integration)
