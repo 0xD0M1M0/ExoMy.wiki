@@ -16,4 +16,4 @@ The following tools are optional but can make the process easier and faster:
 [[/images/assembly_instructions/00_tools/DSC05663.jpg]]
 
 
-Now proceed to assemble the [chassis assembly](assembly_instructions/Chassis-Assembly).
+Now proceed to assemble the [chassis assembly](Chassis-Assembly).

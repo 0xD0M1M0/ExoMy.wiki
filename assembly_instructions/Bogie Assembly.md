@@ -131,4 +131,4 @@ The cable cover will only be installed at final integration so put aside and car
 [[/images/assembly_instructions/02_bogie/DSC05558.jpg]]
 
 
-Continue by building the [head assembly](assembly_instructions/Top-Assembly).
+Continue by building the [head assembly](Head-Assembly).

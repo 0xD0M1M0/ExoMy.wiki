@@ -52,4 +52,4 @@ With the screws in place, you can now hook the camera mount over the top and tig
 [[/images/assembly_instructions/03_head/DSC05592.jpg]]
 
 
-Now proceed to build the [top assembly](assembly_instructions/Top-Assembly).
+Now proceed to build the [top assembly](Top-Assembly).

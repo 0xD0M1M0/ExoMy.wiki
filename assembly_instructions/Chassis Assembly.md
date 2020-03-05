@@ -96,4 +96,4 @@ Don't worry if they don't look straight at this stage, the Raspberry Pi mounting
 
 [[/images/assembly_instructions/01_chassis/DSC05488.jpg]]
 
-The chassis assembly is done and the assembly continues with the assembly of the three bogies [here](assembly_instructions/Bogie-Assembly).
+The chassis assembly is done and the assembly continues with the assembly of the three bogies [here](Bogie-Assembly).

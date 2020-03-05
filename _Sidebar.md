@@ -17,7 +17,7 @@
 
 **Contribute**
 - [[Contribution Guidelines|Contribution-Guidelines]]
-- [[Markdown Tips|Markdown-Formatting-Examples]]
+- [[Markdown Tips|GitHub-MD-Tips]]
 
 **Help**
 - [[FAQ]]
