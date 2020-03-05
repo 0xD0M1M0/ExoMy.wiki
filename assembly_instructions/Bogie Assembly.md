@@ -1,4 +1,3 @@
-# Bogie Assembly
 ExoMy is comprised of three bogies. One on each side and one on the rear. This locomotion design is also used on the ExoMars rover and is called *triple bogie*.
 
 All three bogies are designed in the same way. In fact, they are one and the same file in SolidWorks with varying dimensions for the side and rear bogie.

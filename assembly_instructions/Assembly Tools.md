@@ -1,4 +1,3 @@
-# Tools
 **Necessary Tools**
 
 * Set of allen keys

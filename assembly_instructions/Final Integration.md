@@ -1,6 +1,3 @@
-
-# Final Integration
-
 This is the final stage of the build and soon you will be able to drive ExoMy!
 
 In the final integration, the bogies will be mated with the chassis, the electronic connected, the motors calibrated and finally the wheels installed.

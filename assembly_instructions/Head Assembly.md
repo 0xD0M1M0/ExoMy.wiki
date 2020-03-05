@@ -1,4 +1,3 @@
-# Head Assembly
 ExoMy's head consists of eyes, a mouth and a Raspberry Pi camera.
 
 [[/images/assembly_instructions/03_head/DSC05560.jpg]]

@@ -1,5 +1,3 @@
-
-# Chassis Assembly
 Required Parts:
 <!-- TODO: Generate Drawing with parts list. -->
 

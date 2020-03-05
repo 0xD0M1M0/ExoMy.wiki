@@ -13,8 +13,12 @@ Check that you have the required tools.
 
 Proceed by first building the subassemblys in the order recommended bellow.
 
-[1. Chassis Assembly](assembly_instructions/Chassis-Assembly)
-[2. Bogie Assembly](assembly_instructions/Bogie-Assembly)
-[3. Head Assembly](assembly_instructions/Head-Assembly)
-[4. Top Assembly](assembly_instructions/Top-Assembly)
-[5. Final Integration](assembly_instructions/Final-Integration)
+[1. Chassis](Chassis-Assembly)
+
+[2. Bogie](Bogie-Assembly)
+
+[3. Head](Head-Assembly)
+
+[4. Top](Top-Assembly)
+
+[5. Final Integration](Final-Integration)
