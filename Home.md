@@ -18,21 +18,15 @@ The build consists of four main phases:
 
 Bellow you will find the wiki pages guiding you through the process.
 
-# Purchasing Instructions
-Find all purchasing instructions [[here|Purchasing-Instructions]].
+# [[Purchasing Instructions|Purchasing-Instructions]]
 
-# Manufacturing Instructions
-Find all manufacturing instructions [[here|Manufacturing-Instructions]].
+# [[Manufacturing Instructions|Manufacturing-Instructions]]
 
-# Assembly Instructions
-Find all assembly instructions [[here|Assembly-Instructions]].
+# [[Assembly Instructions|Assembly-Instructions]]
 
-# Software Instructions
-Find all software instructions [[here|Software-Instructions]].
+# [[Software Instructions|Software-Instructions]]
 
-# Operating Instructions
-Find all operating instructions [[here|Operation-Instructions]].
+# [[Operating Instructions|Operation-Instructions]]
 
-# Contribution Guidelines
+# [[Contribution Guidelines|Contribution-Guidelines]]
 Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
-Go [here](Contribution-Guidlines) to find out how you can contribute to ExoMy.

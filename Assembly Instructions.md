@@ -3,11 +3,11 @@ At this stage you should have all your received all components, all parts printe
 
 The mechanical design consists of multiple subassemblies that are assembled first, with the final integration following.
 
-It helps to have the 3D model of the rover open on a laptop in order to see intuitivly how it is assembled.
+It helps to have the 3D model of the rover open on a laptop in order to see intuitively how it is assembled.
 
 # Build Steps
 
-Check that you have the required tools and then building the subassemblys in the order bellow.
+Check that you have the required tools and then building the subassemblies in the order bellow.
 
 [**0. Assembly Tools**](Assembly-Tools)
 

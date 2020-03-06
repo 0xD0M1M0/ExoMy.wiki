@@ -1,8 +1,8 @@
 # Approach
 
-The tracked GitHub repository shall contain the **source** files (SolidWorks, Fritzing, Code, etc.).
+The tracked GitHub repository for the ExoMy docu shall contain the **source** files (SolidWorks, Fritzing, Code, etc.).
 All **exported** file formats (STL, STEP, PNG, PDF, etc.) shall be packaged into a zip file, that is attached to a release.
-This helps to reduze the total file size of the repository.
+This helps to reduce the total file size of the repository.
 
 Downloading the exported part should be enough to build ExoMy with the instructions from the wiki.
 The files from the repository should be downloaded if one wants to modify ExoMy
@@ -10,8 +10,16 @@ The files from the repository should be downloaded if one wants to modify ExoMy
 # GitHub
 
 # Software
+The software is organized in the separate repository https://github.com/esa-prl/ExoMy_Software.
 
 # Fritzing
+The .fzz file contains everything you need to open the project again. It is an archive file that can be opened with a standard archive manager like 7-Zip.
+To create the exported files:
+* Go to Breadboard view
+  * File -> Export -> as Image
+  * Store as .svg, .pdf and .jpg
+* Do the same for the Schematic view
+
 
 # Solidworks
 The export, modification and updating of all files is drastically simplified with the use of [#TASK](https://centralinnovation.com/solidworks/extensions/task-by-central-innovation/).
@@ -104,7 +112,7 @@ Items Scope: ExoMy/Mechanical Design/Drawings
 Output File Name: '''[$title]'''
 
 #### Update Drawings
-Then go through the drawings and make sure the baloons and tables are correctly set.
+Then go through the drawings and make sure the balloons and tables are correctly set.
 Changes in components usually require manual adjustment in the drawings.
 Especially, in the AI_Integration_BoM.SLDDRW, as a lot of components are hidden in the BoM
 
