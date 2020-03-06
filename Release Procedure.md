@@ -26,7 +26,6 @@ It is important that the tasks will be run on all configurations. Active the opt
 
 [[/images/release_instructions/Configuartion_Option.PNG]]
 
-
 ---------------------------------------
 ### Design Freeze
 Enable Feature freezing in Solidworks.
@@ -55,9 +54,16 @@ Task: Export
 Destination Folder: ExoMy/ExoMy Release vx.x.x/Parts/STL
 
 #### Generate Multi Color STLs:
-Manually export the \*.STL files of the bodies and name them:
+Manually export the \*.STL files of the bodies by selecting all bodies that should be printed in a color and saving them as an STL with option "save only selected bodies". Then do the same for the bodies of the second color.
 
-FILNAME_INKL_CONFIGURATION\_[].SLDPRT
+Name them as follows:
+
+
+FILNAME_INKL_CONFIGURATION\_1.SLDPRT
+
+FILNAME_INKL_CONFIGURATION\_2.SLDPRT
+
+Delete the batch exported two color print stl to avoid confusion.
 
 #### PNG:
 Go to Options > Export > File Format: > TIF/PSD/JPG/PNG
@@ -148,6 +154,8 @@ Add filtering, and hide all P\*_ parts. Now, only the purchased parts are visibl
 
 Compare the BoM to the one from the previous release and copy paste the correct columns, etc.
 
+Export as PDF into the same folder.
+
 #### Purchasing BoM
 Open ExoMy/ExoMy Release vx.x.x/Drawings/CSV/MI_Printed_Parts_BoM.csv in Excel
 
@@ -157,10 +165,12 @@ Compare the BoM to the one from the previous release and copy paste the correct 
 
 *There might be an easier way to do this...*
 
+Export as PDF into the same folder.
+
 ## Export .glb
 
 ## Update Wiki
-Put new exported drawings.
-Put new BoMs no, they should be downloaded
+Copy Technical- & Electrical_Drawings folder into wiki and replace the old one.
+
 Put new instructions where needed
 Change version number of which wiki is supported

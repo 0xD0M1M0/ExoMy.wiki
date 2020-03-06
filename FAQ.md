@@ -17,4 +17,4 @@ Our build costs around 500 €. Cheaper versions are surely possible but not tes
 **How long does the battery last?**
 
 Around 3 h.
-<!-- TODO: Test how long it actually lasts -->
+
