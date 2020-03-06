@@ -18,7 +18,7 @@ The build consists of four main phases:
 
 Bellow you will find the wiki pages guiding you through the process.
 
-# Purchasing Instructions
+# [[Purchasing Instructions|Purchasing-Instructions]]
 Find all purchasing instructions [[here|Purchasing-Instructions]].
 
 # Manufacturing Instructions
