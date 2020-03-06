@@ -4,7 +4,8 @@ The tracked GitHub repository shall contain the **source** files (SolidWorks, Fr
 All **exported** file formats (STL, STEP, PNG, PDF, etc.) shall be packaged into a zip file, that is attached to a release.
 This helps to reduze the total file size of the repository.
 
-People building ExoMy should only download the packaged zip file.  
+Downloading the exported part should be enough to build ExoMy with the instructions from the wiki.
+The files from the repository should be downloaded if one wants to modify ExoMy
 
 # GitHub
 
@@ -23,9 +24,10 @@ The export, modification and updating of all files is drastically simplified wit
 ## Batch Exporting
 It is important that the tasks will be run on all configurations. Active the option in the bottom right corner of the task window as shown here:
 
-[[/images/release/Configuartion_Option.PNG]]
+[[/images/release_instructions/Configuartion_Option.PNG]]
 
 
+---------------------------------------
 ### Design Freeze
 Enable Feature freezing in Solidworks.
 
@@ -37,6 +39,7 @@ Tasks: Freeze Feature Tree
 
 - Naming of files should be  for assemblies & parts and '''[$title]''' for drawings.
 
+---------------------------------------
 ### Parts
 Options applying for all parts exports.
 
@@ -53,23 +56,40 @@ Destination Folder: ExoMy/ExoMy Release vx.x.x/Parts/STL
 
 #### Generate Multi Color STLs:
 Manually export the \*.STL files of the bodies and name them:
-...
+
+FILNAME_INKL_CONFIGURATION\_[].SLDPRT
+
+#### PNG:
+Go to Options > Export > File Format: > TIF/PSD/JPG/PNG
+
+Set *Output as = Print capture*
+
+Set *DPI: 100*
+
+Paper *Size: Custom (200 mm x 200 mm)*
 
 
-#### JPGS:
 Items Scope: ExoMy/Mechanical Design
 
 Task: Publish Images
 
 Publish Options: Zoom To Fit, Isometric, (Photo Realistic Images (Did not work for me...))
 Watermark Location: Bottom Right
-Watermark Image: /ExoMy.wiki/images/release/esa_logo_black.bmp
+Watermark Image: /ExoMy.wiki/images/release_instructions/esa_logo_black.bmp
 Output Folder: ExoMy/ExoMy Release vx.x.x/Parts/JPEG
 
 
 #### STEP:
-- Run Export on all Parts in the main folder to create a step file for all the configurations of all subassemblies and parts.
+Lets export a step file for all 3D printed parts and one for the main assembly.
 
+Items Scope: ExoMy/Mechanical Design/P\*\_FILENAME.SLDPRT
+			 ExoMy/Mechanical Design/A01_ExoMy.ALDASM
+
+Task: Export
+
+Destination Folder: ExoMy/ExoMy Release vx.x.x/Parts/STEP
+
+---------------------------------------
 ### Drawings
 Options applying for all drawing exports.
 
@@ -78,11 +98,15 @@ Items Scope: ExoMy/Mechanical Design/Drawings
 Output File Name: '''[$title]'''
 
 #### Update Drawings
+Then go through the drawings and make sure the baloons and tables are correctly set.
+Changes in components usually require manual adjustment in the drawings.
+Especially, in the AI_Integration_BoM.SLDDRW, as a lot of components are hidden in the BoM
+
+
 Task: Update And Save
 
 Options: Rebuild, Zoom To Fit
 
-Then go through the drawings and make sure the baloons and tables are correctly set.
 
 #### PDFs:
 Tasks: Save PDF
@@ -91,7 +115,7 @@ Destination Folder: ExoMy/ExoMy Release vx.x.x/Drawings/PDF
 
 Options: Save Only Current Sheet
 
-#### High Quality Previews:
+#### JPEGs:
 Go to Options > Export > File Format: > TIF/PSD/JPG/PNG
 
 Set *Output as = Print capture*
@@ -115,7 +139,28 @@ Output Format: csv
 
 Match Pattern: *
 
+#### Purchasing BoM
+Open ExoMy/ExoMy Release vx.x.x/Drawings/CSV/PI_ExoMy_All_Parts_BoM.csv in Excel
 
-#### BoMs Excel
+Save in ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx
+
+Add filtering, and hide all P\*_ parts. Now, only the purchased parts are visible.
+
+Compare the BoM to the one from the previous release and copy paste the correct columns, etc.
+
+#### Purchasing BoM
+Open ExoMy/ExoMy Release vx.x.x/Drawings/CSV/MI_Printed_Parts_BoM.csv in Excel
+
+Save in ExoMy/ExoMy Release vx.x.x/BoM/MI_Print_Settings.xlsx
+
+Compare the BoM to the one from the previous release and copy paste the correct columns, etc.
+
+*There might be an easier way to do this...*
 
 ## Export .glb
+
+## Update Wiki
+Put new exported drawings.
+Put new BoMs no, they should be downloaded
+Put new instructions where needed
+Change version number of which wiki is supported

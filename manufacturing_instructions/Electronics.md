@@ -75,4 +75,4 @@ Now, reinstall the cap. Make sure reorient it so the cutout in the cap is on the
 [[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05504.jpg]]
 
 ## Testing of Electronics
-- Raspberry pi will not display via HDMI if it is not connected to it before boot.
+- Raspberry Pi will not display via HDMI if it is not connected to it before boot.
