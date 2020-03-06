@@ -24,7 +24,7 @@ Bellow you will find the wiki pages guiding you through the process.
 
 # [[Assembly Instructions|Assembly-Instructions]]
 
-# [[Software Instructions|Software-Instructions
+# [[Software Instructions|Software-Instructions]]
 
 # [[Operating Instructions|Operation-Instructions]]
 
