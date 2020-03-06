@@ -9,7 +9,7 @@ The parts list can be found in the following directory of the [release](https://
 The following components are not necessary to build ExoMy, but needed or highly recommended to operate and use ExoMy.
 
 * LiPo charger
-* Display
+* Display with HDMI cable
 * Keyboard and mouse
 * Logitech F710 GamePad
 

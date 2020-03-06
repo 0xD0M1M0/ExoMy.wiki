@@ -1,5 +1,6 @@
 # Electronics
 
+[[/images/manufacturing_instructions/electronics/ExoMy_bb.jpg]]
 ## Tools
 
 **Necessary Tools**
@@ -16,28 +17,31 @@
 [[/images/manufacturing_instructions/electronics/00_tools/DSC05434_Multimeter_Only.jpg]]
 
 ## Soldering of Wire Harness
+Solder the wire harness as shown in the schematic at the top of the site.
 <!-- TODO by education -->
 ## Setting DC/DC Converters Voltages
 
-The output voltage of the DC/DC converters can be adjested using the blue potentiometer. It is important to carefully set the correct voltage in order not to damage the Raspberry Pi or the motors. You will need the wire harness, that you finished in the previous step, the LIPO, a thin flathead screwdriver and a multimeter (preferably with some clamps).
+The output voltage of the DC/DC converters can be adjusted using the blue potentiometer. It is important to carefully set the correct voltage in order not to damage the Raspberry Pi or the motors. You will need the wire harness, that you finished in the previous step, the LIPO, a thin flathead screwdriver and a multimeter (preferably with some clamps).
 
 [[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05434.jpg]]
 
 Turn off the power and motor switch and connect the LIPO to the wire harness.
 
-Identify the DC/DC converter connected to the USB cable. This will power the Raspberry Pi and should be set to 5V.
+The DC/DC converter with the USB cable will power the Raspberry Pi and should be set to 5V.
 
-Activate the main switch and measure now the voltage between the two output terminals on Raspi DC/DC converter. It helps to use a friend or some multimeter clamps to hold a steady connection to the terminals while you adjust the potentiometer.
+Activate the main switch and measure the voltage between the two output terminals on the Raspi DC/DC converter. It helps to use a friend or some multimeter clamps to hold a steady connection to the terminals while you adjust the potentiometer.
 
-[[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05639.jpg]]
+[[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05439.jpg]]
 
-Check in the motor datasheet, what the maximum rated voltage of the motors is. Our motors are rate to 6V, so the motor's DC/DC is set to 6V in the same way as the Raspi DC/DC converter.
+Check in the motor datasheet, what the maximum rated voltage of the motors is. Our motors are rated for 6.4V, so the motor's DC/DC is set to 6.4V in the same way as the Raspi DC/DC converter.
 
+[[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05441.jpg]]
 ## Soldering of PWM board
 <!-- TODO by education -->
+Sometimes the PWM boards are shipped with the connectors not soldered yet. If that is the case for you, you need to solder the connectors in place.
 
 ## (Optional) Cable Routing of Steering Servos
-For a cleaner asthetic and 100 style points, it is recommended to route the cable of the steering motors inside of the casing instead of externally.
+For a cleaner aesthetic and 100 style points, it is recommended to route the cable of the steering motors inside of the casing instead of externally.
 
 <!-- TODO Add before and after Picture -->
 *This step isn't required, but neither is bathing. Think about it.*
@@ -56,7 +60,7 @@ Next, **carefully** cut a slit into the black plastic seal using pliers. It will
 
 [[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05498.jpg]]
 
-The cable will afterwards run accross the PCB. The Pins from the components would spike it and create a short.
+The cable will afterwards run across the PCB. The Pins from the components would spike it and create a short.
 
 It is thus very important to cut the pins as short as possible. Use your pliers to carefully cut the pin in the center, where the cable will be laying.
 
@@ -66,7 +70,7 @@ Do not cut multiple pins at the time as you could rip out traces from the circui
 
 [[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05500.jpg]]
 
-Route the cable accross the freshly cut path and reattach the previously cut cable seal.
+Route the cable across the freshly cut path and reattach the previously cut cable seal.
 
 [[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05503.jpg]]
 
@@ -75,4 +79,13 @@ Now, reinstall the cap. Make sure reorient it so the cutout in the cap is on the
 [[/images/manufacturing_instructions/electronics/04_servo_modification/DSC05504.jpg]]
 
 ## Testing of Electronics
-- Raspberry Pi will not display via HDMI if it is not connected to it before boot.
+
+1. **Disconnect the Lipo and set all switches to OFF**
+2. **Connect the Lipo**
+   1. Nothing should happen
+3. **Set the switch 1 to ON**
+   1. The Raspberry Pi should boot, which is visible by the blinking LED
+4. **Measure on the input pins of the PWM board**
+   1. Voltage should be 0V
+5. **Set Switch 2 to ON**
+   1. Measurement on the input pins should show your set voltage now (6.4V in our case)
