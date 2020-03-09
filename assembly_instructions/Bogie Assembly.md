@@ -3,6 +3,13 @@ ExoMy is comprised of three bogies. One on each side and one on the rear. This l
 All three bogies are designed in the same way. In fact, they are one and the same file in SolidWorks with varying dimensions for the side and rear bogie.
 Thus, only the assembly of the rear bogie will be showed. The side bogies should be assembled the same way.
 
+## Required Parts (Rear)
+[![Rear_Bogie_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/AI_Rear_Bogie_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Rear_Bogie_BoM.pdf)
+
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Rear_Bogie_BoM.pdf)
+
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Rear_Bogie_BoM.csv)
+
 [[/images/assembly_instructions/02_bogie/DSC05508.jpg]]
 
 ## Install Steering Motors
@@ -127,8 +134,17 @@ Then tighten and cut the zip ties.
 
 [[/images/assembly_instructions/02_bogie/DSC05557.jpg]]
 
-The cable cover will only be installed at final integration so put aside and carry on with the assembly of the other two bogies.
 [[/images/assembly_instructions/02_bogie/DSC05558.jpg]]
+
+The cable cover will only be installed at final integration so put aside and carry on with the assembly of the other two bogies.
+
+
+## Required Parts (Side)
+[![Side_Bogie_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/AI_Side_Bogie_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Side_Bogie_BoM.pdf)
+
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Side_Bogie_BoM.pdf)
+
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Side_Bogie_BoM.csv)
 
 
 Continue by building the [head assembly](Head-Assembly).

@@ -2,13 +2,22 @@ This is the final stage of the build and soon you will be able to drive ExoMy!
 
 In the final integration, the bogies will be mated with the chassis, the electronic connected, the motors calibrated and finally the wheels installed.
 
-[[/images/assembly_instructions/05_integration/DSC05596.jpg]]
 
 A cardboard box (or the dedicated ExoMy maintenance stand (coming soon)) help with the installation of the bogies. The box should be a bit thinner then the body and high enough so the wheel brackets + wheels do not touch the table.
 
 Watch the timelapse of our assembly by clicking on the image bellow to get an impression of the build.
 
 [![Final Integration Timelapse](http://img.youtube.com/vi/nEFeNhdgPPQ/0.jpg)](http://www.youtube.com/watch?v=nEFeNhdgPPQ "Final Integration Timelapse")
+
+
+## Required Parts
+[![Integration_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/AI_Integration_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Integration_BoM.pdf)
+
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Integration_BoM.pdf)
+
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Integration_BoM.csv)
+
+[[/images/assembly_instructions/05_integration/DSC05596.jpg]]
 
 ## Mount Bogies to Chassis
 The installation of the bogie is quite a bit easier if the chassis if done by two people together. It's also more fun! :)
