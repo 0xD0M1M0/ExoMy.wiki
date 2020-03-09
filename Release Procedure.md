@@ -182,6 +182,6 @@ The
 Copy the BoM, Technical- & Electrical_Drawings folders into a new folder with the version number of the release.
 Do not copy the Parts directory as it is too large.
 
-Put new instructions where needed
+Put new instructions where needed (assembly instructions drawings downloads for example.)
 
 Change version number of which wiki is supporting which release.
