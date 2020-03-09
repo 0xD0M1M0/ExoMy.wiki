@@ -1,6 +1,7 @@
 ## Required Parts
-[[Chassis_BoM](/v1.0.0/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/images/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
-The drawing including the bill of materials can be found in the release and here as a [PDF](/images/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf) and [CSV](/images/v1.0.0/Technical_Drawings/CSV/AI_Chassis_BoM.csv).
+[![Chassis_BoM](/v1.0.0/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
+
+The drawing including the bill of materials can be found in the release and here as a [PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf) and [CSV](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Chassis_BoM.csv).
 
 Make sure the threaded inserts are installed in the chassis as described [here](../wiki/Manufacturing-Instructions#Threads).
 
