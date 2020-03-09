@@ -1,12 +1,18 @@
 ## Required Parts
 [![Chassis_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
 
-The drawing including the bill of materials can be found in the release and here as a [PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf) and [CSV](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Chassis_BoM.csv).
+[PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf) - [Parts List](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Chassis_BoM.csv)
 
-Make sure the threaded inserts are installed in the chassis as described [here](../wiki/Manufacturing-Instructions#Threads).
+Make sure you use the parts list from the [release](https://github.com/esa-prl/ExoMy/releases) that you're building.
+
+[[/images/assembly_instructions/01_chassis/DSC05427.jpg]]
 
 ## Install Bogie Bearings
+Make sure the threaded inserts are installed in the chassis as described [here](../wiki/Manufacturing-Instructions#Threads).
+
 Start by installing the bogie bogie bearings with the M4x12 bolts into the chassis. Make sure they are oriented with the hole positioned on the bottom.
+
+[[/images/assembly_instructions/01_chassis/DSC05428.jpg]]
 
 [[/images/assembly_instructions/01_chassis/DSC05428.jpg]]
 
