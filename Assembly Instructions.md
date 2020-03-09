@@ -9,6 +9,8 @@ It helps to have the 3D model of the rover open on a laptop in order to see intu
 
 Check that you have the required tools and then building the subassemblies in the order bellow.
 
+Always make sure you have the required parts of the subassembly ready using the provided parts lists.
+
 [**0. Assembly Tools**](Assembly-Tools)
 
 [**1. Chassis**](Chassis-Assembly)
