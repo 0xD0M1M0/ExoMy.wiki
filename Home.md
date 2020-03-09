@@ -1,7 +1,7 @@
 # ExoMy - Wiki
 
 This wiki contains step by step instructions on how the 3D-printed rover ExoMy can be built, controlled and customized.  
-Checkout the *ExoMy Project Structure* section to get an overview of the whole ExoMy project and the *Wiki Explanation* section to learn how to use the wiki.
+Checkout the [[ExoMy Project Structure|Home#exomy-project-structure]] section to get an overview of the whole ExoMy project and the [[Wiki Explanation|Home#wiki-explanation]] section to learn how to use the wiki.
 [[/images/renderings/2020_02_25.JPG]]
 
 # ExoMy Project Structure
