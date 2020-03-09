@@ -1,4 +1,5 @@
 **Build**
+- [[Getting Started|Getting-Started]]
 - [[Software Instructions|Software-Instructions]]
 - [[Manufacturing Instructions|Manufacturing-Instructions]]
   - [[3D Printing|3D-Printing]]
@@ -10,7 +11,6 @@
   - [[Head|Head-Assembly]]
   - [[Top|Top-Assembly]]
   - [[Final Integration|Final-Integration]]
-
 
 **Use**
 - [[Operation Instructions|Operation-Instructions]]
