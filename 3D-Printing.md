@@ -1,4 +1,3 @@
-# 3D Printing
 ExoMy was 3D printed the Ultimaker 2+ and 3, but any modern printer should be able to print it.
 1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to one or two failed prints that increase the required filament.
 
