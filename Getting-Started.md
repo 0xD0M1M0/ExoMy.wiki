@@ -13,8 +13,6 @@ The build of ExoMy consists of four main phases:
 
 [[/images/Build_Flow_Chart.png]]
 
-The flowchart describes the building order of ExoMy.
-
 **[Download the latest release here](https://github.com/esa-prl/ExoMy/releases)**
 
 This release contains all files needed to build ExoMy.
