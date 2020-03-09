@@ -6,7 +6,7 @@ It is normal for things to fail. 3D printing can still contain a lot of uncertai
 ## Build Plan
 The build of ExoMy consists of four main phases:
 
-1. Getting Started
+1. Purchasing and sourcing of parts, materials and tools.
 4. Software installation and testing.
 2. Manufacturing of 3D printed parts and electronics.
 3. Assembly, integration and testing of ExoMy.
