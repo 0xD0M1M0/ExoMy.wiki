@@ -1,5 +1,5 @@
 ## Required Parts
-[![Chassis_BoM](/v1.0.0/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
+[![Chassis_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
 
 The drawing including the bill of materials can be found in the release and here as a [PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf) and [CSV](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Chassis_BoM.csv).
 
