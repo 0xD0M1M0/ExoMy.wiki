@@ -147,4 +147,4 @@ The cable cover will only be installed at final integration so put aside and car
 [Download Parts List](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Side_Bogie_BoM.csv)
 
 
-Continue by building the [head assembly](Head-Assembly).
+Once the side bogies are built, continue by building the [head assembly](Head-Assembly).

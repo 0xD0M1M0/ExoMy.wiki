@@ -6,22 +6,31 @@ It is normal for things to fail. 3D printing can still contain a lot of uncertai
 ## Build Plan
 The build of ExoMy consists of four main phases:
 
-1. Sourcing of necessary materials, parts and tools.
+1. Getting Started
+4. Software installation and testing.
 2. Manufacturing of 3D printed parts and electronics.
-3. Assembly and integration of ExoMy.
-4. Software installation, calibration and testing.
+3. Assembly, integration and testing of ExoMy.
 
-Bellow you will find the wiki pages guiding you through the process.
+[[/images/Build_Flow_Chart.png]]
 
-# [[Purchasing Instructions|Purchasing-Instructions]]
+The flowchart describes the building order of ExoMy.
 
-# [[Manufacturing Instructions|Manufacturing-Instructions]]
+**[Download the latest release here](https://github.com/esa-prl/ExoMy/releases)**
 
-# [[Assembly Instructions|Assembly-Instructions]]
+This release contains all files needed to build ExoMy.
 
-# [[Software Instructions|Software-Instructions]]
 
-# [[Operating Instructions|Operation-Instructions]]
+## [[Purchasing Instructions|Purchasing-Instructions]]
+Help you order the requried parts, material and tools.
 
-# [[Contribution Guidelines|Contribution-Guidelines]]
-Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us! -->
+## [[Software Instructions|Software-Instructions]]
+Show how to install the software
+
+## [[Manufacturing Instructions|Manufacturing-Instructions]]
+Explain how to solder and test the electronics and how to 3D print the parts. 
+
+## [[Assembly Instructions|Assembly-Instructions]]
+Describe how to assemble and test ExoMy.
+
+## [[Operating Instructions|Operation-Instructions]]
+Tell you how to operate and use ExoMy.
