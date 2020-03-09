@@ -47,14 +47,17 @@ Practice on a test print before installing them into the body. It would be a sha
 
 [[/images/manufacturing_instructions/printing/DSC05425.jpg]]
 
-## (Optional) Multi Color Printing for Solar Panels
-**Multi Color Printing**
-
-The solar panels were printed using the dual extruders of an Ultimaker 3. Use the P12_Solar_Panel_\*\_fill.STL and P12_Solar_Panel_\*\_shell.STL files and combine them in your slicer if you want to print the solar panels in multicolor as  well. [Here](P12_Solar_Panel_) is an article on how to do it in CURA.
+## Single- and Multi-Colorr Printing for Solar Panels
 
 **Single Color Printing**
 
-If you want to print the solar panels in a single color you can simply print the P12_Solar_Panel_\*.STL files.
+All multi color prints can be printed as a single color print as well. Print the PARTNUMBER\_CONFIGNAME.STL file that is not numbered in the end.
+
+**Multi Color Printing**
+
+Some parts were printed using the dual extruders of an Ultimaker 3. The files that are multi color are always named \*\_1.STL for the primary color and \*\_2.STL for the secondary color.
+
+Combine them in your slicer if you want to print the solar panels in multicolor as  well. [Here](https://ultimaker.com/learn/get-started-with-cura-printing-with-two-colors) is an article on how to do it in CURA.
 
 <!-- ## Tips and Tricks -->
 ## (Optional) Creating Custom Hat or Mouth

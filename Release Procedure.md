@@ -66,7 +66,6 @@ Manually export the \*.STL files of the bodies by selecting all bodies that shou
 
 Name them as follows:
 
-
 FILNAME_INKL_CONFIGURATION\_1.SLDPRT
 
 FILNAME_INKL_CONFIGURATION\_2.SLDPRT
@@ -177,8 +176,12 @@ Export as PDF into the same folder.
 
 ## Export .glb
 
+The 
+
 ## Update Wiki
-Copy Technical- & Electrical_Drawings folder into wiki and replace the old one.
+Copy the BoM, Technical- & Electrical_Drawings folders into a new folder with the version number of the release.
+Do not copy the Parts directory as it is too large.
 
 Put new instructions where needed
-Change version number of which wiki is supported
+
+Change version number of which wiki is supporting which release.

@@ -1,5 +1,6 @@
 Required Parts:
-<!-- TODO: Generate Drawing with parts list. -->
+
+[[Chassis_BoM](/images/v1.0.0/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/images/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
 
 Make sure the threaded inserts are installed in the chassis as described [here](../wiki/Manufacturing-Instructions#Threads).
 
