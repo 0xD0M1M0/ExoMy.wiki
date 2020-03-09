@@ -25,4 +25,4 @@
 
 **Help**
 - [[FAQ]]
-- [Submit and Issue](https://github.com/esa-prl/ExoMy/issues)
+- [Submit an Issue](https://github.com/esa-prl/ExoMy/issues)
