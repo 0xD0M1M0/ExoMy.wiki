@@ -1,5 +1,3 @@
-# Electronics
-
 [[/images/manufacturing_instructions/electronics/ExoMy_bb.jpg]]
 ## Tools
 
