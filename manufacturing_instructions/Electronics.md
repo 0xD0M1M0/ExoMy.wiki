@@ -31,7 +31,7 @@ Activate the main switch and measure the voltage between the two output terminal
 
 [[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05439.jpg]]
 
-Check in the motor datasheet, what the maximum rated voltage of the motors is. Our motors are rated for 6.4V, so the motor's DC/DC is set to 6.4V in the same way as the Raspi DC/DC converter.
+Check in the motor datasheet, what the maximum rated voltage of the motors is. Our motors are rated for 6.0V, so the motor's DC/DC is set to 6.0V in the same way as the Raspi DC/DC converter.
 
 [[/images/manufacturing_instructions/electronics/02_dc_dc_calibration/DSC05441.jpg]]
 ## Soldering of PWM board
@@ -86,4 +86,4 @@ Now, reinstall the cap. Make sure reorient it so the cutout in the cap is on the
 4. **Measure on the input pins of the PWM board**
    1. Voltage should be 0V
 5. **Set Switch 2 to ON**
-   1. Measurement on the input pins should show your set voltage now (6.4V in our case)
+   1. Measurement on the input pins should show your set voltage now (6.0V in our case)
