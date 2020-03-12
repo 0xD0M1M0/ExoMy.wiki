@@ -63,7 +63,7 @@ The Raspberry Pi normally does not come with an operating system installed. The 
 Before you start, don't forget to check [the SD card requirements](https://www.raspberrypi.org/documentation/installation/sd-cards.md).
 (ExoMy uses a 16GB SD card with the Raspberry Pi 4 Model B)
 
-Download the [Raspbian Buster with desktop](https://downloads.raspberrypi.org/raspbian_latest) image, which should be in the `.zip` format.
+Download the [Raspbian Buster with desktop](https://downloads.raspberrypi.org/raspbian_latest) image, which should be in the *`.zip`* format.
 
 You will need to use an image writing tool to install the image you have downloaded on your SD card.
 
@@ -71,7 +71,7 @@ You will need to use an image writing tool to install the image you have downloa
 
 - Download the latest version of [balenaEtcher](https://www.balena.io/etcher/) and install it.
 - Connect an SD card reader with the SD card inside.
-- Open balenaEtcher and select from your hard drive the downloaded Raspbian `.zip` file.
+- Open balenaEtcher and select from your hard drive the downloaded Raspbian *`.zip`* file.
 - Select the SD card you wish to write your image to.
 - Review your selections and click 'Flash!' to begin writing data to the SD card.
 
@@ -198,7 +198,8 @@ If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot
 | -------   | ----------- |
 | `rm [file name]`  | Removes the given file, add `-rf` to remove a folder |
 | `cd [destination]`      | Changes to the given folder, leave destination empty to jump to root folder |
+| `ls`      | Shows the files within the current folder. |
 
 
 # Software Description
-TODO: picture of nodes and their communication and whether the node is self build or built-in ROS
+<!-- TODO: picture of nodes and their communication and whether the node is self build or built-in ROS -->

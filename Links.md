@@ -1,7 +1,4 @@
-Website:
-https://pages.github.com/
-
-Examples of Good Wikis:
+# Examples of Good Wikis
 
 https://github.com/snowplow/snowplow/wiki
 

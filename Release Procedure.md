@@ -17,7 +17,7 @@ The .fzz file contains everything you need to open the project again. It is an a
 To create the exported files:
 * Go to Breadboard view
   * File -> Export -> as Image
-  * Store as .svg, .pdf and .jpg
+  * Store as *`.svg`*, *`.pdf`* and *`.jpg`*
 * Do the same for the Schematic view
 
 
@@ -44,33 +44,33 @@ Items Scope: ExoMy/Mechanical Design
 
 Tasks: Freeze Feature Tree
 
-- Naming of files should be  for assemblies & parts and '''[$title]''' for drawings.
+- Naming of files should be  for assemblies & parts and *`[$title]`* for drawings.
 
 ---------------------------------------
 ### Parts
 Options applying for all parts exports.
 
-Output File Name: '''[$title]\_[$conf]'''
+Output File Name: *`[title]\_[$conf]`*
 
 #### STL:
 Drag and drop all 3D print parts (**not** assemblies) into the item scope.
 
-Items Scope: ExoMy/Mechanical Design/P\*\_FILENAME.SLDPRT
+Items Scope: *`ExoMy/Mechanical Design/P*_FILENAME.SLDPRT`*
 
 Task: Export
 
-Destination Folder: ExoMy/ExoMy Release vx.x.x/Parts/STL
+Destination Folder: *`ExoMy/ExoMy Release vx.x.x/Parts/STL`*
 
 #### Generate Multi Color STLs:
-Manually export the \*.STL files of the bodies by selecting all bodies that should be printed in a color and saving them as an STL with option "save only selected bodies". Then do the same for the bodies of the second color.
+Manually export the *`*.STL`* files of the bodies by selecting all bodies that should be printed in a color and saving them as an *`*.STL`* with option "save only selected bodies". Then do the same for the bodies of the second color.
 
 Name them as follows:
 
-FILNAME_INKL_CONFIGURATION\_1.SLDPRT
+*`FILNAME_INKL_CONFIGURATION_1.SLDPRT`*
 
-FILNAME_INKL_CONFIGURATION\_2.SLDPRT
+*`FILNAME_INKL_CONFIGURATION_2.SLDPRT`*
 
-Delete the batch exported two color print stl to avoid confusion.
+Delete the batch exported two color print *`*.STL`* to avoid confusion.
 
 #### PNG:
 Go to Options > Export > File Format: > TIF/PSD/JPG/PNG
@@ -82,25 +82,25 @@ Set *DPI: 100*
 Paper *Size: Custom (200 mm x 200 mm)*
 
 
-Items Scope: ExoMy/Mechanical Design
+Items Scope: *`ExoMy/Mechanical Design`*
 
 Task: Publish Images
 
 Publish Options: Zoom To Fit, Isometric, (Photo Realistic Images (Did not work for me...))
 Watermark Location: Bottom Right
-Watermark Image: /ExoMy.wiki/images/release_instructions/esa_logo_black.bmp
-Output Folder: ExoMy/ExoMy Release vx.x.x/Parts/JPEG
+Watermark Image: *`/ExoMy.wiki/images/release_instructions/esa_logo_black.bmp`*
+Output Folder: *`ExoMy/ExoMy Release vx.x.x/Parts/JPEG`*
 
 
 #### STEP:
-Lets export a step file for all 3D printed parts and one for the main assembly.
+Lets export a *`*.STEP`* file for all 3D printed parts and one for the main assembly.
 
-Items Scope: ExoMy/Mechanical Design/P\*\_FILENAME.SLDPRT
-			 ExoMy/Mechanical Design/A01_ExoMy.ALDASM
+Items Scope: *`ExoMy/Mechanical Design/P*_FILENAME.SLDPRT`*
+			 *`ExoMy/Mechanical Design/A01_ExoMy.ALDASM`*
 
 Task: Export
 
-Destination Folder: ExoMy/ExoMy Release vx.x.x/Parts/STEP
+Destination Folder: *`ExoMy/ExoMy Release vx.x.x/Parts/STEP`*
 
 ---------------------------------------
 ### Drawings
@@ -108,7 +108,7 @@ Options applying for all drawing exports.
 
 Items Scope: ExoMy/Mechanical Design/Drawings
 
-Output File Name: '''[$title]'''
+Output File Name: *`[$title]`*
 
 #### Update Drawings
 Then go through the drawings and make sure the balloons and tables are correctly set.
@@ -124,7 +124,7 @@ Options: Rebuild, Zoom To Fit
 #### PDFs:
 Tasks: Save PDF
 
-Destination Folder: ExoMy/ExoMy Release vx.x.x/Drawings/PDF
+Destination Folder: *`ExoMy/ExoMy Release vx.x.x/Drawings/PDF`*
 
 Options: Save Only Current Sheet
 
@@ -139,34 +139,34 @@ Paper *Size: A3 Landscape*
 
 Task: Export
 
-Destination Folder: ExoMy/ExoMy Release vx.x.x/Drawings/JPEG
+Destination Folder: *`ExoMy/ExoMy Release vx.x.x/Drawings/JPEG`*
 
 Extension: JPEG
 
 #### BoMs CSV:
 Task: Export Table
 
-Destination Folder: ExoMy/ExoMy Release vx.x.x/Drawings/CSV
+Destination Folder: *`ExoMy/ExoMy Release vx.x.x/Drawings/CSV`*
 
 Output Format: csv
 
 Match Pattern: *
 
 #### Purchasing BoM
-Open ExoMy/ExoMy Release vx.x.x/Drawings/CSV/PI_ExoMy_All_Parts_BoM.csv in Excel
+Open *`ExoMy/ExoMy Release vx.x.x/Drawings/CSV/PI_ExoMy_All_Parts_BoM.csv`* in Excel
 
-Save in ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx
+Save in *`ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx`*
 
-Add filtering, and hide all P\*_ parts. Now, only the purchased parts are visible.
+Add filtering, and hide all *`P*_`* parts. Now, only the purchased parts are visible.
 
 Compare the BoM to the one from the previous release and copy paste the correct columns, etc.
 
 Export as PDF into the same folder.
 
 #### Purchasing BoM
-Open ExoMy/ExoMy Release vx.x.x/Drawings/CSV/MI_Printed_Parts_BoM.csv in Excel
+Open *`ExoMy/ExoMy Release vx.x.x/Drawings/CSV/MI_Printed_Parts_BoM.csv`* in Excel
 
-Save in ExoMy/ExoMy Release vx.x.x/BoM/MI_Print_Settings.xlsx
+Save in *`ExoMy/ExoMy Release vx.x.x/BoM/MI_Print_Settings.xlsx`*
 
 Compare the BoM to the one from the previous release and copy paste the correct columns, etc.
 
@@ -174,9 +174,9 @@ Compare the BoM to the one from the previous release and copy paste the correct 
 
 Export as PDF into the same folder.
 
-## Export .glb
+## Export *`.glb`* for Website
 
-The 
+The [SimLab SolidWorks Plugin](https://www.simlab-soft.com/3d-plugins/SolidWorks/gltf-from-solidworks-main.aspx?h=1) was used to export the *`*.glb`* file that is used on the website. Starting from SolidWorks 2019 this export feature should be already included.
 
 ## Update Wiki
 Copy the BoM, Technical- & Electrical_Drawings folders into a new folder with the version number of the release.

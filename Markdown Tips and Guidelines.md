@@ -12,10 +12,10 @@ To make it look like this:
 # Refer to File or Path
 Use the following syntax to refer to files and paths:
 ```
-*```ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx```*
+*`ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx`*
 ```
 
-To make it look like this: *```ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx```*
+To make it look like this: *`ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx`*
 
 
 # Refer to Section

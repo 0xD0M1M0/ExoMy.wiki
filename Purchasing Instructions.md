@@ -17,7 +17,7 @@ Here you can download the bill of material of all parts including links to onlin
 
 The parts lists can also be found in the following directory of the [release folder](https://github.com/esa-prl/ExoMy/releases):
 
-```ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx```
+*`ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx`*
 
 # Required Additional Parts
 The following components are not necessary to build ExoMy, but needed or highly recommended to operate and use ExoMy.

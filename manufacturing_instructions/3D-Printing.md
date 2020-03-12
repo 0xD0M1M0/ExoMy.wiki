@@ -22,7 +22,7 @@ The parts were designed to require as little support material as possible (see w
 
 [Download Print Settings](/esa-prl/ExoMy/wiki/v1.0.0/BoM/MI_Print_Settings.xlsx)
 
-You can find all the \*.STL files including their recommended print settings in the [release files](https://github.com/esa-prl/ExoMy/releases).
+You can find all the *```*.STL```* files including their recommended print settings in the [release files](https://github.com/esa-prl/ExoMy/releases).
 
 It is recommended to make a test print of the wheels, wheel brackets and their accompaning mounting plates before printing all six. The same goes for the bogie and the bogie bearings.
 
@@ -56,24 +56,24 @@ Practice on a test print before installing them into the body. It would be a sha
 
 **Single Color Printing**
 
-All multi color prints can be printed as a single color print as well. Print the PARTNUMBER\_CONFIGNAME.STL file that is not numbered in the end.
+All multi color prints can be printed as a single color print as well. Print the *```PARTNUMBER\_CONFIGNAME.STL```* file that is not numbered in the end.
 
 **Multi Color Printing**
 
-Some parts were printed using the dual extruders of an Ultimaker 3. The files that are multi color are always named \*\_1.STL for the primary color and \*\_2.STL for the secondary color.
+Some parts were printed using the dual extruders of an Ultimaker 3. The files that are multi color are always named *```*_1.STL```* for the primary color and *```*_2.STL```* for the secondary color.
 
 Combine them in your slicer if you want to print the solar panels in multicolor as  well. [Here](https://ultimaker.com/learn/get-started-with-cura-printing-with-two-colors) is an article on how to do it in CURA.
 
 <!-- ## Tips and Tricks -->
 ## (Optional) Creating Custom Hat or Mouth
 ExoMy's mouth and hat can easily be customized using either SolidWorks or the CAD software of your choice.
-The same procedures apply for the mouth. Simply replace P26_Hat with P25_Mouth.
+The same procedures apply for the mouth. Simply replace *```P26_Hat```* with *```P25_Mouth```*.
 
 **With SolidWorks**
 
-Open P26_Hat.SLDPRT. In the Configurations tab you will see all the hats designed by us. Double click the _Default_ configuration. You should  see a default file without any customization. Add a new configuration and make sure it is active. Finally you can go to town and let your creativity run wild to design a new hat for ExoMy.
+Open *```P26_Hat.SLDPRT```*. In the Configurations tab you will see all the hats designed by us. Double click the *Default* configuration. You should  see a file without any customization. Add a new configuration and make sure it is active. Finally you can go to town and let your creativity run wild to design a new hat for ExoMy.
 
 **With Other CAD Software**
 
-Import the P26_Hat_Default.STEP file into your CAD software and start designing your hat!
+Import the *```P26_Hat_Default.STEP```* file into your CAD software and start designing your hat!
 
