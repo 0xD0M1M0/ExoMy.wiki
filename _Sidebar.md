@@ -20,7 +20,7 @@
 
 **Contribute**
 - [[Contribution Guidelines|Contribution-Guidelines]]
-- [[Markdown Tips|GitHub-MD-Tips]]
+- [[Markdown Tips and Guidelines|Markdown-Tips-and-Guidelines]]
 - [[Release Procedure|Release-Procedure]]
 
 **Help**

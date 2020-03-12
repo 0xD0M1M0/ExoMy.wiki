@@ -14,7 +14,11 @@ The build of ExoMy consists of four main phases:
 
 [[/images/Build_Flow_Chart.png]]
 
-# [Download the latest release here](https://github.com/esa-prl/ExoMy/releases)
+From start to finish, the build process is expected to take about two to three weeks. The printing take around 2 weeks on a single printer, the electronics manufacturing around half a day and the main assembly is expected to take one to two days.
+
+Keep in mind that these estimates depend heavily on your experience with 3D-printing, soldering and tinkering in general!
+
+# [Download the latest release here!](https://github.com/esa-prl/ExoMy/releases)
 
 This release contains all files needed to build ExoMy.
 

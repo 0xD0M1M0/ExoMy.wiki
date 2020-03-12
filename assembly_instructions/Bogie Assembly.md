@@ -75,8 +75,7 @@ Do not install the wheels yet. First, the driving motors have to be calibrated, 
 ## Install Wheel Assembly
 [[/images/assembly_instructions/02_bogie/DSC05535.jpg]]
 
-Make sure the servos are positioned in the middle position as described above. Pay attention that you use the correct wheel bracket. Two versions exist that have the cable channels routed either on the left or right side. The rear and side bogie have the versions swapped so make sure to check for each which version to use where. Otherwise you will have too much slack in your cable.
-<!-- TODO: Add graphic of where the left and right wheel bracket shall be used. -->
+Make sure the servos are positioned in the middle position as described above. Pay attention that you use the correct wheel bracket. Two versions exist that have the cable channels routed either on the left or right side. The rear and side bogie have the two varinats swapped so make sure to check in the technical drawings which version to use where. Otherwise you will have too much slack in your cable.
 
 Now place the wheel bracket under the servo flange. The lip which must go above the flange as shown below.
 

@@ -15,7 +15,6 @@ The following tools are optional but recommended as they make post processing mu
 All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but expect some experimentation regarding tolerances.
 
 The parts were designed to require as little support material as possible (see waterdrop shaped holes in chassis). For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet located [here](TODO.addlink.com) that contains the recommended print settings for each part.
-<!-- TODO: Insert link to excel files. -->
 
 [![MI_Printed_Parts_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/MI_Printed_Parts_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
 
@@ -36,12 +35,14 @@ In case the parts warped, double check the part still fits together with the oth
 Bolts are used to mount most parts as they ensure a reliable and strong connection.
 
 **Direct Cutting**
+
 Most holes were printed without threads with the intention of having the screw cut the thread on first insertion. This is sufficiently strong and cuts down on post processing, print complexity and the number of parts.
 
 There are a few downsides to this technique however. The dimensions and thus the fit might differ depending on the printer, the settings and the material used. Thus some trial and error might be needed.
 In case a screw has to be removed and reinserted it is crucial that the previous thread is detected and reused. Otherwise, a second thread will be cut, which makes the connection weaker or even unusable. To find the previously cut thread rotate the screw counterclockwise until you feel and hear it click. Then simply tighten the screw.
 
 **Threaded Inserts**
+
 A more advanced threading is used for parts which carry a high load and are inteded to be removed regularly.
 In ExoMy, this is the top cover which carries the solar panels and mast/head unit. There, threaded inserts were inserted into the chassis as the top is expected to be removed fairly often.
 

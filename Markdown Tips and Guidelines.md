@@ -2,8 +2,21 @@
 Sometime experimenting with code, html, etc is needed.
 Copy paste your snipped into the wiki and check the preview there instead of commiting and pushing every time.
 
-# Unrendered Comment
-<!-- TODO: Add a picture of the tablet GUI -->
+# Hidden Comment
+Use the following syntax:
+```<!-- TODO: Add a picture of the tablet GUI -->```
+
+To make it look like this:
+<!-- TODO: This is a comment that nobody will see -->
+
+# Refer to File or Path
+Use the following syntax to refer to files and paths:
+```
+*```ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx```*
+```
+
+To make it look like this: *```ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_BoM.xlsx```*
+
 
 # Refer to Section
 Be aware that this methode does NOT work in the preview. It does however work on the deployed wiki. 
