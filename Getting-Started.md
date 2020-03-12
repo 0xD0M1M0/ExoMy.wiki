@@ -2,6 +2,8 @@
 These instructions assume basic technical skills. If you can use a screw driver, then you can probably build ExoMy if you follow the instructions carefully. Children should be supervised during the building process.  
 It is normal for things to fail. 3D printing can still contain a lot of uncertainties and variance and humans make mistakes from which we learn.
 
+Throughout the wiki instructions you will find multiple parts list for procurements, assemblies and 3D-printed parts. These lists provide as general reference but it can not be guaranteed, that they match your release. It is **strongly** recommended to use the lists provided and drawings provided in the release, as only those are guaranteed to match your build!
+
 ## Build Plan
 The build of ExoMy consists of four main phases:
 
