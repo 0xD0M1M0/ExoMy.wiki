@@ -1,8 +1,6 @@
 ExoMy was 3D printed the Ultimaker 2+ and 3, but any modern printer should be able to print it.
 1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to one or two failed prints that increase the required filament.
 
-You can find all the \*.STL files including their recommended print settings in the [release files]().
-<!-- TODO: Insert link to stl files. -->
 
 ## Tools
 The following tools are optional but recommended as they make post processing much easier.
@@ -19,13 +17,20 @@ All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infi
 The parts were designed to require as little support material as possible (see waterdrop shaped holes in chassis). For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet located [here](TODO.addlink.com) that contains the recommended print settings for each part.
 <!-- TODO: Insert link to excel files. -->
 
+[![MI_Printed_Parts_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/MI_Printed_Parts_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
+
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
+
+[Download Print Settings](/esa-prl/ExoMy/wiki/v1.0.0/BoM/MI_Print_Settings.xlsx)
+
+You can find all the \*.STL files including their recommended print settings in the [release files](https://github.com/esa-prl/ExoMy/releases).
+
 It is recommended to make a test print of the wheels, wheel brackets and their accompaning mounting plates before printing all six. The same goes for the bogie and the bogie bearings.
 
 ## Post Processing
 The brim and support material is removed after each print. It is recommended to first remove the majority of the brim with pliers or by hand and to afterwards clean up the edges with the deburring tool.
 
 In case the parts warped, double check the part still fits together with the other parts it is interfacing with.
-
 
 ## Threads
 Bolts are used to mount most parts as they ensure a reliable and strong connection.

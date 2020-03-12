@@ -21,7 +21,7 @@ This release contains all files needed to build ExoMy.
 Help you order the requried parts, material and tools.
 
 ## [[Software Instructions|Software-Instructions]]
-Show how to install the software
+Show how to install the software.
 
 ## [[Manufacturing Instructions|Manufacturing-Instructions]]
 Explain how to solder and test the electronics and how to 3D print the parts. 
