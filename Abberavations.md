@@ -1,0 +1,1 @@
+LiPo Battery - Lithium Polymer Battery
