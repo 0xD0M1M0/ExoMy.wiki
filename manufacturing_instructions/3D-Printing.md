@@ -1,6 +1,5 @@
-ExoMy was 3D printed the Ultimaker 2+ and 3, but any modern printer should be able to print it.
-1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to one or two failed prints that increase the required filament.
-
+ExoMy was 3D printed on the Ultimaker 2+ and 3, but any modern printer should be able to print it.
+1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to a few failed prints that increase the required filament.
 
 ## Tools
 The following tools are optional but recommended as they make post processing much easier.
@@ -11,10 +10,10 @@ The following tools are optional but recommended as they make post processing mu
 
 [[/images/manufacturing_instructions/printing/DSC05664.jpg]]
 
-## Print settings (Layer Height, Support, Shell Pattern)
-All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but expect some experimentation regarding tolerances.
+## 3D-Printing Printing ExoMy
+All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but you might have to experiment a bit to get the tolerances right.
 
-The parts were designed to require as little support material as possible (see waterdrop shaped holes in chassis). For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet located [here](TODO.addlink.com) that contains the recommended print settings for each part.
+The parts were designed to require as little support material as possible (see waterdrop shaped holes in chassis). For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet bellow that contains the recommended print settings for each part.
 
 [![MI_Printed_Parts_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/MI_Printed_Parts_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
 
@@ -52,11 +51,11 @@ Practice on a test print before installing them into the body. It would be a sha
 
 [[/images/manufacturing_instructions/printing/DSC05425.jpg]]
 
-## Single- and Multi-Colorr Printing for Solar Panels
+## Single- and Multi-Color Printing for Solar Panels
 
 **Single Color Printing**
 
-All multi color prints can be printed as a single color print as well. Print the *```PARTNUMBER\_CONFIGNAME.STL```* file that is not numbered in the end.
+All multi color prints can be printed as a single color print as well. Print the *```PARTNUMBER_CONFIGNAME.STL```* file that is not numbered in the end.
 
 **Multi Color Printing**
 
@@ -76,4 +75,3 @@ Open *```P26_Hat.SLDPRT```*. In the Configurations tab you will see all the hats
 **With Other CAD Software**
 
 Import the *```P26_Hat_Default.STEP```* file into your CAD software and start designing your hat!
-
