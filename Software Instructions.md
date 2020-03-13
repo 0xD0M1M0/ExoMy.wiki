@@ -66,7 +66,7 @@ When ExoMy was created the Pi Imager tool was not yet available so, but it seems
 
 ### Option 1: Pi Imager Tool
 There is an official imaging tool for the Raspberry Pi, that will download the image and install it automatically to the SD card:
-- Download the latest version of [Raspberry Pi Imager]( https://www.raspberrypi.org/downloads/) and install it
+- Download the latest version of [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) and install it
 - Connect an SD card reader with the SD card inside.
 - Open Raspberry Pi Imager and choose the required OS from the list presented. Choose Raspbian Desktop
 - Choose the SD card you wish to write your image to.
