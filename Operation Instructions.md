@@ -3,8 +3,7 @@ ExoMy can be controlled using a USB gamepad or a web interface.
 
 ## Website Control
 
-[[/images/operation_instructions/webui.png]]
-
+[[/images/operation_instructions/tabletui.png]]
 
 The web interface is cheap, intuitive and offers great telecommanding possibilities with the built in camera view.
 
