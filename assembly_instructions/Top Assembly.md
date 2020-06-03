@@ -1,11 +1,11 @@
 The top assembly comprises of the solar panels, the top, the head and the mast.
 
 ## Required Parts
-[![Top_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/AI_Top_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Top_BoM.pdf)
+[![Top_BoM](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/JPEG/AI_Top_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Top_BoM.pdf)
 
-[Download PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Top_BoM.pdf)
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Top_BoM.pdf)
 
-[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Top_BoM.csv)
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/CSV/AI_Top_BoM.csv)
 
 [[/images/assembly_instructions/04_top/DSC05577.jpg]]
 

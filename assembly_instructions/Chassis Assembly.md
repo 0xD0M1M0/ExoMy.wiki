@@ -1,11 +1,11 @@
 The chassis should have the threaded inserts installed as described [[here|3D-Printing#Threads]].
 
 ## Required Parts
-[![Chassis_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
+[![Chassis_BoM](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
 
-[Download PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
 
-[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/CSV/AI_Chassis_BoM.csv)
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/CSV/AI_Chassis_BoM.csv)
 
 [[/images/assembly_instructions/01_chassis/DSC05427.jpg]]
 
@@ -45,7 +45,7 @@ View after installation of switches.
 
 [[/images/assembly_instructions/01_chassis/DSC05449.jpg]]
 
-Next up is the installation of the DC/DC converters using the DC/DC hold down bracket and four M3x16 bolts shown bellow. Try not to press on the various components on the board as they can bend and break easily.
+Next up is the installation of the DC/DC converters using the DC/DC hold down bracket and four M3x20 bolts shown bellow. Try not to press on the various components on the board as they can bend and break easily.
 
 [[/images/assembly_instructions/01_chassis/DSC05451.jpg]]
 

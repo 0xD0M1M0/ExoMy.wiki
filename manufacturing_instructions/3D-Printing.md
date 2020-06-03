@@ -15,11 +15,11 @@ All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infi
 
 The parts were designed to require as little support material as possible (see waterdrop shaped holes in chassis). For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet bellow that contains the recommended print settings for each part.
 
-[![MI_Printed_Parts_BoM](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/JPEG/MI_Printed_Parts_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
+[![MI_Printed_Parts_BoM](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/JPEG/MI_Printed_Parts_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
 
-[Download PDF](/esa-prl/ExoMy/wiki/v1.0.0/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/MI_Printed_Parts_BoM.pdf)
 
-[Download Print Settings](/esa-prl/ExoMy/wiki/v1.0.0/BoM/MI_Print_Settings.xlsx)
+[Download Print Settings](/esa-prl/ExoMy/wiki/v1.0.1/BoM/MI_Print_Settings.xlsx)
 
 You can find all the *```*.STL```* files including their recommended print settings in the [release files](https://github.com/esa-prl/ExoMy/releases).
 

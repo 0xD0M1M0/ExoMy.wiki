@@ -16,7 +16,18 @@
 
 ## Soldering of Wire Harness
 Solder the wire harness as shown in the schematic at the top of the site.
-<!-- TODO by education -->
+
+0. Parts Required
+1. Measure cables in body
+2. Solder cables to Switch 1
+3. Solder Cables to DC/DC
+4. Solder Cables to Switch 2
+5. Solder USB Cable to DC/DC
+
+## Soldering of PWM Servo Hat
+
+https://vimeo.com/234953806
+
 ## Setting DC/DC Converters Voltages
 
 The output voltage of the DC/DC converters can be adjusted using the blue potentiometer. It is important to carefully set the correct voltage in order not to damage the Raspberry Pi or the motors. You will need the wire harness, that you finished in the previous step, the LIPO, a thin flathead screwdriver and a multimeter (preferably with some clamps).
