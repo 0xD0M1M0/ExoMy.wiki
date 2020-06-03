@@ -59,9 +59,20 @@ Additional for Raspberry Pi 3:
 
 The Raspberry Pi normally does not come with an operating system installed. The process of putting an operating system on a SD card for the Raspberry Pi, is called *flashing* and the file that contains the operating system is called an *image*.
 
-  
 Before you start, don't forget to check [the SD card requirements](https://www.raspberrypi.org/documentation/installation/sd-cards.md).
 (ExoMy uses a 16GB SD card with the Raspberry Pi 4 Model B)
+
+When ExoMy was created the Pi Imager tool was not yet available so, but it seems to be very handy. So you can follow either of the two options.
+
+### Option 1: Pi Imager Tool
+There is an official imaging tool for the Raspberry Pi, that will download the image and install it automatically to the SD card:
+- Download the latest version of [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) and install it
+- Connect an SD card reader with the SD card inside.
+- Open Raspberry Pi Imager and choose the required OS from the list presented. Choose Raspbian Desktop
+- Choose the SD card you wish to write your image to.
+- Review your selections and click 'WRITE' to begin writing data to the SD card.
+
+### Option 2: balenaEtcher
 
 Download the [Raspbian Buster with desktop](https://downloads.raspberrypi.org/raspbian_latest) image, which should be in the *`.zip`* format.
 
