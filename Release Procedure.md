@@ -7,7 +7,18 @@ This helps to reduce the total file size of the repository.
 Downloading the exported part should be enough to build ExoMy with the instructions from the wiki.
 The files from the repository should be downloaded if one wants to modify ExoMy
 
-# GitHub
+[Semantic versioning](https://semver.org/) is used in the ExoMy release numbering.
+*vMAJOR.MINOR.PATCH* for example *v1.0.1* with the following criteria deciding which number should be increased between releases.
+
+**Major:** Interface changes between assemblies and parts.
+
+**Minor:** New features added to the core assembly.
+
+**Patch:** Small improvements in the design and the addition of optional parts to the project.
+
+For releases, which only introduce optional parts and make small changes (hole dimensions, added fillet/chamfer) to the core the simplified patch release proceedure can be applied.
+
+Once the drawings and the number of parts in the core assembly are changed the full release proceedure has to be followed. 
 
 # Software
 The software is organized in the separate repository https://github.com/esa-prl/ExoMy_Software.
@@ -21,8 +32,8 @@ To create the exported files:
 * Do the same for the Schematic view
 
 
-# Solidworks
-The export, modification and updating of all files is drastically simplified with the use of [#TASK](https://centralinnovation.com/solidworks/extensions/task-by-central-innovation/).
+# Solidworks Release (Full Release)
+The export, modification and updating of all files is drastically simplified with the use of [#TASK](https://centralinnovation.com/solidworks/extensions/task-by-central-innovation/). *Update 05-2020: The free version was removed so a license has to purchased or an alternative has to be found.*
 
 ## Preparations
 
@@ -178,10 +189,35 @@ Export as PDF into the same folder.
 
 The [SimLab SolidWorks Plugin](https://www.simlab-soft.com/3d-plugins/SolidWorks/gltf-from-solidworks-main.aspx?h=1) was used to export the *`*.glb`* file that is used on the website. Starting from SolidWorks 2019 this export feature should be already included.
 
-## Update Wiki
+# Solidworks (Patch Release)
+
+1. Duplicate the last release folder.
+2. Bump the new folders patch release number *ExoMy Release vx.x.PATCH*.
+2. Instead of exporting all parts, export **only the changed parts** following the same naming conventions as above. This should only be (STL, STEP and PNG) but no drawings.
+3. Follow the sae proceedure about updating the wiki as described bellow.
+
+# Update Wiki
 Copy the BoM, Technical- & Electrical_Drawings folders into a new folder with the version number of the release.
 Do not copy the Parts directory as it is too large.
 
 Put new instructions where needed (assembly instructions drawings downloads for example.)
 
 Change version number of which wiki is supporting which release.
+
+# Update Changelog
+Add the new additions and fixes to the *`CHANGELOG.md`* and update the release number and date therein. Push your changes to GitHub.
+
+# GitHub Release
+After preparing the release folder it is time to upload it to GitHub.
+
+1. Zip your release folder which is named something like: *ExoMy Release v1.0.0*.
+
+2. Create a new release [here](https://github.com/esa-prl/ExoMy/releases).
+
+3. Find a descriptive name for the release.
+
+4. Copy and paste the release description from the previous release. Replace the release notes with the ones from the *`CHANGELOG.md`*.
+
+5. Upload zip file.
+
+6. RELEASE! :)
