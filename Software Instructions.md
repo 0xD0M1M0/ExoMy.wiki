@@ -1,17 +1,17 @@
 # Overview
 [[images/software_instructions/architecture_overview.svg]]
 
-All the software of ExoMy runs on a Raspberry Pi with the standard Raspbian operating system and should be independent of the used versions. To realize that a software called Docker is used, that runs an Ubuntu operating system with the ROS framework. The code in the end is mainly written in Python.
+All the software of ExoMy runs on a Raspberry Pi with the standard Raspberry Pi OS operating system and should be independent of the used versions. To realize that a software called Docker is used, that runs an Ubuntu operating system with the ROS framework. The code in the end is mainly written in Python.
 
-## RaspberryPi and Raspbian
-The original ExoMy uses a Raspberry Pi 4 Model B with the image "Raspbian Buster with desktop". At the time of creation this was the newest Raspberry Pi model and had some advantageous properties like:
+## Raspberry Pi and Raspberry Pi OS
+The original ExoMy uses a Raspberry Pi 4 Model B with the image "Raspberry Pi OS Buster with desktop". At the time of creation this was the newest Raspberry Pi model and had some advantageous properties like:
 - On-board Wi-fi and Bluetooth
 - USB-C power supply
 - Powerful processor
 
-Since Raspbian is the official OS of the raspberry Pi it supports the most features of the hardware. The desktop version helps users that are not familiar with command lines yet.
+Since Raspberry Pi OS (formerlly called Raspbian) is the official OS of the raspberry Pi it supports the most features of the hardware. The desktop version helps users that are not familiar with command lines yet.
 
-More information about the Raspberry Pi can be found [here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) and about Raspbian [here](https://www.raspberrypi.org/documentation/raspbian/).
+More information about the Raspberry Pi can be found [here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) and about Raspberry Pi OS [here](https://www.raspberrypi.org/documentation/raspbian/).
 ## Docker
 Docker is a software that virtualizes an operating system in a defined configuration and therefore ensures always the same system setup for the ExoMy code to run.
 
@@ -21,7 +21,7 @@ The three most important terms regarding Docker are:
 ### Dockerfile
 A Dockerfile is plain text file, that can be seen as a recipe or blueprint for a Docker image. In the Dockerfile you define each step that should be executed to create your image, for example installing software.
 
-The Dockerfile takes a base operating system (Raspbian in our case) and configure it to best fit the use case, for example installing software.
+The Dockerfile takes a base operating system (Raspberry Pi OS in our case) and configure it to best fit the use case, for example installing software.
 
 ### Docker Image
 A Docker image is a template that contains everything to create a Docker container. Docker images are mostly based on another image (ubuntu in our case), that represents an operating system. With additional customizations to the base image you can tailor them to fit your application best.
@@ -68,13 +68,13 @@ When ExoMy was created the Pi Imager tool was not yet available so, but it seems
 There is an official imaging tool for the Raspberry Pi, that will download the image and install it automatically to the SD card:
 - Download the latest version of [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) and install it
 - Connect an SD card reader with the SD card inside.
-- Open Raspberry Pi Imager and choose the required OS from the list presented. Choose Raspbian Desktop
+- Open Raspberry Pi Imager and choose the required OS from the list presented. Choose Raspberry Pi OS
 - Choose the SD card you wish to write your image to.
 - Review your selections and click 'WRITE' to begin writing data to the SD card.
 
 ### Option 2: balenaEtcher
 
-Download the [Raspbian Buster with desktop](https://downloads.raspberrypi.org/raspbian_latest) image, which should be in the *`.zip`* format.
+Download the [Raspberry Pi OS (based on Debian Buster) with desktop](https://downloads.raspberrypi.org/raspbian_latest) image, which should be in the *`.zip`* format.
 
 You will need to use an image writing tool to install the image you have downloaded on your SD card.
 
@@ -82,7 +82,7 @@ You will need to use an image writing tool to install the image you have downloa
 
 - Download the latest version of [balenaEtcher](https://www.balena.io/etcher/) and install it.
 - Connect an SD card reader with the SD card inside.
-- Open balenaEtcher and select from your hard drive the downloaded Raspbian *`.zip`* file.
+- Open balenaEtcher and select from your hard drive the downloaded Raspberry Pi OS *`.zip`* file.
 - Select the SD card you wish to write your image to.
 - Review your selections and click 'Flash!' to begin writing data to the SD card.
 
@@ -92,7 +92,7 @@ You will need to use an image writing tool to install the image you have downloa
 - Connect keyboard and mouse
 - Connect power supply
 
-Raspberry Pi will boot and you will see the desktop of Raspbian, with a configuration dialog:
+Raspberry Pi will boot and you will see the desktop of Raspberry Pi OS, with a configuration dialog:
 
 [[images/software_instructions/raspi_start.png]]
 
@@ -113,7 +113,7 @@ Change the Hostname and the Password:
 
 Enable Camera, SSH and I2C:
 
-[[images/software_instructions/raspiconfig_system.png]]
+[[images/software_instructions/raspiconfig_interfaces.png]]
 
 When clicking on OK you are asked to do a reboot.
 The Raspberry Pi boot again and you come back to the desktop.
@@ -143,7 +143,7 @@ sudo sh get-docker.sh
 sudo usermod -aG docker pi
 sudo reboot now
 ```
-[More information](https://docs.docker.com/install/linux/docker-ce/debian/#install-using-the-convenience-script) on what is happening here.
+[More information](https://docs.docker.com/engine/install/debian/#install-using-the-convenience-script) on what is happening here.
 
 Test the docker installation with:
 ```bash
@@ -156,21 +156,23 @@ The output should be as followed:
 ### Get Source Code
 To get all the source code from GitHub run:
 ```bash
-git clone https://github.com/esa-prl/ExoMy_Docker.git 
+cd
 git clone https://github.com/esa-prl/ExoMy_Software.git 
 ```  
-This downloads the required Dockerfile in the folder *ExoMy_Docker* and the code for the ROS package to the folder *ExoMy_Software*.
+This downloads the dockerfile in the folder and the code for the ROS package to the folder `*ExoMy_Software*`.
+The docker file is located within `*ExoMy_Software/docker*`.
 
-TODO: Image of file system
+You can check that the cloning was successful by running `ls` in your terminal and checking if you see the folder. This lists all folders in your current directory.
+
 ### Setup Docker Image
 Now that we downloaded our Dockerfile we can build our Docker image with:
 ```bash
-docker build -t exomy Exomy_Docker
+docker build -t exomy ExoMy_Software/docker
 ```
 
-This will create a Docker image called `exomy` from the provided `Dockerfile` in the `Exomy_Docker` folder. This process may take a while.
+This will create a Docker image called `exomy` from the provided `Dockerfile` in the `ExoMy_Software/docker` folder. This process may take a while.
 
-Run following command to check whether the image creation was successful:
+Run the following command to check if the image creation was successful:
 ```bash
 docker image ls
 ```
@@ -178,31 +180,53 @@ The output should look like this:
 
 [[images/software_instructions/docker_image_ls.png]]
 
-To run  the software of ExoMy we can run docker containers in 2 different configurations now:
-* **Config**: This one is used to run configuration scripts for the motors
-* **Autostart**: This configuration is used to autostart the software when ExoMy is switched on 
+The image is now created but it first has to be started. Test that it starts correctly by running:
+```bash
+docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
+```
 
-You do not need to run the containers yet, but following commands would be used:
+If the output is as follows, then the software installation is complete.
+
+### Run Docker Containers
+Depending on the state of the project, different configurations of the docker container can be started.
+
+**Config**
+
+This configuration is used to run configuration scripts for the motors as described in the chapter [[Final Integration|Final-Integration#configure-motor-mapping]]
 
 ```bash
 docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_motor_config exomy config
-``` 
+```
+
+**ROS**
+
+This configuration is used to start the container for development purposes. It installs the source code and sources the environment. You can make modifications to the code and run your custom launch files.
+
+```bash
+docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_ros exomy ros
+```
+
+**Autostart**
+
+This configuration is used to autostart the software when ExoMy is switched on. ExoMy can then be controlled using the website or with a gamepad.
 
 ```bash
 docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
 ```
 
 # Additional Features
-Some software features are not necessary to run ExoMy , but are a lot of fun.
+Some software features are not necessary to run ExoMy, but are a lot of fun.
+
 ## Setup Wifi Hosting
 To control the Raspberry Pi over the web interface it can be connected to your Wifi and be reached over his ip-address. But if you are for example out of the reach of your home Wifi, the Raspberry Pi has the possibility to host its own Wifi you can connect to.
 
-An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md) 
+An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md).
 
-Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)"
+Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)".
 
 # Trouble Shooting
-If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot process. Best option is to flash the SD card again.
+- The HDMI cable has to be connected to the Raspberry Pi before bootup in order for it to display the desktop.
+- If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot process. Best option is to flash the SD card again.
 
 ## Useful Terminal Commands
 | Command   | Description |
