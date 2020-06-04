@@ -1,5 +1,5 @@
 # Control
-ExoMy can be controlled using a USB gamepad or a web interface.
+ExoMy can be controlled using a USB gamepad or a web interface. Both website and gamepad control should work out of the box assuming that the autostart docker was installed as described in the [software-instructions](software-instructions)
 
 ## Website Control
 
