@@ -182,7 +182,7 @@ The output should look like this:
 
 The image is now created but it first has to be started. Test that it starts correctly by running:
 ```bash
-docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
+docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
 ```
 
 If the output is as follows, then the software installation is complete.
@@ -195,7 +195,7 @@ Depending on the state of the project, different configurations of the docker co
 This configuration is used to run configuration scripts for the motors as described in the chapter [[Final Integration|Final-Integration#configure-motor-mapping]]
 
 ```bash
-docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_motor_config exomy config
+docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_motor_config exomy config
 ```
 
 **ROS**
@@ -203,7 +203,7 @@ docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy --rm --privilege
 This configuration is used to start the container for development purposes. It installs the source code and sources the environment. You can make modifications to the code and run your custom launch files.
 
 ```bash
-docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_ros exomy ros
+docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_ros exomy ros
 ```
 
 **Autostart**
@@ -211,7 +211,7 @@ docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy --rm --privilege
 This configuration is used to autostart the software when ExoMy is switched on. ExoMy can then be controlled using the website or with a gamepad.
 
 ```bash
-docker run -it -v $(pwd)ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
+docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
 ```
 
 # Additional Features
