@@ -159,8 +159,8 @@ To get all the source code from GitHub run:
 cd
 git clone https://github.com/esa-prl/ExoMy_Software.git 
 ```  
-This downloads the dockerfile in the folder and the code for the ROS package to the folder `*ExoMy_Software*`.
-The docker file is located within `*ExoMy_Software/docker*`.
+This downloads the dockerfile in the folder and the code for the ROS package to the folder **`ExoMy_Software`**.
+The docker file is located within **`ExoMy_Software/docker`**.
 
 You can check that the cloning was successful by running `ls` in your terminal and checking if you see the folder. This lists all folders in your current directory.
 
