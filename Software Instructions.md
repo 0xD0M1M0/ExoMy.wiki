@@ -192,7 +192,7 @@ Depending on the state of the project, different configurations of the docker co
 
 **Config**
 
-This configuration is used to run configuration scripts for the motors as described in the chapter [[Final Integration|Final-Integration#configure-motor-mapping]]
+This configuration is used to run configuration scripts for the motors as described in the chapter [[final integration|Final-Integration#configure-motor-mapping]]
 
 ```bash
 docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_motor_config exomy config
