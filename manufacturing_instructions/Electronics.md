@@ -16,6 +16,11 @@ The instructions were made at home during the COVID-19 quarantine, thus some too
 
 [[/images/manufacturing_instructions/electronics/00_tools/DSC05434_Multimeter_Only.jpg]]
 
+It is always a good idea to rigidly mount the helping hand to the table.
+
+[[/images/manufacturing_instructions/electronics/01_wire_harness/IMG_9143.jpg]]
+
+
 ## Soldering of Wire Harness
 The wire harness can be soldered using different kinds of wires. In this instruction, solid core wire was used. The wire harness in other parts of the instructions contains stranded wire however.
 
@@ -37,7 +42,9 @@ Throughout the tutorial it is always recommended to double check your progress w
 ### Solder Switch 1
 First, all cables connected to switch 1 are measured and cut within the body. Be generous and measure them longer then necessary.
 
-The cables are:
+If you are using solid core wires, it is recommended to twist them for a tidier look and to reduce electromagnetic interferences. Cut your cables a good portion longer in that case as the twisting will shorten the total cable lenght.
+
+The cables to be cut are:
 
 - Switch 1 -> Battery - GND & V+
 - Switch 1 -> DC/DC 2 (Raspberry Pi) - GND & V+
@@ -139,7 +146,7 @@ And solder said cable to switch 1.
 
 Place a second piece of heat shrink tube and shrink it.
 
-[[/images/manufacturing_instructions/electronics/01_wire_harness/IMG_9220.jpg]]
+[[/images/manufacturing_instructions/electronics/01_wire_harness/IMG_9200.jpg]]
 
 Make a test fit in the body. It should look similar to the picture bellow.
 
@@ -151,6 +158,8 @@ Depending on the battery used, a different battery connector has to be used.
 Before soldering, place two pieces of heat shrinking tube over the cable and then solder them to the connector.
 
 [[/images/manufacturing_instructions/electronics/01_wire_harness/IMG_9215.jpg]]
+
+Shrink the heat sink tubing in the same fashion as before. 
 
 
 ### Solder DC/DC 1 and 2 with switch 1 and 2
@@ -165,9 +174,7 @@ Place them in a helping hand solder the parts as shown bellow.
 
 [[/images/manufacturing_instructions/electronics/01_wire_harness/IMG_9217.jpg]]
 
-An last and highly optional step is to twist the cables (in case of solid core wires) in order to make the harness less messy and to reduce radio interferences.
-
-If you harness looks as follows proceed to set the DC/DC converter voltage as described in the next chapter.
+If your harness looks as follows proceed to set the DC/DC converter voltage as described in the next chapter.
 
 [[/images/manufacturing_instructions/electronics/01_wire_harness/IMG_9218.jpg]]
 
