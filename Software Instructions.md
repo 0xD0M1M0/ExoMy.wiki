@@ -9,7 +9,7 @@ The original ExoMy uses a Raspberry Pi 4 Model B with the image "Raspberry Pi OS
 - USB-C power supply
 - Powerful processor
 
-Since Raspberry Pi OS (formerlly called Raspbian) is the official OS of the raspberry Pi it supports the most features of the hardware. The desktop version helps users that are not familiar with command lines yet.
+Since Raspberry Pi OS (formerly called Raspbian) is the official OS of the Raspberry Pi it supports the most features of the hardware. The desktop version helps users that are not familiar with command lines yet.
 
 More information about the Raspberry Pi can be found [here](https://www.raspberrypi.org/products/raspberry-pi-4-model-b/) and about Raspberry Pi OS [here](https://www.raspberrypi.org/documentation/raspbian/).
 ## Docker
@@ -24,7 +24,7 @@ A Dockerfile is plain text file, that can be seen as a recipe or blueprint for a
 The Dockerfile takes a base operating system (Raspberry Pi OS in our case) and configure it to best fit the use case, for example installing software.
 
 ### Docker Image
-A Docker image is a template that contains everything to create a Docker container. Docker images are mostly based on another image (ubuntu in our case), that represents an operating system. With additional customizations to the base image you can tailor them to fit your application best.
+A Docker image is a template that contains everything to create a Docker container. Docker images are mostly based on another image (Ubuntu in our case), that represents an operating system. With additional customizations to the base image you can tailor them to fit your application best.
 
 ### Docker Container
 A container is a runnable instance of an image. When started it runs your application.
@@ -237,4 +237,14 @@ Follow the steps in the section "Setting up a Raspberry Pi as an access point in
 
 
 # Software Description
+ExoMy's software uses the ROS framework to organize the different tasks of the robot in separate nodes. 
+Each node runs on it's own, but can communicate with other nodes via messages, that are defined by their type and a topic name.
+A node can publish a message on a specific topic and all nodes that subscribed on that topic, will receive the message. 
+This architecture allows to separate code, while not loosing the overview and makes the adding of already written code of the Open Source ROS Community fairly easy. 
+ExoMy only needed 3 newly created nodes, the rest of the functionality could be realized with standard ROS nodes.  
+The following image shows how all the nodes and interfaces of ExoMy are orchestrated:
+
+[[images/software_instructions/software_overview.pdf]]
+
+
 <!-- TODO: picture of nodes and their communication and whether the node is self build or built-in ROS -->
