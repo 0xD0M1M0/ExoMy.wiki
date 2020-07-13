@@ -17,6 +17,12 @@ This repository contains the software to run Exomy. The [wiki](https://github.co
 
 [[/images/renderings/2020_02_25.JPG]]
 
+### Social Media
+[twitter]: http://i.imgur.com/tXSoThF.png
+
+[![alt text][http://i.imgur.com/tXSoThF.png]][https://twitter.com/exomy_rover]
+
+
 # Contribute!
 Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
 
