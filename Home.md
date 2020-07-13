@@ -20,6 +20,8 @@ This repository contains the software to run Exomy. The [wiki](https://github.co
 ### Social Media
 [[/images/social_media_icons/instagram-brands.svg]]
 
+<img source="/images/social_media_icons/instagram-brands.svg" width=100>
+
 
 # Contribute!
 Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
