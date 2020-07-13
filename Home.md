@@ -18,9 +18,7 @@ This repository contains the software to run Exomy. The [wiki](https://github.co
 [[/images/renderings/2020_02_25.JPG]]
 
 ### Social Media
-[[/images/social_media_icons/instagram-brands.svg]]
-
-<img source="/images/social_media_icons/instagram-brands.svg" width=100>
+<img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/instagram-brands.svg" width="100">
 
 
 # Contribute!
