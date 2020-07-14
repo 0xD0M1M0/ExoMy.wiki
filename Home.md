@@ -18,10 +18,15 @@ This repository contains the software to run Exomy. The [wiki](https://github.co
 [[/images/renderings/2020_02_25.JPG]]
 
 ### Social Media
+<!-- Add icon library -->
+<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.1/css/all.css">
 
-| <a href="https://www.instagram.com/exomy_rover/">**@ExoMy_Rover**</a> | <a href="https://twitter.com/exomy_rover">**@ExoMy_Rover**</a> | <a href="https://discord.gg/Nd5aQ3">**Join the Community!**</a> |
-| <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/instagram-brands.svg" width="100"> | <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/twitter-brands.svg" width="100"> | <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/discord-brands.svg" width="100"> |
+<!-- Add font awesome icons -->
+<a href="https://discord.gg/Nd5aQ3" class="fab fa-discord"> Join the Community!</a>
 
+<a href="https://twitter.com/exomy_rover" class="fab fa-twitter"> @ExoMy_Rover</a>
+
+<a href="https://www.instagram.com/exomy_rover/" class="fab fa-instagram"> @ExoMy_Rover</a>
 
 # Contribute!
 Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
