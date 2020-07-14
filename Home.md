@@ -15,8 +15,6 @@ ExoMy has a website. It does not help you build it, but is still nice to look at
 ### [Software Repository](https://github.com/esa-prl/ExoMy_Software)
 This repository contains the software to run Exomy. The [wiki](https://github.com/esa-prl/ExoMy/wiki) explains you how to use it.
 
-[[/images/renderings/2020_02_25.JPG]]
-
 ### Social Media
 <!-- Add icon library -->
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.1/css/all.css">
@@ -34,6 +32,8 @@ This repository contains the software to run Exomy. The [wiki](https://github.co
     <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/instagram-square-brands.svg" width="20px">
     <a href="https://www.instagram.com/exomy_rover/"> @ExoMy_Rover</a>
 </p>
+
+[[/images/renderings/2020_02_25.JPG]]
 
 # Contribute!
 Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
