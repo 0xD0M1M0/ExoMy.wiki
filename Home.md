@@ -22,11 +22,18 @@ This repository contains the software to run Exomy. The [wiki](https://github.co
 <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.13.1/css/all.css">
 
 <!-- Add font awesome icons -->
-<a href="https://discord.gg/Nd5aQ3" class="fab fa-discord"> Join the Community!</a>
-
-<a href="https://twitter.com/exomy_rover" class="fab fa-twitter"> @ExoMy_Rover</a>
-
-<a href="https://www.instagram.com/exomy_rover/" class="fab fa-instagram"> @ExoMy_Rover</a>
+<p>
+    <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/discord-brands.svg" width="20px">
+    <a href="https://discord.gg/Nd5aQ3"> Join the Community!</a>  
+</p>
+<p>
+    <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/twitter-square-brands.svg" width="20px">
+    <a href="https://twitter.com/exomy_rover"> @ExoMy_Rover</a> 
+</p>
+<p>
+    <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/instagram-square-brands.svg" width="20px">
+    <a href="https://www.instagram.com/exomy_rover/"> @ExoMy_Rover</a>
+</p>
 
 # Contribute!
 Did you find a typo in the instructions, design a cool hat or write a software addition? Share it with us!
