@@ -18,7 +18,9 @@ This repository contains the software to run Exomy. The [wiki](https://github.co
 [[/images/renderings/2020_02_25.JPG]]
 
 ### Social Media
-<img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/instagram-brands.svg" width="100">
+
+| <a href="https://www.instagram.com/exomy_rover/">**@ExoMy_Rover**</a> | <a href="https://twitter.com/exomy_rover">**@ExoMy_Rover**</a> | <a href="https://discord.gg/Nd5aQ3">**Join the Community!**</a> |
+| <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/instagram-brands.svg" width="100"> | <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/twitter-brands.svg" width="100"> | <img src="https://github.com/esa-prl/ExoMy/wiki/images/social_media_icons/discord-brands.svg" width="100"> |
 
 
 # Contribute!
