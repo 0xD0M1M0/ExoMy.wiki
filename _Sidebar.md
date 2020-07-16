@@ -14,7 +14,7 @@
   - [[Head|Head-Assembly]]
   - [[Top|Top-Assembly]]
   - [[Final Integration|Final-Integration]]
-- [[Optional Parts||Optional-Parts]]
+- [[Optional Parts|Optional-Parts]]
 
 **Use**
 - [[Operation Instructions|Operation-Instructions]]

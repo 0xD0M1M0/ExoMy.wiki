@@ -8,7 +8,11 @@ As the repository size can be quite large with the file history, it is recommend
 
 ```git clone --depth 1 -b master https://github.com/YOURGITHUB_USERNAME/ExoMy```
 
-Create a pull request at https://github.com/esa-prl/ExoMy and provide pictures of proposed changes and updated files.
+Create a pull request at https://github.com/esa-prl/ExoMy
+
+The pull request should contain pictures of proposed changes and the updated files.
+
+If your design is an optional part, also add a picture and description in the same format as in the page [[Optional Parts|Optional-Parts]].
 
 # Software
 Create a pull request over at https://github.com/esa-prl/ExoMy_Software
