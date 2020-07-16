@@ -37,3 +37,6 @@ Describe how to assemble and test ExoMy.
 
 ## [[Operating Instructions|Operation-Instructions]]
 Tell you how to operate and use ExoMy.
+
+## [[Optional Parts|Optional-Parts]]
+Additional components which can change the apperance and functionality of ExoMy.

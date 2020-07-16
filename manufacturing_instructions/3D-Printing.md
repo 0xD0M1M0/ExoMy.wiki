@@ -51,7 +51,7 @@ Practice on a test print before installing them into the body. It would be a sha
 
 [[/images/manufacturing_instructions/printing/DSC05425.jpg]]
 
-## Single- and Multi-Color Printing for Solar Panels
+## Single- and Multi-Color Printing
 
 **Single Color Printing**
 
@@ -74,4 +74,4 @@ Open *```P26_Hat.SLDPRT```*. In the Configurations tab you will see all the hats
 
 **With Other CAD Software**
 
-Import the *```P26_Hat_Default.STEP```* file into your CAD software and start designing your hat!
+Import the *```P26_Hat_Default.STEP```* file into your CAD software and start designing your hat! 
