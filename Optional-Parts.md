@@ -40,3 +40,18 @@ Tim Wiese
 The wheels of ExoMy are designed to perform optimally on loose terrain such as soil, sand, gravel or rocks. For operations on a hard floor a smoother rolling surface is preferred however.
 
 The tire sleeve add-on can be printed using flexible filament and slid over the wheel to equip ExoMy with smooth wheels.
+
+**Tips for printing with flexible filament**
+
+* Tested filaments: Formfutura FlexiFil & RS PRO FLEX 45
+* Material: TPC (Thermoplastic Co-Polyester)
+* Shore hardness: 45D
+
+TPC requires a higher print and build plate temperature than PLA. Retraction should be disabled to avoid material grinding. Print speed should be slow to avoid clogging. Print cooling might need to be disabled to avoid detaching of prints.
+
+**Cura settings**
+* Printing Temperature: 250 °C
+* Build Plate Temperature: 100 °C
+* Enable Retraction: False
+* Print Speed: slow, max. 40 mm/s
+* Enable Print Cooling: False
