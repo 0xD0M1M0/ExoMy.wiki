@@ -15,7 +15,7 @@ Tim Wiese
 
 The bow tie gives ExoMy the most classy look. It can be printed in single color or multi color as described in the [[printing instructions|3D-Printing#single--and-multi-color-printing-for-solar-panels]].
 
-Based on an [original design](https://grabcad.com/library/bowtie-6) by [Clayton Skousen](https://grabcad.com/clayton.skousen-1).
+Based on an [original design](https://grabcad.com/library/bowtie) by [Tadeusz Sliwinski](https://grabcad.com/tadeusz.sliwinski).
 
 [[/images/renderings/Addons.png]]
 
@@ -37,6 +37,6 @@ Tim Wiese
 **Files:**
 - *`P37_Wheel_Sleeve`*
 
-The wheels of ExoMy are designed to perform optimally on loose terrain such as soil, sand, gravel or rocks. For operations on a hard floor a smooth rolling surface is preferred however.
+The wheels of ExoMy are designed to perform optimally on loose terrain such as soil, sand, gravel or rocks. For operations on a hard floor a smoother rolling surface is preferred however.
 
-The tire sleeve addon can be printed using flexible fillament and slided over the wheel to equip ExoMy with smooth wheels.
+The tire sleeve add-on can be printed using flexible filament and slid over the wheel to equip ExoMy with smooth wheels.
