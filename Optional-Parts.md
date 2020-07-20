@@ -15,9 +15,9 @@ Tim Wiese
 
 The bow tie gives ExoMy the most classy look. It can be printed in single color or multi color as described in the [[printing instructions|3D-Printing#single--and-multi-color-printing-for-solar-panels]].
 
-[[/images/renderings/Addons.png]]
+Based on an [original design](https://grabcad.com/library/bowtie-6) by [Clayton Skousen](https://grabcad.com/clayton.skousen-1).
 
-Thanks to *TODO: Insert name of creator and link to file* for the original bow tie design.
+[[/images/renderings/Addons.png]]
 
 ## Hat Rack
 **Creator:**
