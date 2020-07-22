@@ -1,0 +1,57 @@
+Over time, a few optional parts were released. The files for these parts can be found in the latest release.
+
+The parts are added to the assembly *`A09_ExoMy_with_Addons.SLDASM`* and can be manufactured using the instructions bellow.
+
+If you design an addition to ExoMy, share it with use as described in the [[Contribution Guidelines|Contribution-Guidelines]] and we'll add to the list here.
+
+## Bow Tie
+**Creator:**
+Tim Wiese
+
+**Files:**
+- *`A07_Neck_Decoration`*
+- *`P35_Neck_Clip`*
+- *`P36_Bow_Tie`*
+
+The bow tie gives ExoMy the most classy look. It can be printed in single color or multi color as described in the [[printing instructions|3D-Printing#single--and-multi-color-printing-for-solar-panels]].
+
+Based on an [original design](https://grabcad.com/library/bowtie) by [Tadeusz Sliwinski](https://grabcad.com/tadeusz.sliwinski).
+
+[[/images/renderings/Addons.png]]
+
+## Hat Rack
+**Creator:**
+Miro Voellmy
+
+**Files:**
+- *`P34_Hat_Rack`*
+
+The hat rack keeps the table clean and your hat brake free.
+
+[[/images/operation_instructions/DSC05667.jpg]]
+
+## Wheel Sleeves
+**Creator:**
+Tim Wiese
+
+**Files:**
+- *`P37_Wheel_Sleeve`*
+
+The wheels of ExoMy are designed to perform optimally on loose terrain such as soil, sand, gravel or rocks. For operations on a hard floor a smoother rolling surface is preferred however.
+
+The tire sleeve add-on can be printed using flexible filament and slid over the wheel to equip ExoMy with smooth wheels.
+
+**Tips for printing with flexible filament**
+
+* Tested filaments: Formfutura FlexiFil & RS PRO FLEX 45
+* Material: TPC (Thermoplastic Co-Polyester)
+* Shore hardness: 45D
+
+TPC requires a higher print and build plate temperature than PLA. Retraction should be disabled to avoid material grinding. Print speed should be slow to avoid clogging. Print cooling might need to be disabled to avoid detaching of prints.
+
+**Cura settings**
+* Printing Temperature: 250 °C
+* Build Plate Temperature: 100 °C
+* Enable Retraction: False
+* Print Speed: slow, max. 40 mm/s
+* Enable Print Cooling: False
