@@ -11,11 +11,11 @@ Watch the timelapse of our assembly by clicking on the image bellow to get an im
 
 
 ## Required Parts
-[![Integration_BoM](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/JPEG/AI_Integration_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Integration_BoM.pdf)
+[![Integration_BoM](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/JPEG/AI_Integration_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/AI_Integration_BoM.pdf)
 
-[Download PDF](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Integration_BoM.pdf)
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/AI_Integration_BoM.pdf)
 
-[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/CSV/AI_Integration_BoM.csv)
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/CSV/AI_Integration_BoM.csv)
 
 [[/images/assembly_instructions/05_integration/DSC05596.jpg]]
 

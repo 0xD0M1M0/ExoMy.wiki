@@ -2,11 +2,11 @@ ExoMy's head consists of eyes, a mouth and a Raspberry Pi camera.
 
 ## Required Parts
 
-[![Head_BoM](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/JPEG/AI_Head_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Head_BoM.pdf)
+[![Head_BoM](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/JPEG/AI_Head_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/AI_Head_BoM.pdf)
 
-[Download PDF](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Head_BoM.pdf)
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/AI_Head_BoM.pdf)
 
-[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/CSV/AI_Head_BoM.csv)
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/CSV/AI_Head_BoM.csv)
 
 [[/images/assembly_instructions/03_head/DSC05560.jpg]]
 

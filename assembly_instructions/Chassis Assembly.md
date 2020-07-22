@@ -1,11 +1,11 @@
 The chassis should have the threaded inserts installed as described [[here|3D-Printing#Threads]].
 
 ## Required Parts
-[![Chassis_BoM](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
+[![Chassis_BoM](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/JPEG/AI_Chassis_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
 
-[Download PDF](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/AI_Chassis_BoM.pdf)
 
-[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/CSV/AI_Chassis_BoM.csv)
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/CSV/AI_Chassis_BoM.csv)
 
 [[/images/assembly_instructions/01_chassis/DSC05427.jpg]]
 

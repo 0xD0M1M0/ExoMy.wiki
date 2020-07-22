@@ -8,7 +8,7 @@ Downloading the exported part should be enough to build ExoMy with the instructi
 The files from the repository should be downloaded if one wants to modify ExoMy
 
 [Semantic versioning](https://semver.org/) is used in the ExoMy release numbering.
-*vMAJOR.MINOR.PATCH* for example *v1.0.1* with the following criteria deciding which number should be increased between releases.
+*vMAJOR.MINOR.PATCH* for example *v1.0.2* with the following criteria deciding which number should be increased between releases.
 
 **Major:** Interface changes between assemblies and parts.
 

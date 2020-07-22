@@ -27,11 +27,11 @@ The wire harness can be soldered using different kinds of wires. In this instruc
 ### Required Parts
 Begin by making sure you have the required parts as depicted bellow.
 
-[![Electronics_BoM](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/JPEG/MI_Wire_Harness_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/MI_Wire_Harness_BoM.pdf)
+[![Electronics_BoM](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/JPEG/MI_Wire_Harness_BoM.jpg)](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/MI_Wire_Harness_BoM.pdf)
 
-[Download PDF](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/PDF/MI_Wire_Harness_BoM.pdf)
+[Download PDF](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/PDF/MI_Wire_Harness_BoM.pdf)
 
-[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.1/Technical_Drawings/CSV/MI_Wire_Harness_BoM.csv)
+[Download Parts List](/esa-prl/ExoMy/wiki/v1.0.2/Technical_Drawings/CSV/MI_Wire_Harness_BoM.csv)
 
 [[/images/manufacturing_instructions/electronics/01_wire_harness/IMG_9144.jpg]]
 
