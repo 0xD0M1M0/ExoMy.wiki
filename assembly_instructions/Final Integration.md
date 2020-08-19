@@ -257,8 +257,6 @@ And install the drill to close off the body. You can keep the HDMI connected by 
 
 As a final step, insert a hat of your choice into the back of the head to finish the assembly of ExoMy!
 
-[[/images/assembly_instructions/05_integration/DSC05667.jpg]]
-
 [[/images/assembly_instructions/05_integration/DSC05657.jpg]]
 
 Congrats!
