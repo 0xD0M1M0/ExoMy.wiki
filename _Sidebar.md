@@ -27,4 +27,6 @@
 
 **Help**
 - [[FAQ]]
-- [Submit an Issue](https://github.com/esa-prl/ExoMy/issues)
+- [[Common Problems|Common-Problems]]
+- [Ask it on Discord!](https://discord.gg/gZk62gg)
+- [Submit an Issue](https://github.com/esa-prl/ExoMy/issues
