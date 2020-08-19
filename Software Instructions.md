@@ -15,19 +15,8 @@ More information about the Raspberry Pi can be found [here](https://www.raspberr
 ## Docker
 Docker is a software that virtualizes an operating system in a defined configuration and therefore ensures always the same system setup for the ExoMy code to run.
 
-Since Docker is a widely used software tool, plenty of [tutorials](https://www.docker.com/get-started) and [descriptions](https://www.docker.com/resources/what-container) can be found online.
-
-The three most important terms regarding Docker are:
-### Dockerfile
-A Dockerfile is plain text file, that can be seen as a recipe or blueprint for a Docker image. In the Dockerfile you define each step that should be executed to create your image, for example installing software.
-
-The Dockerfile takes a base operating system (Raspberry Pi OS in our case) and configure it to best fit the use case, for example installing software.
-
-### Docker Image
-A Docker image is a template that contains everything to create a Docker container. Docker images are mostly based on another image (Ubuntu in our case), that represents an operating system. With additional customizations to the base image you can tailor them to fit your application best.
-
-### Docker Container
-A container is a runnable instance of an image. When started it runs your application.
+Since Docker is a widely used software tool, plenty of [tutorials](https://www.docker.com/get-started) and [descriptions](https://www.docker.com/resources/what-container) can be found online.  
+The commands needed for ExoMy are listed here, but a more detailed description can be found under [Docker Tutorial](Docker-Tutorial).
 
 ## ROS
 *"The Robot Operating System (ROS) is a set of software libraries and tools that help you build robot applications."*[[https://www.ros.org/]](https://www.ros.org/)  
