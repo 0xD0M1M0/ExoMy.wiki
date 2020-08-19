@@ -4,6 +4,7 @@
 - [[Getting Started|Getting-Started]]
 - [[Purchasing Instructions|Purchasing-Instructions]]
 - [[Software Instructions|Software-Instructions]]
+  - [[Docker Tutorial|Docker-Tutorial]]
 - [[Manufacturing Instructions|Manufacturing-Instructions]]
   - [[3D Printing|3D-Printing]]
   - [[Electronics|Electronics]]
