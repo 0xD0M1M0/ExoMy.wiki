@@ -148,12 +148,10 @@ To get all the source code from GitHub run:
 cd
 git clone https://github.com/esa-prl/ExoMy_Software.git 
 ```  
-This downloads the dockerfile in the folder and the code for the ROS package to the folder **`ExoMy_Software`**.
-The docker file is located within **`ExoMy_Software/docker`**.
+You can check that the cloning was successful by running `ls` in your terminal, which lists all folders in your current directory.
+You should see a folder called **`ExoMy_Software`**.
 
-You can check that the cloning was successful by running `ls` in your terminal and checking if you see the folder. This lists all folders in your current directory.
-
-### Setup Docker Image
+<!-- ### Setup Docker Image
 Now that we downloaded our Dockerfile we can build our Docker image with:
 ```bash
 docker build -t exomy ExoMy_Software/docker
@@ -174,25 +172,38 @@ The image is now created but it first has to be started. Test that it starts cor
 docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
 ```
 
-If the output is as follows, then the software installation is complete.
+If the output is as follows, then the software installation is complete. -->
 
 ### Run Docker Containers
-Depending on the state of the project, different configurations of the docker container can be started.
+We provide a shell script called `run_container.sh` in the **`Exomy_Software/docker`** folder, to make the use of the docker containers a bit easier.
+If you want to know more about the specific commands used, you can check out the `run_container.sh` with a text editor and have a look at the [Docker Tutorial](Docker-Tutorial).
+
+To see the different options of the script use:
+```bash
+sh ~/ExoMy_Software/docker/run_container.sh -h
+```
+
+Or if you are already in the **`Exomy_Software/docker`** folder:
+```bash
+sh run_container.sh -h
+```
+
+Depending on the state of the project, different configurations of the docker container are used:
 
 **Config**
 
 This configuration is used to run configuration scripts for the motors as described in the chapter [[final integration|Final-Integration#configure-motor-mapping]]
 
 ```bash
-docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_motor_config exomy config
+sh ~/ExoMy_Software/docker/run_container.sh -c
 ```
 
-**ROS**
+**Devel**
 
 This configuration is used to start the container for development purposes. It installs the source code and sources the environment. You can make modifications to the code and run your custom launch files.
 
 ```bash
-docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileged --name exomy_ros exomy ros
+sh ~/ExoMy_Software/docker/run_container.sh -d
 ```
 
 **Autostart**
@@ -200,7 +211,14 @@ docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy --rm --privileg
 This configuration is used to autostart the software when ExoMy is switched on. ExoMy can then be controlled using the website or with a gamepad.
 
 ```bash
-docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p 8080:8080 -p 9090:9090 --restart always --privileged --name exomy exomy autostart
+sh ~/ExoMy_Software/docker/run_container.sh -d
+```
+
+**Stop Autostart**
+This configuration is used to stop the autostart docker container.
+
+```bash
+sh ~/ExoMy_Software/docker/run_container.sh -s
 ```
 
 # Additional Features
