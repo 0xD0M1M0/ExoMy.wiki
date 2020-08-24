@@ -67,6 +67,10 @@ To list all the running containers you can use:
 docker container ls
 ```
 
+To attach to a container use:
+```bash
+docker attach [NAME/ID]
+```
 To also show all the stopped containers use:
 ```bash
 docker container ls -a
@@ -76,6 +80,11 @@ If you did not assign a name to your container, Docker will assign a randomly cr
 If you have a stopped container and you want to start it and attach to it use:
 ```bash
 docker container start -a [NAME/ID]
+```
+
+To attach to a container with a second independent terminal run:
+```bash
+docker exec -it [NAME/ID] bash
 ```
 
 Also containers can take up a lot of memory, so check an remove unused containers with:
