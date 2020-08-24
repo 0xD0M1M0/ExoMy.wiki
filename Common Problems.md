@@ -15,3 +15,19 @@ Make sure the motors switch is turned on.
 - Make sure the battery is charged.
 - When turned on the red (power) LED of the Raspberry Pi should be stable and the green (SD card activity) LED should be blinking irregularly.
 - Try connecting a screen and see if the Raspberry Pi works. Restart after connecting a screen.
+
+
+#### Nothing appears on the display.
+The HDMI cable has to be connected to the Raspberry Pi before bootup in order for it to display the desktop.
+
+### Rainbow Colored Screen
+If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot process. Best option is to flash the SD card again.
+
+
+### Useful Terminal Commands
+| Command   | Description |
+| -------   | ----------- |
+| `rm [file name]`  | Removes the given file, add `-rf` to remove a folder |
+| `cd [destination]`      | Changes to the given folder, leave destination empty to jump to root folder |
+| `ls`      | Shows the files within the current folder. |
+

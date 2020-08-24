@@ -211,7 +211,7 @@ sh ~/ExoMy_Software/docker/run_container.sh -d
 This configuration is used to autostart the software when ExoMy is switched on. ExoMy can then be controlled using the website or with a gamepad.
 
 ```bash
-sh ~/ExoMy_Software/docker/run_container.sh -d
+sh ~/ExoMy_Software/docker/run_container.sh -a
 ```
 
 **Stop Autostart**
@@ -231,18 +231,6 @@ An extensive tutorial can be found [here](https://www.raspberrypi.org/documentat
 
 Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)".
 
-# Trouble Shooting
-- The HDMI cable has to be connected to the Raspberry Pi before bootup in order for it to display the desktop.
-- If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot process. Best option is to flash the SD card again.
-
-## Useful Terminal Commands
-| Command   | Description |
-| -------   | ----------- |
-| `rm [file name]`  | Removes the given file, add `-rf` to remove a folder |
-| `cd [destination]`      | Changes to the given folder, leave destination empty to jump to root folder |
-| `ls`      | Shows the files within the current folder. |
-
-
 # Software Description
 ExoMy's software uses the ROS framework to organize the different tasks of the robot in separate nodes. 
 Each node runs on it's own, but can communicate with other nodes via messages, that are defined by their type and a topic name.
@@ -252,6 +240,3 @@ ExoMy only needed 3 newly created nodes, the rest of the functionality could be 
 The following image shows how all the nodes and interfaces of ExoMy are orchestrated:
 
 [[images/software_instructions/software_overview.jpg]]
-
-
-<!-- TODO: picture of nodes and their communication and whether the node is self build or built-in ROS -->
