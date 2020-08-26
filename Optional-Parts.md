@@ -28,7 +28,7 @@ Miro Voellmy
 
 The hat rack keeps the table clean and your hat brake free.
 
-[[/images/operation_instructions/DSC05667.jpg]]
+[[/images/optional_parts/DSC05667.jpg]]
 
 ## Wheel Sleeves
 **Creator:**
