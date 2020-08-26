@@ -15,9 +15,9 @@ Tim Wiese
 
 The bow tie gives ExoMy the most classy look. It can be printed in single color or multi color as described in the [[printing instructions|3D-Printing#single--and-multi-color-printing-for-solar-panels]].
 
-Based on an [original design](https://grabcad.com/library/bowtie) by [Tadeusz Sliwinski](https://grabcad.com/tadeusz.sliwinski).
+Based on an [original design](https://grabcad.com/library/bowtie) by [Tadeusz Sliwinski](https://grabcad.com/tadeusz.sliwinski)
 
-[[/images/renderings/Addons.png]]
+[[/images/optional_parts/bow_tie_1.jpg]] [[/images/optional_parts/bow_tie_2.jpg]] [[/images/optional_parts/bow_tie_3.jpg]]
 
 ## Hat Rack
 **Creator:**
@@ -37,9 +37,11 @@ Tim Wiese
 **Files:**
 - *`P37_Wheel_Sleeve`*
 
-The wheels of ExoMy are designed to perform optimally on loose terrain such as soil, sand, gravel or rocks. For operations on a hard floor a smoother and softer rolling surface is preferred however.
+The wheels of ExoMy are designed to perform optimally on loose terrain such as soil, sand, gravel or rocks. However, for operations on a hard floor a smoother and softer rolling surface is preferred.
 
 The tire sleeve add-on can be printed using flexible filament. For assembly, the sleeves can simply be slid over the wheels.
+
+[[/images/optional_parts/wheel_sleeve_1.jpg]] [[/images/optional_parts/wheel_sleeve_2.jpg]] [[/images/optional_parts/wheel_sleeve_3.jpg]]
 
 **Tips for printing with flexible filament**
 
@@ -56,3 +58,4 @@ For good elasticity, infill density should be set to around 20 %. TPC requires a
 * Enable Retraction: False
 * Print Speed: max. 40 mm/s
 * Enable Print Cooling: False
+
