@@ -17,7 +17,11 @@ The bow tie gives ExoMy the most classy look. It can be printed in single color 
 
 Based on an [original design](https://grabcad.com/library/bowtie) by [Tadeusz Sliwinski](https://grabcad.com/tadeusz.sliwinski)
 
-[[/images/optional_parts/bow_tie_1.jpg]] [[/images/optional_parts/bow_tie_2.jpg]] [[/images/optional_parts/bow_tie_3.jpg]]
+[[/images/optional_parts/bow_tie_1.jpg]]
+
+[[/images/optional_parts/bow_tie_2.jpg]]
+
+[[/images/optional_parts/bow_tie_3.jpg]]
 
 ## Hat Rack
 **Creator:**
@@ -41,7 +45,11 @@ The wheels of ExoMy are designed to perform optimally on loose terrain such as s
 
 The tire sleeve add-on can be printed using flexible filament. For assembly, the sleeves can simply be slid over the wheels.
 
-[[/images/optional_parts/wheel_sleeve_1.jpg]] [[/images/optional_parts/wheel_sleeve_2.jpg]] [[/images/optional_parts/wheel_sleeve_3.jpg]]
+[[/images/optional_parts/wheel_sleeve_1.jpg]]
+
+[[/images/optional_parts/wheel_sleeve_2.jpg]]
+
+[[/images/optional_parts/wheel_sleeve_3.jpg]]
 
 **Tips for printing with flexible filament**
 
