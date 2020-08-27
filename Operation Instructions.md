@@ -1,6 +1,8 @@
 # Battery Operations
 
-**Always use a battery alarm when running ExoMy with Lithium Polymer (LiPo) Batteries.** A LiPo battery should **never** be discharged fully since most LiPo chargers do not allow you to recharge a completely drained LiPo battery.
+**Always use a battery alarm when running ExoMy with Lithium Polymer (LiPo) Batteries.**
+
+A LiPo battery should **never** be discharged fully since most LiPo chargers do not allow you to recharge a completely drained LiPo battery.
 
 Furthermore, avoid dropping or puncturing the LiPo as it is highly flammable.
 
