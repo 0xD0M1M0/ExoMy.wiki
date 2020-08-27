@@ -175,8 +175,17 @@ It is not known which motor is connected to which pin. Thus, a Python script wil
 
 The script goes from pin to pin asking you each time if and which motor moved. This configuration is saved into a config file which is loaded by all motor control programs.
 
-<!-- TODO Add instructions how to run script-->
+In the [software instructions](Software-Instructions#run-docker-containers) you already learned how to run the Docker container for the motor configuration with:
+```bash
+sh ~/ExoMy_Software/docker/run_container.sh -c
+```
 
+The docker container will start in the **`Exomy_Software/scripts`** folder.
+Run the config_motor_pins script with:
+```bash
+python config_motor_pins.py
+```
+Follow the instructions.
 Now, the motor configuration is known and the driving motors can be calibrated.
 
 ## Calibrate Driving Motors
@@ -187,16 +196,39 @@ Flip your ExoMy over, so the motors/servos point upwards, to easier access the a
 
 [[/images/assembly_instructions/05_integration/DSC05642.jpg]]
 
-The following script will send the PWM stop signal to the driving servos. Run the script, as shown below, and adjust the potentiometer with a screwdriver until the motor does not move anymore in either direction. This is easier to see with a flange installed on the motor. Do this for all six driving motors.
+
+Check that you are still in the config Docker container, in the **`Exomy_Software/scripts`** folder from the previous step.
+
+Now run the config_drive_motor_offset script with:
+```bash
+python config_drive_motor_offset.py
+```
+The script will send the PWM stop signal to the driving servos. 
+If the offset is not properly set yet, some motors might turn.
+Adjust the potentiometer of each motor with a screwdriver, until the motor does not move anymore in either direction. 
+The movement is easier to see with a flange installed on the motor, like shown in the picture below.
 
 [[/images/assembly_instructions/05_integration/drive_motor_calibration.gif]]
 
-<!-- TODO Add instructions how to run script-->
 ## Calibrate Steering Motors
 
-The driving motor zero positions need to be calibrated to ensure that ExoMy drives where it's supposed to. This is achieved using a software correction however.
+Also the steering motors need a calibration for a proper zero position.
+Check again, that you are still in the config Docker container, in the **`Exomy_Software/scripts`** folder from the previous step.
 
-<!-- TODO Add instructions how to run script-->
+Now run the config_steer_motor_offset script with:
+```bash
+python config_steer_motor_offset.py
+```
+The script sets the motors to the intended neutral position and you can correct it with keyboard inputs.
+As a reminder, this is how the motors should be aligned at the end:
+
+[[/images/assembly_instructions/05_integration/DSC05616.jpg]]
+
+Now you can exit the Docker container with:
+```bash
+exit
+```
+Power off the RaspberryPi and disconnect the monitor, keyboard and mouse for better handling.
 
 ## Install Wheels
 
