@@ -56,9 +56,9 @@ The rear bogie assembled should look something like this.
 
 With the cables routed into the body, it is time to hide them under the cable covers.
 
-Begin with the rear cover and place it on top of the bogie. Nake sure no cables are clamped in between the cover and the bogie.
+Begin with the rear cover and place it on top of the bogie. Make sure no cables are clamped in between the cover and the bogie.
 
-Then screw the final M4x16 button head into the bogie to tighten it down. Be careful not to overtighten these as the cable cover is purposfully not fully supported underneath. This makes the the cable cover bend down towards the center, which leads to a snug fit.
+Then screw the final M4x16 button head into the bogie to tighten it down. Be careful not to over-tighten these as the cable cover is purposefully not fully supported underneath. This makes the the cable cover bend down towards the center, which leads to a snug fit.
 <!-- todo Double check which screw to use for this! Length and head-->
 
 [[/images/assembly_instructions/05_integration/DSC05612.jpg]]
@@ -71,7 +71,7 @@ After you install the screws on the outside of the bogie, insert the center scre
 
 With the side bogie cable covers, be careful when you mount them behind the center steering motors. Wiggle it around the cable but never force it.
 
-The installation proceedure is otherwise identical to the rear bogie cable covers.
+The installation procedure is otherwise identical to the rear bogie cable covers.
 
 [[/images/assembly_instructions/05_integration/DSC05614.jpg]]
 
@@ -81,14 +81,14 @@ Now insert the cables from all bogies into the cable guidance inside of the chas
 
 <!-- TODO: add pictures of bearing bracket. -->
 
-Use velcro or zip ties to bundle the four cables coming from each bogie together into a loom to finish of the bogie installation.
+Use Velcro or zip ties to bundle the four cables coming from each bogie together into a loom to finish of the bogie installation.
 
 [[/images/assembly_instructions/05_integration/DSC05616.jpg]]
 
 
 ## Install Electronics
 
-Use three M2.5x11 Male to Female standoffs to fix the Raspberry Pi into the chassis. Do not place a metalic stand off or screw in the corner next to the wifi antenna (corner next to GPIO pin 0). The metal from the standoff and screw will drasticily reduce the performance of the wifi antenna. A plastic or nylon standoff and screw is fine however.
+Use three M2.5x11 Male to Female standoffs to fix the Raspberry Pi into the chassis. Do not place a metallic stand off or screw in the corner next to the wifi antenna (corner next to GPIO pin 0). The metal from the standoff and screw will drastically reduce the performance of the wifi antenna. A plastic or nylon standoff and screw is fine however.
 
 *Note: On a model 3B the wifi antenna is a small, white, rectangular surface-mounted chip. On the 3B+ and 4B the antenna is a triangular shape cut into the PCB itself.*
 
@@ -126,7 +126,7 @@ Align the PWM board to the Raspberry Pi and gently push it down with both hands.
 
 [[/images/assembly_instructions/05_integration/DSC05626.jpg]]
 
-Secure the PWM board using the three M2.5 screws. Verify that you ommited the standoff and screw in the bottom right corner.
+Secure the PWM board using the three M2.5 screws. Verify that you omitted the standoff and screw in the bottom right corner.
 
 [[/images/assembly_instructions/05_integration/DSC05627.jpg]]
 
@@ -175,8 +175,17 @@ It is not known which motor is connected to which pin. Thus, a Python script wil
 
 The script goes from pin to pin asking you each time if and which motor moved. This configuration is saved into a config file which is loaded by all motor control programs.
 
-<!-- TODO Add instructions how to run script-->
+In the [software instructions](Software-Instructions#run-docker-containers) you already learned how to run the Docker container for the motor configuration with:
+```bash
+sh ~/ExoMy_Software/docker/run_container.sh -c
+```
 
+The docker container will start in the **`Exomy_Software/scripts`** folder.
+Run the config_motor_pins script with:
+```bash
+python config_motor_pins.py
+```
+Follow the instructions.
 Now, the motor configuration is known and the driving motors can be calibrated.
 
 ## Calibrate Driving Motors
@@ -187,16 +196,39 @@ Flip your ExoMy over, so the motors/servos point upwards, to easier access the a
 
 [[/images/assembly_instructions/05_integration/DSC05642.jpg]]
 
-The following script will send the PWM stop signal to the driving servos. Run the script, as shown below, and adjust the potentiometer with a screwdriver until the motor does not move anymore in either direction. This is easier to see with a flange installed on the motor. Do this for all six driving motors.
+
+Check that you are still in the config Docker container, in the **`Exomy_Software/scripts`** folder from the previous step.
+
+Now run the config_drive_motor_offset script with:
+```bash
+python config_drive_motor_offset.py
+```
+The script will send the PWM stop signal to the driving servos. 
+If the offset is not properly set yet, some motors might turn.
+Adjust the potentiometer of each motor with a screwdriver, until the motor does not move anymore in either direction. 
+The movement is easier to see with a flange installed on the motor, like shown in the picture below.
 
 [[/images/assembly_instructions/05_integration/drive_motor_calibration.gif]]
 
-<!-- TODO Add instructions how to run script-->
 ## Calibrate Steering Motors
 
-The driving motor zero positions need to be calibrated to ensure that ExoMy drives where it's supposed to. This is achieved using a software correction however.
+Also the steering motors need a calibration for a proper zero position.
+Check again, that you are still in the config Docker container, in the **`Exomy_Software/scripts`** folder from the previous step.
 
-<!-- TODO Add instructions how to run script-->
+Now run the config_steer_motor_offset script with:
+```bash
+python config_steer_motor_offset.py
+```
+The script sets the motors to the intended neutral position and you can correct it with keyboard inputs.
+As a reminder, this is how the motors should be aligned at the end:
+
+[[/images/assembly_instructions/05_integration/DSC05616.jpg]]
+
+Now you can exit the Docker container with:
+```bash
+exit
+```
+Power off the RaspberryPi and disconnect the monitor, keyboard and mouse for better handling.
 
 ## Install Wheels
 
