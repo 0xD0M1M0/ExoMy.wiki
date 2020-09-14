@@ -24,7 +24,7 @@ The following tools are optional but recommended as they make post processing mu
 [[/images/manufacturing_instructions/printing/DSC05664.jpg]]
 
 ## 3D-Printing Printing ExoMy
-All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between print speed, part mass and detail. Other settings can work but you might have to experiment a bit to get the tolerances right.
+In our case, all parts were printed on an Ultimaker 3 with 2.85 mm PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings offer a good compromise between print speed, part mass and detail. Other settings can work but you might have to experiment a bit to get the tolerances right.
 
 1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to a few failed prints which increase the required filament.
 
