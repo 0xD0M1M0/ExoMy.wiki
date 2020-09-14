@@ -1,5 +1,17 @@
-ExoMy was 3D printed on the Ultimaker 2+ and 3, but any modern printer should be able to print it.
-1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to a few failed prints that increase the required filament.
+
+## Printer Requirements
+
+*Minimum Build Volume:* 202 x 202 x 110 mm (x,y,z)
+*Multi Filament Extrusion:* Not mandatory and only needed for minor cosmetic improvements.
+
+Any modern printer that fulfills the above requriements should be able to print ExoMy as it was designed with printability in mind.
+
+ExoMy has successfully been manufactured on the following printers:
+- [Ender 3 Pro](https://www.creality3dofficial.com/products/creality-ender-3-pro-3d-printer)
+- [Ender 5 Pro](https://www.creality3dofficial.com/products/ender-5-pro-3d-printer)
+- [Ultimaker 2+](https://ultimaker.com/3d-printers/ultimaker-2-plus)
+- [Ultimaker 3](https://ultimaker.com/3d-printers/ultimaker-3)
+- You printed ExoMy on a different printer? [Let us know!](https://discord.gg/gZk62gg)
 
 ## Tools
 The following tools are optional but recommended as they make post processing much easier.
@@ -11,7 +23,9 @@ The following tools are optional but recommended as they make post processing mu
 [[/images/manufacturing_instructions/printing/DSC05664.jpg]]
 
 ## 3D-Printing Printing ExoMy
-All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between speed and detail. Other settings can work but you might have to experiment a bit to get the tolerances right.
+All parts were printed with PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings were a good compromise between print speed, part mass and detail. Other settings can work but you might have to experiment a bit to get the tolerances right.
+
+1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to a few failed prints which increase the required filament.
 
 The parts were designed to require as little support material as possible (see waterdrop shaped holes in chassis). For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet bellow that contains the recommended print settings for each part.
 
@@ -22,6 +36,8 @@ The parts were designed to require as little support material as possible (see w
 [Download Print Settings](/esa-prl/ExoMy/wiki/v1.0.2/BoM/MI_Print_Settings.xlsx)
 
 You can find all the *```*.STL```* files including their recommended print settings in the [release files](https://github.com/esa-prl/ExoMy/releases).
+
+The *```*.STL```* files should be reoriented such that the "flattest" surface faces the build plate to reduze the amount of support material being used. All parts were designed with a printing orientation in mind, so pay careful attention when orienting the part.
 
 It is recommended to make a test print of the wheels, wheel brackets and their accompaning mounting plates before printing all six. The same goes for the bogie and the bogie bearings.
 
@@ -53,6 +69,8 @@ Practice on a test print before installing them into the body. It would be a sha
 
 ## Single- and Multi-Color Printing
 
+If your printer supports multi color printing you can make your ExoMy a bit more stylish.
+
 **Single Color Printing**
 
 All multi color prints can be printed as a single color print as well. Print the *```PARTNUMBER_CONFIGNAME.STL```* file that is not numbered in the end.
@@ -64,6 +82,7 @@ Some parts were printed using the dual extruders of an Ultimaker 3. The files th
 Combine them in your slicer if you want to print the solar panels in multicolor as  well. [Here](https://ultimaker.com/learn/get-started-with-cura-printing-with-two-colors) is an article on how to do it in CURA.
 
 <!-- ## Tips and Tricks -->
+
 ## (Optional) Creating Custom Hat or Mouth
 ExoMy's mouth and hat can easily be customized using either SolidWorks or the CAD software of your choice.
 The same procedures apply for the mouth. Simply replace *```P26_Hat```* with *```P25_Mouth```*.
