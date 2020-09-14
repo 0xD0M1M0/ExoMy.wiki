@@ -1,8 +1,9 @@
 
 ## Printer Requirements
 
-*Minimum Build Volume:* 202 x 202 x 110 mm (x,y,z)
-*Multi Filament Extrusion:* Not mandatory and only needed for minor cosmetic improvements.
+**Minimum Build Volume:** 202 x 202 x 110 mm (x,y,z)
+
+**Multi Filament Extrusion:** Not mandatory and only needed for minor cosmetic improvements.
 
 Any modern printer that fulfills the above requriements should be able to print ExoMy as it was designed with printability in mind.
 
