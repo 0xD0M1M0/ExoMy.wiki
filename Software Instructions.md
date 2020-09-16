@@ -239,4 +239,4 @@ This architecture allows to separate code, while not loosing the overview and ma
 ExoMy only needed 3 newly created nodes, the rest of the functionality could be realized with standard ROS nodes.  
 The following image shows how all the nodes and interfaces of ExoMy are orchestrated:
 
-[[images/software_instructions/software_overview.jpg]]
+[[images/software_instructions/software_overview.png]]
