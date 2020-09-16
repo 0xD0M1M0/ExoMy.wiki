@@ -13,7 +13,7 @@ Bellow you find a drawing containing all parts needed to assemble ExoMy.
 
 Here you can download the bill of material of all parts including links to online vendors.
 
-[Download Bill of Materials of All Parts](/esa-prl/ExoMy/wiki/v1.0.2/BoM/MI_ExoMy_Purchasing_BoM.xlsx)
+[Download Bill of Materials of All Parts](/esa-prl/ExoMy/wiki/v1.0.2/BoM/PI_ExoMy_Purchasing_BoM.xlsx)
 
 The parts lists can also be found in the following directory of the [release folder](https://github.com/esa-prl/ExoMy/releases):
 
