@@ -1,5 +1,5 @@
 # Overview
-[[images/software_instructions/architecture_overview.svg]]
+[[images/software_instructions/architecture_overview.png]]
 
 All the software of ExoMy runs on a Raspberry Pi with the standard Raspberry Pi OS operating system and should be independent of the used versions. To realize that a software called Docker is used, that runs an Ubuntu operating system with the ROS framework. The code in the end is mainly written in Python.
 
