@@ -1,6 +1,6 @@
 In this chapter you will be learning how to solder and adjust the wire harness, solder the PWM board, reroute the cable of the steering servos and finally test the electronics.
 
-The instructions were made at home during the COVID-19 quarantine, thus some tools and parts looks slightly different then in the other parts of the instructions.
+The instructions were made at home during the COVID-19 quarantine, thus some tools and parts look slightly different, than in the other parts of the instructions.
 
 ## Tools
 **Necessary Tools**
