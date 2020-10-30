@@ -223,9 +223,9 @@ The test should verify that the electronics, PWM board and servo motors work as 
 5. **Set switch 2 to ON**
    1. Measurement on the input pins should show your set voltage now (6.0V in our case).
 5. **Connect motors**
-   1. Turn Switch 1 OFF.
+   1. Turn switch 1 OFF.
     2. Plug a continous and a standard servo motor into the PWM board. Make note of the pin number as you will need it in the next step.
-    3. Turn Switch 1 ON.
+    3. Turn switch 1 ON.
 6. **Test the motors**
    1. On the Raspberry Pi start the motor_config_docker as described [here](Software-Instructions#Run-Docker-Containers)
    2. Make sure you are in folder `/root/exomy_ws/src/exomy/scripts` and otherwise run `cd /root/exomy_ws/src/exomy/scripts`
