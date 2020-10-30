@@ -212,7 +212,7 @@ For this test you will need:
 
 The test should verify that the electronics, PWM board and servo motors work as expected. You will move a single motor using a command line script. It is recommended that you do this with a continuous and a standard servo motor.
 
-0. **Connect all electronics as shown in the schematics [above](Electronics#Required-Parts).**
+1. **Connect all electronics as shown in the schematics [above](Electronics#Required-Parts).**
 1. **Disconnect the Lipo and set all switches to OFF**
 2. **Connect the Lipo**
    1. Nothing should happen
