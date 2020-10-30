@@ -175,17 +175,17 @@ docker run -it -v $(pwd)/ExoMy_Software:/root/exomy_ws/src/exomy -p 8000:8000 -p
 If the output is as follows, then the software installation is complete. -->
 
 ### Run Docker Containers
-We provide a shell script called `run_container.sh` in the **`Exomy_Software/docker`** folder, to make the use of the docker containers a bit easier.
-If you want to know more about the specific commands used, you can check out the `run_container.sh` with a text editor and have a look at the [Docker Tutorial](Docker-Tutorial).
+We provide a shell script called `run_exomy.sh` in the **`Exomy_Software/docker`** folder, to make the use of the docker containers a bit easier.
+If you want to know more about the specific commands used, you can check out the `run_exomy.sh` with a text editor and have a look at the [Docker Tutorial](Docker-Tutorial).
 
 To see the different options of the script use:
 ```bash
-sh ~/ExoMy_Software/docker/run_container.sh -h
+sh ~/ExoMy_Software/docker/run_exomy.sh -h
 ```
 
 Or if you are already in the **`Exomy_Software/docker`** folder:
 ```bash
-sh run_container.sh -h
+sh run_exomy.sh -h
 ```
 
 Depending on the state of the project, different configurations of the docker container are used:
@@ -195,7 +195,7 @@ Depending on the state of the project, different configurations of the docker co
 This configuration is used to run configuration scripts for the motors as described in the chapter [[final integration|Final-Integration#configure-motor-mapping]]
 
 ```bash
-sh ~/ExoMy_Software/docker/run_container.sh -c
+sh ~/ExoMy_Software/docker/run_exomy.sh -c
 ```
 
 **Devel**
@@ -203,7 +203,7 @@ sh ~/ExoMy_Software/docker/run_container.sh -c
 This configuration is used to start the container for development purposes. It installs the source code and sources the environment. You can make modifications to the code and run your custom launch files.
 
 ```bash
-sh ~/ExoMy_Software/docker/run_container.sh -d
+sh ~/ExoMy_Software/docker/run_exomy.sh -d
 ```
 
 **Autostart**
@@ -211,14 +211,14 @@ sh ~/ExoMy_Software/docker/run_container.sh -d
 This configuration is used to autostart the software when ExoMy is switched on. ExoMy can then be controlled using the website or with a gamepad.
 
 ```bash
-sh ~/ExoMy_Software/docker/run_container.sh -a
+sh ~/ExoMy_Software/docker/run_exomy.sh -a
 ```
 
 **Stop Autostart**
 This configuration is used to stop the autostart docker container.
 
 ```bash
-sh ~/ExoMy_Software/docker/run_container.sh -s
+sh ~/ExoMy_Software/docker/run_exomy.sh -s
 ```
 
 # Additional Features
