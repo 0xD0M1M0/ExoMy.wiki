@@ -210,7 +210,9 @@ For this test you will need:
 - Display
 - Mouse and keyboard
 
-0. **Connect all parts electronics as shown in the schematics [above](Electronics#Required-Parts)
+The test should verify that the electronics, PWM board and servo motors work as expected. You will move a single motor using a command line script. It is recommended that you do this with a continuous and a standard servo motor.
+
+0. **Connect all electronics as shown in the schematics [above](Electronics#Required-Parts).**
 1. **Disconnect the Lipo and set all switches to OFF**
 2. **Connect the Lipo**
    1. Nothing should happen
@@ -218,12 +220,15 @@ For this test you will need:
    1. The Raspberry Pi should boot, which is visible by the blinking LED.
 4. **Measure on the input pins of the PWM board**
    1. Voltage should be 0V
-5. **Set Switch 2 to ON**
+5. **Set switch 2 to ON**
    1. Measurement on the input pins should show your set voltage now (6.0V in our case).
+5. **Connect motors**
+   1. Plug a continous and a standard servo motor into the PWM board. Make note of the pin number as you will need it in the next step.
 6. **Test the motors**
    1. On the Raspberry Pi start the motor_config_docker as described [here](Software-Instructions#Run-Docker-Containers)
-   2. Make sure you are in folder '/root/exomy_ws/src/exomy/scripts' and otherwise run 'cd /root/exomy_ws/src/exomy/scripts'
-   3. Run the motor test script with 'python motor_test.py' and choose '2. Incremental positioning'.
+   2. Make sure you are in folder `/root/exomy_ws/src/exomy/scripts` and otherwise run `cd /root/exomy_ws/src/exomy/scripts`
+   3. Run the motor test script with `python motor_test.py PIN_NUMBER` where you replace `PIN_NUMBER` with the one where you connected your motor to.
+   4. Choose `2. Incremental positioning`.
    4. You can now play around with the motor and verify that it works as intended.
 
 

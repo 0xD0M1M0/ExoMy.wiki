@@ -1,7 +1,7 @@
 Video to Gif
 
 rock_climbing
-ffmpeg -t 20 -i rock_climbing.mp4 -vf "fps=10,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 0 rock_climbing.gif
+ffmpeg -ss 30 -t 20 -i rock_climbing.mp4 -vf "fps=10,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 0 rock_climbing.gif
 Hats
 ffmpeg -i hats.mp4 -vf "fps=1,scale=320:-1:flags=lanczos,split[s0][s1];[s0]palettegen[p];[s1][p]paletteuse" -loop 1 hats.gif
 Drive
