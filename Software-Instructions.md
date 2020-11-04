@@ -143,13 +143,18 @@ The output should be as followed:
 [[images/software_instructions/docker_hello_world.png]]
 
 ### Get Source Code
-To get all the source code from GitHub run:
+Navigate to your come folder with:
 ```bash
 cd
-git clone https://github.com/esa-prl/ExoMy_Software.git 
+```
+
+To get all the source code from GitHub run:
+```bash
+git clone https://github.com/esa-prl/ExoMy_Software.git ~/ExoMy_Software
 ```  
-You can check that the cloning was successful by running `ls` in your terminal, which lists all folders in your current directory.
+You can check that the cloning was successful by running `ls` in your terminal, which lists all folders in the current directory.
 You should see a folder called **`ExoMy_Software`**.
+
 
 <!-- ### Setup Docker Image
 Now that we downloaded our Dockerfile we can build our Docker image with:
