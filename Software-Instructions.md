@@ -232,7 +232,7 @@ Some software features are not necessary to run ExoMy, but are a lot of fun.
 ## Setup Wifi Hosting
 To control the Raspberry Pi over the web interface it can be connected to your Wifi and be reached over his ip-address. But if you are for example out of the reach of your home Wifi, the Raspberry Pi has the possibility to host its own Wifi you can connect to.
 
-An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md).
+An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-bridged.md).
 
 Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)".
 
