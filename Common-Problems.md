@@ -23,6 +23,9 @@ The HDMI cable has to be connected to the Raspberry Pi before bootup in order fo
 ### Rainbow Colored Screen
 If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot process. Best option is to flash the SD card again.
 
+### ROS cant find files
+Try sourcing the ROS development environment again with `source devel/setup.bash`. This command should be executed in the exomy_ws.
+That's needed when a new terminal is started.
 
 ### Useful Terminal Commands
 | Command   | Description |
