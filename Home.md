@@ -9,6 +9,7 @@ If you wanna start now, click **[[here|Getting-Started]]**.  Also check out the 
 ExoMy is a 3D printed rover for designed as a low cost rover platform for hobbiests, educators and researchers. All hardware and software is open source and was designed with ease-of-use and reliability in mind.
 
 [[/images/beauty_shots/edu_assembly/DSC05713.jpg]]
+
 [[/images/system_overview/specs.png]]
 
 
@@ -19,11 +20,13 @@ The rover design is inspired by the ExoMars rover Rosalind Franklin and mimics i
 The appearance of ExoMy can easily be customized making it a interactive robotic platform for kids and adults alike.
 
 [[/images/system_overview/hats_and_mouths.png]]
+
 [[/gifs/system_overview/hats.gif]]
 
 Control ExoMy using a gamepad or a dedicated web interface running on a smartphone, laptop or tablet.
 
 [[/images/system_overview/gamepad.png]]
+
 [[/images/system_overview/web_gui.png]]
 
 ExoMy features only off-the-shelve components with a Raspberry Pi as its brain. Six steerable wheels allow ExoMy to navigate rough terrain. A camera further allows  
@@ -32,7 +35,8 @@ ExoMy features only off-the-shelve components with a Raspberry Pi as its brain. 
 
 The cost of ExoMy can range from 250 € to 500 € depending on which components are already owned and which supplier is used.
 
-[[/images/system_overview/effort.PNG]]
+[[/images/system_overview/effort.png]]
+
 [[/images/system_overview/table.PNG]]
 
 
