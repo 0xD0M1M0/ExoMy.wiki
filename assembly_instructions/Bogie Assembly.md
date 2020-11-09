@@ -39,6 +39,10 @@ In our case, the steering motors have a rotation range of 180°. So the flange i
 
 [[/images/assembly_instructions/02_bogie/DSC05519.jpg]]
 
+The wheel brackets should be able to rotate with range of motion of +- 90° as depicted in the picture bellow.
+
+[[/images/assembly_instructions/02_bogie/DSC05616_annotated.jpg]]
+
 With the servo in the middle position, remove the flange and place it in a 45° rotated orientation as shown bellow.
 
 [[/images/assembly_instructions/02_bogie/DSC05520.jpg]]
