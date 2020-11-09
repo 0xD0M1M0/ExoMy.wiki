@@ -1,7 +1,9 @@
 # ExoMy - Wiki
 *DISCLAIMER: This is the first release of ExoMy. We tried our best to make the instructions as concise and complete as possible, but some information might be missing. If you're stuck at one point or realize that information is missing let us know on [Discord](https://discord.gg/gZk62gg) or create an [issue](https://github.com/esa-prl/ExoMy/issues) and we'll try to help you out!*
 
-This wiki contains step by step instructions on how the 3D-printed rover ExoMy can be built, controlled and customized. Have a look at the **[[System Overview|System-Overview]]** to learn what ExoMy can do.
+This wiki contains step by step instructions on how the 3D-printed rover ExoMy can be built, controlled and customized.
+
+Have a look at the **[[System Overview|System-Overview]]** to learn what ExoMy can do.
 
 If you wanna start now, click **[[here|Getting-Started]]**.  Also check out the [[FAQ]].
 

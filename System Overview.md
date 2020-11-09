@@ -3,9 +3,9 @@
 
 ExoMy is a 3D printed rover for designed as a low cost rover platform for hobbiests, educators and researchers. All hardware and software is open source and was designed with ease-of-use and reliability in mind.
 
-[[/images/beauty_shots/edu_assembly/DSC05713.jpg]]
+<img src="https://github.com/esa-prl/ExoMy/wiki/images/beauty_shots/edu_assembly/DSC05713.jpg" width="600">
 
-<img src="https://github.com/esa-prl/ExoMy/wiki/images/system_overview/specs.png" width="800">
+<img src="https://github.com/esa-prl/ExoMy/wiki/images/system_overview/specs.png" width="600">
 
 The rover design is inspired by the ExoMars rover Rosalind Franklin and mimics it's most characteristic features. 
 
@@ -19,11 +19,12 @@ The appearance of ExoMy can easily be customized making it a interactive robotic
 
 ExoMy features only off-the-shelve components with a Raspberry Pi as its brain. Six steerable wheels allow ExoMy to navigate rough terrain. A camera further allows  
 
-[[/images/system_overview/Annotated_Cut.png]]
+<img src="https://github.com/esa-prl/ExoMy/wiki/images/system_overview/Annotated_Cut.png" width="600">
+
 
 The cost of ExoMy can range from 250 € to 500 € depending on which components are already owned and which supplier is used.
 
-[[/images/system_overview/effort.png]]
+<img src="https://github.com/esa-prl/ExoMy/wiki/images/system_overview/effort.png" width="600">
 
 <img src="https://github.com/esa-prl/ExoMy/wiki/images/system_overview/table.PNG" width="600">
 
