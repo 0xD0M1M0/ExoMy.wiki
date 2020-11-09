@@ -28,9 +28,11 @@ Install only three of the M4x12 button screws on each side as depicted bellow. T
 [[/images/assembly_instructions/02_bogie/DSC05524.jpg]]
 <!-- Make annotation in picture to indicate clearer which screw is to be left free  -->
 
-Now, reinstall the flange to the servo motor. It is important to install it at the correct angle and rotation, so the wheels can later be steering 90° left and 90° right.
+Now, reinstall the flange to the servo motor. It is important to install it at the correct angle. The wheel brackets should be able to rotate with range of motion of +- 90° as depicted in the picture bellow.
 
-Place the flange on the shaft and rotate it *left* until the endstop.
+[[/images/assembly_instructions/02_bogie/DSC05616_annotated.jpg]]
+
+To achieve this, place the flange on the shaft and rotate it *left* until the endstop.
 
 [[/images/assembly_instructions/02_bogie/DSC05518.jpg]]
 
@@ -38,10 +40,6 @@ Now the middle, or zero, position shall be determined.
 In our case, the steering motors have a rotation range of 180°. So the flange is rotated *right* from the endstop by 90° to reach the middle position. If your servo has a different range of motion, you will need to move the servo by range_of_motion÷2.
 
 [[/images/assembly_instructions/02_bogie/DSC05519.jpg]]
-
-The wheel brackets should be able to rotate with range of motion of +- 90° as depicted in the picture bellow.
-
-[[/images/assembly_instructions/02_bogie/DSC05616_annotated.jpg]]
 
 With the servo in the middle position, remove the flange and place it in a 45° rotated orientation as shown bellow.
 
