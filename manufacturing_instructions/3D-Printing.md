@@ -17,10 +17,10 @@ ExoMy has successfully been manufactured on the following printers:
 ## Tools
 The following tools are optional but recommended as they make post processing much easier.
 
-* Deburrer- To clean up the remains of the brim.
+* Deburrer - To clean up the remains of the brim.
 * Small Pliers - To remove the bulk of the support material.
 * Wood Carving Set - To remove remains of the support material.
-* Safety Glasses - Protect your eyes.
+* Safety Glasses - Protect your eyes. You can't print those.
 
 [[/images/manufacturing_instructions/printing/DSC05664.jpg]]
 
