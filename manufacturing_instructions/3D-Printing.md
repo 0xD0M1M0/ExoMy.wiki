@@ -27,6 +27,8 @@ The following tools are optional but recommended as they make post processing mu
 ## 3D-Printing Printing ExoMy
 In our case, all parts were printed on an Ultimaker 3 with 2.85 mm PLA, a 0.4 Nozzle, 0.15 mm layer height and 20% infill. These settings offer a good compromise between print speed, part mass and detail. Other settings can work but you might have to experiment a bit to get the tolerances right.
 
+If you intend to use ExoMy in direct sunlight or in contact with water, we would advise you to use a different material as PLA can soften when exposed to direct sunlight. PETG, ABS or Nylon can serve as alternatives when higher operation temperature or resistance to water is needed. 
+
 1.5 kg of filament is theoretically enough to print an entire ExoMy. In reality however there's always going to a few failed prints which increase the required filament.
 
 The parts were designed to require as little support material as possible (see waterdrop shaped holes in chassis). For certain parts it is therefore best to disable support material entirely as it adds a lot of unnecessary post processing work. Check out the Excel sheet bellow that contains the recommended print settings for each part.
@@ -42,6 +44,19 @@ You can find all the *```*.STL```* files including their recommended print setti
 The *```*.STL```* files should be reoriented such that the "flattest" surface faces the build plate to reduze the amount of support material being used. All parts were designed with a printing orientation in mind, so pay careful attention when orienting the part.
 
 It is recommended to make a test print of the wheels, wheel brackets and their accompaning mounting plates before printing all six. The same goes for the bogie and the bogie bearings.
+
+## Print Orientation
+This section shows the recommended printing orientation of critical parts.
+
+### P28_Wheel_Bracket_Split (Left & Right Wiring)
+
+Printing the wheel bracket in this orientation greatly increases its strength.
+
+**Special Settings**
+
+* Support Placement: Touching Buildplate
+
+[[/images/manufacturing_instructions/printing/P28_orientation.png]]
 
 ## Post Processing
 The brim and support material is removed after each print. It is recommended to first remove the majority of the brim with pliers or by hand and to afterwards clean up the edges with the deburring tool.
