@@ -3,7 +3,7 @@ One of the first things to do is to order all the parts (electronics, screws, ca
 There are additional parts which will be necessary to operate ExoMy and a selection of tools will be needed to build it.
 
 # Required Components
-All parts can be sourced from various online distributers. The provided list, shows a possible source for the parts. The parts can also be easily changed for different parts. No guarantee can be given however about the compatibility and it is up to you to make sure that it works.
+All parts can be sourced from various online distributors. The provided list shows a possible source for the parts, but source and model version can be different, if chosen with care. No guarantee can be given however about the compatibility and it is up to you to make sure that it works.
 
 Bellow you find a drawing containing all parts needed to assemble ExoMy.
 
