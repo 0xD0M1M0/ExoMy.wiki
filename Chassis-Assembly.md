@@ -12,7 +12,7 @@ The chassis should have the threaded inserts installed as described [[here|3D-Pr
 ## Install Bogie Bearings
 Make sure the threaded inserts are installed in the chassis as described [here](../wiki/Manufacturing-Instructions#Threads).
 
-Start by installing the bogie bogie bearings with the M4x12 bolts into the chassis. Make sure they are oriented with the hole positioned on the bottom.
+Start by installing the bogie bogie bearings with the M4x10 bolts into the chassis. Make sure they are oriented with the hole positioned on the bottom.
 
 [[/images/assembly_instructions/01_chassis/DSC05428.jpg]]
 
