@@ -23,7 +23,7 @@ The servo is placed into the bogie with the axis furthest away from the bogie, a
 
 [[/images/assembly_instructions/02_bogie/DSC05511.jpg]]
 
-Install only three of the M4x12 button screws on each side as depicted bellow. The final screw hole, top left and top right respectively, will be used to mount the cable cover at a later stage.
+Install only three of the M4x10 button screws on each side as depicted bellow. The final screw hole, top left and top right respectively, will be used to mount the cable cover at a later stage.
 
 [[/images/assembly_instructions/02_bogie/DSC05524.jpg]]
 <!-- Make annotation in picture to indicate clearer which screw is to be left free  -->
@@ -66,7 +66,7 @@ The cable should be sitting neatly in the cable channel behind the motor. Make s
 
 [[/images/assembly_instructions/02_bogie/DSC05531.jpg]]
 
-With the cable snuggly routed, it is time to fasten the motor to the bracket. Use again the M4x12 button head screws.
+With the cable snuggly routed, it is time to fasten the motor to the bracket. Use again the M4x10 button head screws.
 
 [[/images/assembly_instructions/02_bogie/DSC05532.jpg]]
 
