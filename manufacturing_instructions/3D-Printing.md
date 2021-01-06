@@ -10,6 +10,7 @@ Any modern printer that fulfills the above requriements should be able to print 
 ExoMy has successfully been manufactured on the following printers:
 - [Ender 3 Pro](https://www.creality3dofficial.com/products/creality-ender-3-pro-3d-printer)
 - [Ender 5 Pro](https://www.creality3dofficial.com/products/ender-5-pro-3d-printer)
+- [Snapmaker 2.0](https://shop.snapmaker.com/products/snapmaker-2-0-modular-3-in-1-3d-printers)
 - [Ultimaker 2+](https://ultimaker.com/3d-printers/ultimaker-2-plus)
 - [Ultimaker 3](https://ultimaker.com/3d-printers/ultimaker-3)
 - You printed ExoMy on a different printer? [Let us know!](https://discord.gg/gZk62gg)
