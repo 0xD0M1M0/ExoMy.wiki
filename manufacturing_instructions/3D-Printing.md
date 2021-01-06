@@ -42,12 +42,12 @@ The parts were designed to require as little support material as possible (see w
 
 You can find all the *```*.STL```* files including their recommended print settings in the [release files](https://github.com/esa-prl/ExoMy/releases).
 
-The *```*.STL```* files should be reoriented such that the "flattest" surface faces the build plate to reduze the amount of support material being used. All parts were designed with a printing orientation in mind, so pay careful attention when orienting the part.
-
-It is recommended to make a test print of the wheels, wheel brackets and their accompaning mounting plates before printing all six. The same goes for the bogie and the bogie bearings.
+It is recommended to make a test print of the wheels, wheel brackets and their accompanying mounting plates before printing all six. The same goes for the bogie and the bogie bearings.
 
 ## Print Orientation
-This section shows the recommended printing orientation of critical parts.
+The *```*.STL```* files should generally be reoriented such that the "flattest" surface faces the build plate to reduze the amount of support material being used. All parts were designed with a printing orientation in mind, so pay careful attention when orienting the part.
+
+The following parts should be oriented as shown bellow:
 
 ### P28_Wheel_Bracket_Split (Left & Right Wiring)
 
@@ -72,6 +72,9 @@ Bolts are used to mount most parts as they ensure a reliable and strong connecti
 Most holes were printed without threads with the intention of having the screw cut the thread on first insertion. This is sufficiently strong and cuts down on post processing, print complexity and the number of parts.
 
 There are a few downsides to this technique however. The dimensions and thus the fit might differ depending on the printer, the settings and the material used. Thus some trial and error might be needed.
+
+It is **strongly** recommended that you test print a bogie bearing, wheel and wheel bracket in order to test if the dimensions work on your printer. If the holes are too big, reduce the wholes in CAD and reprint the part.
+
 In case a screw has to be removed and reinserted it is crucial that the previous thread is detected and reused. Otherwise, a second thread will be cut, which makes the connection weaker or even unusable. To find the previously cut thread rotate the screw counterclockwise until you feel and hear it click. Then simply tighten the screw.
 
 **Threaded Inserts**
