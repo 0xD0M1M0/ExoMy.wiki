@@ -171,9 +171,9 @@ If you can say yes to all these points it is finally time to turn on ExoMy! Acti
 
 ## Configure Motor Mapping
 
-It is not known which motor is connected to which pin. Thus, a Python script will help you with determining the mapping.
+Connecting the right motor to the right pin of the PWM board could be quite prone to errors, therefore a Python script will help you with determining the mapping.
 
-The script goes from pin to pin asking you each time if and which motor moved. This configuration is saved into a config file which is loaded by all motor control programs.
+The script goes from pin to pin asking you each time if and which motor moved. The config is saved in the `config/exomy.yaml` file. If the file does not exist, it is created based on the `config/exomy.yaml.template` file. The `exomy.yaml` file is set to be ignored by git, since it will be different for every ExoMy model.
 
 In the [software instructions](Software-Instructions#run-docker-containers) you already learned how to run the Docker container for the motor configuration with:
 ```bash
@@ -201,9 +201,9 @@ Check that you are still in the config Docker container, in the **`Exomy_Softwar
 
 Now run the config_drive_motor_offset script with:
 ```bash
-python config_drive_motor_offset.py
+python config_drive_motor_neutral.py
 ```
-The script will send the PWM stop signal to the driving servos. 
+The script will send the PWM stop signal to the driving servos. (Which is not 0, see the script for more explanation)
 If the offset is not properly set yet, some motors might turn.
 Adjust the potentiometer of each motor with a screwdriver, until the motor does not move anymore in either direction. 
 The movement is easier to see with a flange installed on the motor, like shown in the picture below.
@@ -217,7 +217,7 @@ Check again, that you are still in the config Docker container, in the **`Exomy_
 
 Now run the config_steer_motor_offset script with:
 ```bash
-python config_steer_motor_offset.py
+python config_steer_motor_neutral.py
 ```
 The script sets the motors to the intended neutral position and you can correct it with keyboard inputs.
 As a reminder, this is how the motors should be aligned at the end:
