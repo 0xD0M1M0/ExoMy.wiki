@@ -234,8 +234,6 @@ To control the Raspberry Pi over the web interface it can be connected to your W
 
 An extensive tutorial can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/access-point-bridged.md).
 
-Follow the steps in the section "Setting up a Raspberry Pi as an access point in a standalone network (NAT)".
-
 # Software Description
 ExoMy's software uses the ROS framework to organize the different tasks of the robot in separate nodes. 
 Each node runs on it's own, but can communicate with other nodes via messages, that are defined by their type and a topic name.
