@@ -19,7 +19,7 @@ To make it look like this: *`ExoMy/ExoMy Release vx.x.x/BoM/PI_ExoMy_Purchasing_
 
 
 # Refer to Section
-Be aware that this methode does NOT work in the preview. It does however work on the deployed wiki. 
+Be aware that this methods does NOT work in the preview. It does however work on the deployed wiki. 
 GitHub wiki does NOT care about folders. So the text file can be in a folder or not, it always has to referenced JUST by it's name.
 
 [This links to a subsection...](Assembly-Instructions#Chassis)

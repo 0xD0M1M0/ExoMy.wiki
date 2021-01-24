@@ -6,6 +6,7 @@
 - [[Purchasing Instructions|Purchasing-Instructions]]
 - [[Software Instructions|Software-Instructions]]
   - [[Docker Tutorial|Docker-Tutorial]]
+  - [[ROS2|ROS2]]
 - [[Manufacturing Instructions|Manufacturing-Instructions]]
   - [[3D Printing|3D-Printing]]
   - [[Electronics|Electronics]]
