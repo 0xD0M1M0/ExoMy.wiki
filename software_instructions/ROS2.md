@@ -10,6 +10,8 @@ Download the file from https://downloads.raspberrypi.org/raspios_arm64/images/ a
 
 All other steps are similar to the [Software Instructions](Software-Instructions), in the repository the `ros2/foxy` branch needs to be checked out.
 
+For the config scripts you need to use `python3` to launch, since this is the new standard in ROS2.
+
 
 # Open Issues
 - The web control is not working yet
