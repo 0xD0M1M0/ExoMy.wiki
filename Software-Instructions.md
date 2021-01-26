@@ -123,7 +123,8 @@ Type following commands line by line and confirm every line with Enter. A lot sh
 sudo apt-get update
 sudo apt-get full-upgrade
 ```
-
+Be sure to reboot your Raspberry Pi after the upgrade. This can be done over the menu in the top left corner, or by typing `sudo reboot` in the terminal.
+ 
 ### Install Docker
 To install Docker run following commands, again one by one.
 ```bash
