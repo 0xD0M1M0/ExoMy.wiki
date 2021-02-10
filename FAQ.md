@@ -26,5 +26,8 @@ Here are some ideas that reduce the price without sacrificing core features:
 
 Around 4 h.
 
+#### I want to modify ExoMy. Which 3D files are available?
+SLDPRT, STEP and STL. They can be found in the release.
+
 #### I have a problem...
 Checkout the [[Common Problems|Common-Problems]] page.
