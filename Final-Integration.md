@@ -177,7 +177,7 @@ The script goes from pin to pin asking you each time if and which motor moved. T
 
 In the [software instructions](Software-Instructions#run-docker-containers) you already learned how to run the Docker container for the motor configuration with:
 ```bash
-sh ~/ExoMy_Software/docker/run_container.sh -c
+sh ~/ExoMy_Software/docker/run_exomy.sh -c
 ```
 
 The docker container will start in the **`Exomy_Software/scripts`** folder.
