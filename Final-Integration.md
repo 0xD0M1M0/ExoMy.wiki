@@ -30,7 +30,7 @@ Connect the PWM extension cables to the rear steering motor and the side drive m
 
 [[/images/assembly_instructions/05_integration/DSC05601.jpg]]
 
-Install the M3x30 button head screw, around which the bogie pivots, into the bogie.
+Install the M5x30 button head screw, around which the bogie pivots, into the bogie.
 
 [[/images/assembly_instructions/05_integration/DSC05602.jpg]]
 
