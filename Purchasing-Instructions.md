@@ -26,6 +26,7 @@ The following components are not necessary to build ExoMy, but needed or highly 
 * Display with HDMI cable
 * Keyboard and mouse
 * Gamepad (Logitech F710)
+* Electrical tape for cable protection(any color maybe fitting the bogies)
 
 # Required Tools
 See the sections:
