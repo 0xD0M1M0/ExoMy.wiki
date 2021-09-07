@@ -12,6 +12,10 @@ Thus, only the assembly of the rear bogie will be showed. The side bogies should
 
 [[/images/assembly_instructions/02_bogie/DSC05508.jpg]]
 
+### Optional parts
+
+Electrial Tape (any color works, but maybe fitting the bogie)
+
 ## Install Steering Motors
 Before installing the steering motors, check that you modified them as explained in the electronics section [here](../wiki/Manufacturing-Instructions#cable-routing-of-steering-servos). Make sure you install the standard, 180 degree rotation, and not the continuous rotation servos into the bogie!
 
@@ -50,6 +54,34 @@ With the servo in the middle position, remove the flange and place it in a 45° 
 Mount the flange screw to finish the motor installation.
 
 [[/images/assembly_instructions/02_bogie/DSC05522.jpg]]
+
+## Protect cables (optional)
+
+During use of Exomy the cables may rub on various parts and might get slowly damaged. It is therefore recommended to apply some kind of cable protection. It's kind of a good moment now, or at least keep it in mind in later steps, when routing the cables from the wheel assembly to the bogie and then through the housing.
+
+The main areas of wear are:
+
+* inside the "P28_Wheel_Bracket" (specifically on the top inside turn) 
+* after leaving the "P28_Wheel_Bracket" until passing the first zip tie inside the "P19_Bogie"
+* from the bogie into the housing passing through the "P03_Bogie_Bearing"
+
+It has proven useful to use electrical tape and wrap the concerned areas longitunal carefully. Use a strip of tape and lay it parallel to the wire and fold it neatly around it.
+
+The following picture shows an example of the result:
+
+<img src="https://user-images.githubusercontent.com/76812428/109838805-c9323d80-7c46-11eb-96c7-d52eeceb7c26.JPG" alt="cable protection" width="800px">
+
+For more pictures check out the referenced [issue](https://github.com/esa-prl/ExoMy/issues/14).
+
+If you notice during driving around later, that the cables tend to touch the wheels, you can use rubber bands or maybe even springs to tie them upwards. For the center wheel assembly a small modification is recommended in this case. The cable of the driving motors should not exit the regular way, as described below, but sideways on the top of the "P28_Wheel_Bracket". Therefore you should remove on each side of "P29_Wheel_Bracket_Fixing_Plate_Default" one end that slides under the "P28_Wheel_Bracket" allowing for enough space for the cables. Afterwards you will be able to route the cable out sideways and pull it up with the rubber band.
+
+The following modification needs to be applied to the two center "P29_Wheel_Bracket_Fixing_Plate_Default":
+
+<img src="https://user-images.githubusercontent.com/76812428/109838781-c2a3c600-7c46-11eb-8e6f-7c6b49b19961.png" alt="cable protection" width="800px">
+
+The result after routing (see later steps) would look like this:
+
+<img src="https://user-images.githubusercontent.com/76812428/109838802-c8011080-7c46-11eb-8591-a5191119712e.JPG" alt="cable protection" width="800px">
 
 ## Install Driving Motors on Wheel Brackets
 Next, the driving motors shall be installed in the wheel brackets. You can do this directly for all six wheel brackets.
