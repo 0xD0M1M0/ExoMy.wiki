@@ -53,7 +53,7 @@ Before you start, don't forget to check [the SD card requirements](https://www.r
 
 When ExoMy was created the Pi Imager tool was not yet available so, but it seems to be very handy. So you can follow either of the two options.
 
-### Option 1: Pi Imager Tool
+### Option 1: Pi Imager Tool (recommended)
 There is an official imaging tool for the Raspberry Pi, that will download the image and install it automatically to the SD card:
 - Download the latest version of [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) and install it
 - Connect an SD card reader with the SD card inside.
@@ -144,7 +144,7 @@ The output should be as followed:
 [[images/software_instructions/docker_hello_world.png]]
 
 ### Get Source Code
-Navigate to your come folder with:
+Navigate to your home folder with:
 ```bash
 cd
 ```
