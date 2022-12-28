@@ -224,6 +224,15 @@ As a reminder, this is how the motors should be aligned at the end:
 
 [[/images/assembly_instructions/05_integration/DSC05616.jpg]]
 
+## Calibrate Maximum of Steering Motors
+
+The "[esa-prl:dev](https://github.com/esa-prl/ExoMy_Software/tree/dev)"-Branch contains an additional script to calibrate the maximum of the steering motors. This allows to configure the ExoMy for exact degree steering (better Ackermann and Point Turn).
+
+Run the config_steer_motor_maxsteering script with:
+```bash
+python config_steer_motor_maxsteering.py
+```
+
 Now you can exit the Docker container with:
 ```bash
 exit
