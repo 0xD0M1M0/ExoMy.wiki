@@ -85,10 +85,12 @@ Raspberry Pi will boot and you will see the desktop of Raspberry Pi OS, with a c
 
 [[images/software_instructions/raspi_start.png]]
 
-Follow the configuration steps:
-- Set country/language
-- Set Wifi
-- Update software
+Follow the configuration steps in the installation wizard:
+- Set country/language/timezone
+- Set username and password (recommended username: pi)
+- Set up screen (usually no changes necessary)
+- Set WiFi
+- Update software (can easily take more than 30 minutes)
 
 Per default some functions of the Raspberry Pi are deactivated. To use them we have to activate them:
 
@@ -96,7 +98,7 @@ Go to Raspberry Pi Configurations:
 
 [[images/software_instructions/raspiconfig.png]]
 
-Change the Hostname and the Password:
+Change the Hostname and the Password (if not customized already during the inital installation wizard):
 
 [[images/software_instructions/raspiconfig_system.png]]
 
