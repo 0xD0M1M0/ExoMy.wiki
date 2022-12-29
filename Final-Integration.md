@@ -185,8 +185,16 @@ Run the config_motor_pins script with:
 ```bash
 python config_motor_pins.py
 ```
+
 Follow the instructions.
 Now, the motor configuration is known and the driving motors can be calibrated.
+
+## Possible Error Message
+If you get an **error message**: `bash: python: command not found` add a 3 to python:
+```bash
+python3 config_motor_pins.py
+```
+This applies to all following steps. Replace "python" in the command by "python3". This wiki describes multiple setups and software versions, so it is possible that in a newer version, Python 3 instead of Python 2 is used.
 
 ## Calibrate Driving Motors
 
