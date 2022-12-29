@@ -27,6 +27,13 @@ If you only see a rainbow colored screen, the Raspberry Pi got stuck in the boot
 Try sourcing the ROS development environment again with `source devel/setup.bash`. This command should be executed in the exomy_ws.
 That's needed when a new terminal is started.
 
+### Possible Python-Error Message
+If you get an **error message**: `bash: python: command not found` add a 3 to python:
+```bash
+python3 config_motor_pins.py
+```
+This applies to then to all python commands. Replace "python" in the command by "python3". This wiki describes multiple setups and software versions, so it is possible that in a newer version, Python 3 instead of Python 2 is used.
+
 ### Useful Terminal Commands
 | Command   | Description |
 | -------   | ----------- |
