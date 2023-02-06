@@ -21,7 +21,7 @@ For releases, which only introduce optional parts and make small changes (hole d
 Once the drawings and the number of parts in the core assembly are changed the full release proceedure has to be followed. 
 
 # Software
-The software is organized in the separate repository https://github.com/esa-prl/ExoMy_Software.
+The software is organized in the separate repository https://github.com/0xD0M1M0/ExoMy_Software.
 
 # Fritzing
 The .fzz file contains everything you need to open the project again. It is an archive file that can be opened with a standard archive manager like 7-Zip.
@@ -212,7 +212,7 @@ After preparing the release folder it is time to upload it to GitHub.
 
 1. Zip your release folder which is named something like: *ExoMy Release v1.0.0*.
 
-2. Create a new release [here](https://github.com/esa-prl/ExoMy/releases).
+2. Create a new release [here](https://github.com/0xD0M1M0/ExoMy/releases).
 
 3. Find a descriptive name for the release.
 
