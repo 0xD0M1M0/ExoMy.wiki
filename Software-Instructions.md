@@ -153,7 +153,7 @@ cd
 
 To get all the source code from GitHub run:
 ```bash
-git clone https://github.com/esa-prl/ExoMy_Software.git ~/ExoMy_Software
+git clone https://github.com/0xD0M1M0/ExoMy_Software.git ~/ExoMy_Software
 ```  
 You can check that the cloning was successful by running `ls` in your terminal, which lists all folders in the current directory.
 You should see a folder called **`ExoMy_Software`**.
