@@ -61,6 +61,8 @@ There is an official imaging tool for the Raspberry Pi, that will download the i
 - Choose the SD card you wish to write your image to.
 - Review your selections and click 'WRITE' to begin writing data to the SD card.
 
+**64bit:** If you choose to install the 64-bit version, please read the [updates required for 64-bit](https://github.com/0xD0M1M0/ExoMy/wiki/Raspberry-OS-64-bit)
+
 ### Option 2: balenaEtcher
 
 Download the [Raspberry Pi OS (based on Debian Buster) with desktop](https://downloads.raspberrypi.org/raspbian_latest) image, which should be in the *`.zip`* format.
