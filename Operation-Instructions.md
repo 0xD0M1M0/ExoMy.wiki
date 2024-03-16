@@ -34,9 +34,12 @@ The web interface is cheap, intuitive and offers great telecommanding possibilit
 
 To use the the web interface the Raspberry Pi and the control device need to be connected to the same network. Either you connect both to your home WiFi or you let the Raspberry host it's own WiFi as described [here](software-instructions#setup-WiFi-hosting) and connect the control device to it.
 
-For both ways you need to find out the ip-address of the Raspberry Pi. Open a terminal on the Pi and type `ifconfig`.  The entry `wlan0` should show you the ip.
+For both ways you need to find out the ip-address of the Raspberry Pi. Open a terminal on the Pi and type `ifconfig`.  The entry `wlan0` should show you the ip. The IP address will look something like `192.168.1.20`. The address with ":" is a so called IPv6 address and not needed here.
 
-Open a browser on your control device and type the ip-address in the address bar. Add `:8000` at the end and press enter. The WebUI should load. 
+Open a browser on your control device and type the ip-address in the address bar. Add `:8000` at the end and press enter. The WebUI should load.
+
+Example:
+`http://192.168.1.20:8000`
 
 ## Gamepad Control
 The usage of a gamepad is recommended in scenarios where the WiFi is congested (conferences with dozens of smartphones) or highest reliability or the lowest possible latency is asked.
