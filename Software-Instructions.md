@@ -55,13 +55,23 @@ When ExoMy was created the Pi Imager tool was not yet available so, but it seems
 
 ### Option 1: Pi Imager Tool (recommended)
 There is an official imaging tool for the Raspberry Pi, that will download the image and install it automatically to the SD card:
-- Download the latest version of [Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) and install it
+- Download the latest version of [Raspberry Pi Imager](https://www.raspberrypi.com/software/) and install it
 - Connect an SD card reader with the SD card inside.
-- Open Raspberry Pi Imager and choose the required OS from the list presented. Choose "**Raspberry Pi OS (32-bit)**"
+- Open Raspberry Pi Imager, choose your Raspberry Pi Model (currently tested and supported is "Raspberry 4" (B)) and choose the required OS from the list presented. Choose "**Raspberry Pi OS (64-bit)**"
 - Choose the SD card you wish to write your image to.
-- Review your selections and click 'WRITE' to begin writing data to the SD card.
-
-**64bit:** If you choose to install the 64-bit version, please read the [updates required for 64-bit](https://github.com/0xD0M1M0/ExoMy/wiki/Raspberry-OS-64-bit)
+- Review your selections and click 'NEXT'
+- In a pop-up you will be asked if you want to configure some settings. Please choose "EDIT SETTINGS" and set the following values:
+> In the tab "GENERAL" set:
+> * Hostname: exomy
+> * Username: pi
+> * Password: your_own_save_password
+> * Configure Wireless LAN: Here you select your WLAN-Name (SSID) and set your WLAN-Password. Choose your "Wireless LAN country" by selecting your two letter country code.
+> * Set your locale settings (timezone and keyboard)
+- Change to the tab "SERVICES"
+> * select "Enable SSH" and "use password authentication"
+- Click "SAVE"
+- Then, click Yes to apply OS customisation settings when you write the image to the storage device.
+- Finally, respond Yes to the "Are you sure you want to continue?" popup to begin writing data to the storage device.
 
 ### Option 2: balenaEtcher
 
@@ -83,7 +93,7 @@ You will need to use an image writing tool to install the image you have downloa
 - Connect keyboard and mouse
 - Connect power supply
 
-Raspberry Pi will boot and you will see the desktop of Raspberry Pi OS, with a configuration dialog:
+Raspberry Pi will boot and you will see the desktop of Raspberry Pi OS, with a configuration dialog (depending if you already set your settings with the "Raspberry Pi Imager" you might need to set less):
 
 [[images/software_instructions/raspi_start.png]]
 
@@ -104,7 +114,7 @@ Change the Hostname and the Password (if not customized already during the inita
 
 [[images/software_instructions/raspiconfig_system.png]]
 
-Enable Camera, SSH and I2C:
+Enable SSH and I2C:
 
 [[images/software_instructions/raspiconfig_interfaces.png]]
 
@@ -127,8 +137,35 @@ Type following commands line by line and confirm every line with Enter. A lot sh
 sudo apt-get update
 sudo apt-get full-upgrade
 ```
+
 Be sure to reboot your Raspberry Pi after the upgrade. This can be done over the menu in the top left corner, or by typing `sudo reboot` in the terminal.
+
+### Enable Camera Support
+The Robot Operating System (ROS) requires a legacy camera mode. In the 64-bit "Bookworm" version, the manual option to activate the legacy mode was removed. Therefore we need to activate it manually.
+
+Open a terminal with `ctrl + alt + t` or by clicking on the terminal symbol in the taskbar.
+
+The terminal should show something like:
+```bash
+pi@exomy:~ $
+```
+
+Type following command and confirm the line with Enter.
  
+```bash
+sudo sed -i '/camera_auto_detect=1/s/^/#/' /boot/firmware/config.txt && sudo sed -i '/camera_auto_detect=1/{s/.*/&\nstart_x=1\ngpu_mem=128/}' /boot/firmware/config.txt
+```
+
+Be sure to reboot your Raspberry Pi after this step (if you continue with the docker installation, the reboot can be done afterwards). The reboot can be done over the menu in the top left corner, or by typing `sudo reboot` in the terminal.
+
+To verify if the settings are working (after the reboot), open the terminal and type:
+
+```bash
+vcgencmd get_camera
+```
+
+You should get a result like: supported=1 detected=1, libcamera interfaces=0
+
 ### Install Docker
 To install Docker run following commands, again one by one.
 ```bash
