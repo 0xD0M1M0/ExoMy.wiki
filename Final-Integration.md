@@ -183,18 +183,18 @@ sh ~/ExoMy_Software/docker/run_exomy.sh -c
 The docker container will start in the **`Exomy_Software/scripts`** folder.
 Run the config_motor_pins script with:
 ```bash
-python config_motor_pins.py
+python3 config_motor_pins.py
 ```
 
 Follow the instructions.
 Now, the motor configuration is known and the driving motors can be calibrated.
 
 ## Possible Error Message
-If you get an **error message**: `bash: python: command not found` add a 3 to python:
+If you get an **error message**: `bash: python3: command not found` remove the 3 from python:
 ```bash
-python3 config_motor_pins.py
+python config_motor_pins.py
 ```
-This applies to all following steps. Replace "python" in the command by "python3". This wiki describes multiple setups and software versions, so it is possible that in a newer version, Python 3 instead of Python 2 is used.
+This applies to all following steps. Replace "python3" in the command by "python". This wiki describes multiple setups and software versions, so it is possible that in a older version, Python 2 instead of Python 3 is used.
 
 ## Calibrate Driving Motors
 
@@ -209,7 +209,7 @@ Check that you are still in the config Docker container, in the **`Exomy_Softwar
 
 Now run the config_drive_motor_offset script with:
 ```bash
-python config_drive_motor_neutral.py
+python3 config_drive_motor_neutral.py
 ```
 The script will send the PWM stop signal to the driving servos. (Which is not 0, see the script for more explanation)
 If the offset is not properly set yet, some motors might turn.
@@ -225,7 +225,7 @@ Check again, that you are still in the config Docker container, in the **`Exomy_
 
 Now run the config_steer_motor_offset script with:
 ```bash
-python config_steer_motor_neutral.py
+python3 config_steer_motor_neutral.py
 ```
 The script sets the motors to the intended neutral position and you can correct it with keyboard inputs.
 As a reminder, this is how the motors should be aligned at the end:
@@ -238,7 +238,7 @@ The "[esa-prl:dev](https://github.com/esa-prl/ExoMy_Software/tree/dev)"-Branch c
 
 Run the config_steer_motor_maxsteering script with:
 ```bash
-python config_steer_motor_maxsteering.py
+python3 config_steer_motor_maxsteering.py
 ```
 
 Now you can exit the Docker container with:
