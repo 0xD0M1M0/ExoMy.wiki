@@ -118,6 +118,8 @@ Enable SSH and I2C:
 
 [[images/software_instructions/raspiconfig_interfaces.png]]
 
+You can alternatively enable SSH and I2C later in the terminal.
+
 When clicking on OK you are asked to do a reboot.
 The Raspberry Pi boot again and you come back to the desktop.
 
@@ -136,6 +138,17 @@ Type following commands line by line and confirm every line with Enter. A lot sh
 ```bash
 sudo apt-get update
 sudo apt-get full-upgrade
+```
+
+You might experience an update error like this:
+```bash
+N: Repository 'http://deb.debian.org/debian trixie InRelease' changed its 'Version' value from '13.1' to '13.2'
+N: Repository 'http://archive.raspberrypi.com/debian trixie InRelease' changed its 'Suite' value from 'testing' to 'stable'
+```
+
+Just run the following command an try again:
+```bash
+sudo apt-get --allow-releaseinfo-change update
 ```
 
 Be sure to reboot your Raspberry Pi after the upgrade. This can be done over the menu in the top left corner, or by typing `sudo reboot` in the terminal.
@@ -165,6 +178,18 @@ vcgencmd get_camera
 ```
 
 You should get a result like: supported=1 detected=1, libcamera interfaces=0
+
+Now would be a good time (if you have not done so on the graphical interface) to enable SSH and I2C by running:
+
+```bash
+sudo raspi-config
+```
+
+- Go to Interface Options and enable:
+- I1 SSH
+- I3 I2C
+
+Be sure to reboot your Raspberry Pi after this step (if you continue with the docker installation, the reboot can be done afterwards). The reboot can be done over the menu in the top left corner, or by typing `sudo reboot` in the terminal.
 
 ### Install Docker
 To install Docker run following commands, again one by one.
